@@ -3,15 +3,15 @@
     "id": 19927,
     "name": "Raúl García de Haro",
     "position": 4,
-    "points": 32,
-    "avg": 2.5,
+    "points": 34,
+    "avg": 2.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/19927.png?version=20231222193004",
     "isFavorite": 0,
-    "value": 2001000,
-    "previousValue": 2171000,
+    "value": 1876000,
+    "previousValue": 2001000,
     "videoFrame": null,
     "team": {
       "id": 50,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2001000,
+      "floor": 1876000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
-      "tier": 2,
-      "shield2WeeksSku": "shield_t2_2w",
-      "shield1MonthSku": "shield_t2_1m",
-      "value": 3001500,
+      "tier": 1,
+      "shield2WeeksSku": "shield_t1_2w",
+      "shield1MonthSku": "shield_t1_1m",
+      "value": 2814000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2001000,
+      "price": 1876000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 192,
       "weight": 70
     },
-    "clausesRanking": 270
+    "clausesRanking": 294
   },
   "id": 19927,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 1,
     "cards": 2
   },
@@ -320,12 +320,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 19,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     },
@@ -717,10 +719,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 32,
-      "avg": 2.4615,
+      "points": 34,
+      "avg": 2.4286,
       "id_team": 50,
-      "last_gameweek": 13
+      "last_gameweek": 14
     },
     {
       "season": "25/26",
@@ -747,35 +749,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 2171000,
-      "change": -170000,
-      "sign": -170
+      "value": 2001000,
+      "change": -125000,
+      "sign": -125
     },
     {
       "time": "Una semana",
-      "value": 3024000,
-      "change": -1023000,
-      "sign": "-1.023.000"
+      "value": 2904000,
+      "change": -1028000,
+      "sign": "-1.028.000"
     },
     {
       "time": "Un mes",
-      "value": 3542000,
-      "change": -1541000,
-      "sign": "-1.541.000"
+      "value": 3442000,
+      "change": -1566000,
+      "sign": "-1.566.000"
     },
     {
       "time": "Un año",
-      "value": 3769000,
-      "change": -1768000,
-      "sign": "-1.768.000"
+      "value": 3657000,
+      "change": -1781000,
+      "sign": "-1.781.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 3769000,
-        "date": "28 nov 2025"
-      },
       {
         "value": 3657000,
         "date": "29 nov 2025"
@@ -2235,6 +2233,10 @@
       {
         "value": 2001000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 1876000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -2250,12 +2252,12 @@
     "19927": {
       "id": 19927,
       "id_team": 50,
-      "id_match": 39692,
-      "id_gameweek": 4055,
-      "id_home": 19,
-      "id_away": 50,
+      "id_match": 39698,
+      "id_gameweek": 4056,
+      "id_home": 50,
+      "id_away": 23,
       "date": {
-        "ts": 1795957200,
+        "ts": 1796562000,
         "text": "dom 14:00",
         "format": "EEE H:mm",
         "splitted": {
@@ -2267,11 +2269,11 @@
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Valencia",
-      "away": "Osasuna",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
+      "home": "Osasuna",
+      "away": "Elche",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     }
   },
   "starter": false,
@@ -2285,8 +2287,8 @@
   "away": {
     "19927": {
       "id": 19927,
-      "points": 20,
-      "avg": 3.3333
+      "points": 22,
+      "avg": 3.1429
     }
   },
   "owners": [],

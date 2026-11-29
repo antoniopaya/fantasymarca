@@ -354,8 +354,8 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": null,
+        "isLive": false
       },
       "events": null,
       "injury": {
@@ -796,29 +796,25 @@
     },
     {
       "time": "Una semana",
-      "value": 329000,
-      "change": 0,
-      "sign": 0
+      "value": 333000,
+      "change": -4000,
+      "sign": -4
     },
     {
       "time": "Un mes",
-      "value": 2611000,
-      "change": -2282000,
-      "sign": "-2.282.000"
+      "value": 2350000,
+      "change": -2021000,
+      "sign": "-2.021.000"
     },
     {
       "time": "Un año",
-      "value": 17265000,
-      "change": -16936000,
-      "sign": "-16.936.000"
+      "value": 16962000,
+      "change": -16633000,
+      "sign": "-16.633.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 17265000,
-        "date": "28 nov 2025"
-      },
       {
         "value": 16962000,
         "date": "29 nov 2025"
@@ -2278,6 +2274,10 @@
       {
         "value": 329000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 329000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -2299,12 +2299,12 @@
       "id_away": 15,
       "date": {
         "ts": 1796570100,
-        "text": "6 dic 16:15",
-        "format": "d MMM H:mm",
+        "text": "dom 16:15",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "6 dic",
+          "date": "dom",
           "time": "16:15",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",

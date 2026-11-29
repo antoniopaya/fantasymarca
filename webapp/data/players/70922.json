@@ -3,15 +3,15 @@
     "id": 70922,
     "name": "Ibrahima Konaté",
     "position": 2,
-    "points": 53,
-    "avg": 4.4,
+    "points": 55,
+    "avg": 4.2,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70922.png?version=20260618121720",
     "isFavorite": 0,
-    "value": 36382000,
-    "previousValue": 35915000,
+    "value": 36789000,
+    "previousValue": 36382000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 36382000,
+      "floor": 36789000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 54573000,
+      "value": 55183500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 36382000,
+      "price": 36789000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 195,
       "weight": null
     },
-    "clausesRanking": 62
+    "clausesRanking": 74
   },
   "id": 70922,
   "player_extra": {
-    "matches": 12,
+    "matches": 13,
     "goals": 0,
-    "cards": 4
+    "cards": 5
   },
   "points": [
     {
@@ -300,12 +300,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 48,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     },
@@ -697,30 +699,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 53,
-      "avg": 4.4167,
+      "points": 55,
+      "avg": 4.2308,
       "id_team": 15,
-      "last_gameweek": 13
+      "last_gameweek": 14
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 35915000,
-      "change": 467000,
-      "sign": 467
+      "value": 36382000,
+      "change": 407000,
+      "sign": 407
     },
     {
       "time": "Una semana",
-      "value": 32767000,
-      "change": 3615000,
-      "sign": "+3.615.000"
+      "value": 33156000,
+      "change": 3633000,
+      "sign": "+3.633.000"
     },
     {
       "time": "Un mes",
-      "value": 22984000,
-      "change": 13398000,
-      "sign": "+13.398.000"
+      "value": 23279000,
+      "change": 13510000,
+      "sign": "+13.510.000"
     }
   ],
   "values_chart": {
@@ -1376,6 +1378,10 @@
       {
         "value": 36382000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 36789000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -1391,36 +1397,36 @@
     "70922": {
       "id": 70922,
       "id_team": 15,
-      "id_match": 38064,
-      "id_gameweek": 4055,
-      "id_home": 15,
-      "id_away": 48,
+      "id_match": 39781,
+      "id_gameweek": 4064,
+      "id_home": 16,
+      "id_away": 15,
       "date": {
-        "ts": 1795896000,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796234400,
+        "text": "mié 19:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "mié",
+          "time": "19:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Real Madrid",
-      "away": "Alavés",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     }
   },
   "starter": false,
   "home": {
     "70922": {
       "id": 70922,
-      "points": 22,
-      "avg": 4.4
+      "points": 24,
+      "avg": 4
     }
   },
   "away": {

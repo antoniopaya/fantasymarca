@@ -3,15 +3,15 @@
     "id": 71154,
     "name": "Lorenzo Amatucci",
     "position": 3,
-    "points": 38,
-    "avg": 3.5,
+    "points": 41,
+    "avg": 3.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71154.png?version=20260709090853",
     "isFavorite": 0,
-    "value": 7244000,
-    "previousValue": 7489000,
+    "value": 7051000,
+    "previousValue": 7244000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 7244000,
+      "floor": 7051000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 3,
       "shield2WeeksSku": "shield_t3_2w",
       "shield1MonthSku": "shield_t3_1m",
-      "value": 10866000,
+      "value": 10576500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 7244000,
+      "price": 7051000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 172,
       "weight": null
     },
-    "clausesRanking": 340
+    "clausesRanking": 330
   },
   "id": 71154,
   "player_extra": {
-    "matches": 11,
+    "matches": 12,
     "goals": 0,
     "cards": 5
   },
@@ -318,12 +318,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 0,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 3,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     },
@@ -716,29 +718,29 @@
     {
       "season": "26/27",
       "points": 38,
-      "avg": 3.4545,
+      "avg": 3.1667,
       "id_team": 6,
-      "last_gameweek": 13
+      "last_gameweek": 14
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 7489000,
-      "change": -245000,
-      "sign": -245
+      "value": 7244000,
+      "change": -193000,
+      "sign": -193
     },
     {
       "time": "Una semana",
-      "value": 9112000,
-      "change": -1868000,
-      "sign": "-1.868.000"
+      "value": 8860000,
+      "change": -1809000,
+      "sign": "-1.809.000"
     },
     {
       "time": "Un mes",
-      "value": 10641000,
-      "change": -3397000,
-      "sign": "-3.397.000"
+      "value": 10468000,
+      "change": -3417000,
+      "sign": "-3.417.000"
     }
   ],
   "values_chart": {
@@ -1310,6 +1312,10 @@
       {
         "value": 7244000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 7051000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -1325,28 +1331,28 @@
     "71154": {
       "id": 71154,
       "id_team": 6,
-      "id_match": 38058,
-      "id_gameweek": 4055,
-      "id_home": 6,
-      "id_away": 3,
+      "id_match": 39700,
+      "id_gameweek": 4056,
+      "id_home": 1490,
+      "id_away": 6,
       "date": {
-        "ts": 1795965300,
-        "text": "dom 16:15",
+        "ts": 1796475600,
+        "text": "sáb 14:00",
         "format": "EEE H:mm",
         "splitted": {
-          "date": "dom",
-          "time": "16:15",
+          "date": "sáb",
+          "time": "14:00",
           "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Barcelona",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
+      "home": "Racing de Santander",
+      "away": "Deportivo da Coruña",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,
@@ -1354,7 +1360,7 @@
     "71154": {
       "id": 71154,
       "points": 16,
-      "avg": 4
+      "avg": 3.2
     }
   },
   "away": {

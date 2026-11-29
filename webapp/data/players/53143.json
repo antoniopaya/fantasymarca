@@ -3,14 +3,14 @@
     "id": 53143,
     "name": "Abde Rebbach",
     "position": 3,
-    "points": 37,
-    "avg": 2.8,
+    "points": 44,
+    "avg": 3.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/53143.png?version=20251006023558",
     "isFavorite": 0,
-    "value": 2338000,
+    "value": 2367000,
     "previousValue": 2338000,
     "videoFrame": null,
     "team": {
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2338000,
+      "floor": 2367000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 3507000,
+      "value": 3550500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2338000,
+      "price": 2367000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 114
+    "clausesRanking": 104
   },
   "id": 53143,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 0,
     "cards": 4
   },
@@ -316,12 +316,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 7,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -713,10 +715,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 37,
-      "avg": 2.8462,
+      "points": 44,
+      "avg": 3.1429,
       "id_team": 48,
-      "last_gameweek": 13
+      "last_gameweek": 14
     },
     {
       "season": "25/26",
@@ -744,34 +746,30 @@
     {
       "time": "Un día",
       "value": 2338000,
-      "change": 0,
-      "sign": 0
+      "change": 29000,
+      "sign": 29
     },
     {
       "time": "Una semana",
       "value": 1857000,
-      "change": 481000,
-      "sign": 481
+      "change": 510000,
+      "sign": 510
     },
     {
       "time": "Un mes",
-      "value": 5136000,
-      "change": -2798000,
-      "sign": "-2.798.000"
+      "value": 4913000,
+      "change": -2546000,
+      "sign": "-2.546.000"
     },
     {
       "time": "Un año",
-      "value": 2619000,
-      "change": -281000,
-      "sign": -281
+      "value": 2429000,
+      "change": -62000,
+      "sign": -62
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 2619000,
-        "date": "28 nov 2025"
-      },
       {
         "value": 2429000,
         "date": "29 nov 2025"
@@ -2231,6 +2229,10 @@
       {
         "value": 2338000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 2367000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -2246,28 +2248,28 @@
     "53143": {
       "id": 53143,
       "id_team": 48,
-      "id_match": 38064,
-      "id_gameweek": 4055,
-      "id_home": 15,
-      "id_away": 48,
+      "id_match": 39695,
+      "id_gameweek": 4056,
+      "id_home": 48,
+      "id_away": 8,
       "date": {
-        "ts": 1795896000,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796414400,
+        "text": "vie 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "vie",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Real Madrid",
-      "away": "Alavés",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
+      "home": "Alavés",
+      "away": "Espanyol",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     }
   },
   "starter": false,
@@ -2281,8 +2283,8 @@
   "away": {
     "53143": {
       "id": 53143,
-      "points": 19,
-      "avg": 3.1667
+      "points": 26,
+      "avg": 3.7143
     }
   },
   "owners": [],

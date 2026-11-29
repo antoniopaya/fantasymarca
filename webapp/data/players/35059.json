@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/35059.png?version=20250624204756",
     "isFavorite": 0,
-    "value": 12928000,
-    "previousValue": 13300000,
+    "value": 12560000,
+    "previousValue": 12928000,
     "videoFrame": null,
     "team": {
       "id": 5,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 12928000,
+      "floor": 12560000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 19392000,
+      "value": 18840000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 12928000,
+      "price": 12560000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 175,
       "weight": null
     },
-    "clausesRanking": 321
+    "clausesRanking": 327
   },
   "id": 35059,
   "player_extra": {
@@ -728,35 +728,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 13300000,
-      "change": -372000,
-      "sign": -372
+      "value": 12928000,
+      "change": -368000,
+      "sign": -368
     },
     {
       "time": "Una semana",
-      "value": 15952000,
-      "change": -3024000,
-      "sign": "-3.024.000"
+      "value": 15595000,
+      "change": -3035000,
+      "sign": "-3.035.000"
     },
     {
       "time": "Un mes",
-      "value": 21026000,
-      "change": -8098000,
-      "sign": "-8.098.000"
+      "value": 20830000,
+      "change": -8270000,
+      "sign": "-8.270.000"
     },
     {
       "time": "Un año",
-      "value": 12067000,
-      "change": 861000,
-      "sign": 861
+      "value": 11617000,
+      "change": 943000,
+      "sign": 943
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 12067000,
-        "date": "28 nov 2025"
-      },
       {
         "value": 11617000,
         "date": "29 nov 2025"
@@ -2216,6 +2212,10 @@
       {
         "value": 12928000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 12560000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -2237,16 +2237,16 @@
       "id_away": 20,
       "date": {
         "ts": 1795973400,
-        "text": "dom 18:30",
-        "format": "EEE H:mm",
+        "text": "Hoy 18:30",
+        "format": "'Hoy' H:mm",
         "splitted": {
-          "date": "dom",
+          "date": "Hoy",
           "time": "18:30",
-          "format": "EEE"
+          "format": "'Hoy'"
         }
       },
       "status": "fixture",
-      "confirmed": null,
+      "confirmed": 1,
       "minute": null,
       "home": "Celta",
       "away": "Villarreal",

@@ -14,7 +14,7 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/55452.png?version=20231221203629",
     "isFavorite": 0,
-    "value": 329000,
+    "value": 441000,
     "previousValue": 329000,
     "videoFrame": null,
     "team": {
@@ -51,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 329000,
+      "price": 441000,
       "loanable": null
     },
     "bid": {
@@ -417,8 +417,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 302142,
+        "id_player": 55452,
+        "category": "injury",
+        "description": "Rotura de ligamento cruzado",
+        "duration": "Baja hasta Diciembre",
+        "since": "2026-07-16 18:38:26",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 50,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     },
@@ -827,20 +836,20 @@
     {
       "time": "Un día",
       "value": 329000,
-      "change": 0,
-      "sign": 0
+      "change": 112000,
+      "sign": 112
     },
     {
       "time": "Una semana",
-      "value": 429000,
-      "change": -100000,
-      "sign": -100
+      "value": 345000,
+      "change": 96000,
+      "sign": 96
     },
     {
       "time": "Un mes",
-      "value": 329000,
-      "change": 0,
-      "sign": 0
+      "value": 381000,
+      "change": 60000,
+      "sign": 60
     }
   ],
   "values_chart": {
@@ -1440,6 +1449,10 @@
       {
         "value": 329000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 441000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -1455,28 +1468,28 @@
     "55452": {
       "id": 55452,
       "id_team": 19,
-      "id_match": 39692,
-      "id_gameweek": 4055,
-      "id_home": 19,
-      "id_away": 50,
+      "id_match": 39697,
+      "id_gameweek": 4056,
+      "id_home": 9,
+      "id_away": 19,
       "date": {
-        "ts": 1795957200,
-        "text": "dom 14:00",
-        "format": "EEE H:mm",
+        "ts": 1796578200,
+        "text": "6 dic 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "dom",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "6 dic",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Valencia",
-      "away": "Osasuna",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
+      "home": "Getafe",
+      "away": "Valencia",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
   "starter": false,

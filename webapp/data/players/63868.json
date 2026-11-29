@@ -3,15 +3,15 @@
     "id": 63868,
     "name": "Rodrigo Mendoza",
     "position": 3,
-    "points": 11,
-    "avg": 1.8,
+    "points": 13,
+    "avg": 1.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/63868.png?version=20250617095638",
     "isFavorite": 0,
-    "value": 359000,
-    "previousValue": 385000,
+    "value": 349000,
+    "previousValue": 359000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 359000,
+      "price": 349000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 182,
       "weight": null
     },
-    "clausesRanking": 349
+    "clausesRanking": 312
   },
   "id": 63868,
   "player_extra": {
-    "matches": 6,
+    "matches": 7,
     "goals": 0,
     "cards": 1
   },
@@ -305,12 +305,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 23,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     },
@@ -702,10 +704,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 11,
-      "avg": 1.8333,
+      "points": 13,
+      "avg": 1.8571,
       "id_team": 2,
-      "last_gameweek": 13
+      "last_gameweek": 14
     },
     {
       "season": "25/26",
@@ -725,35 +727,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 385000,
-      "change": -26000,
-      "sign": -26
+      "value": 359000,
+      "change": -10000,
+      "sign": -10
     },
     {
       "time": "Una semana",
       "value": 329000,
-      "change": 30000,
-      "sign": 30
+      "change": 20000,
+      "sign": 20
     },
     {
       "time": "Un mes",
-      "value": 329000,
-      "change": 30000,
-      "sign": 30
+      "value": 437000,
+      "change": -88000,
+      "sign": -88
     },
     {
       "time": "Un año",
-      "value": 10233000,
-      "change": -9874000,
-      "sign": "-9.874.000"
+      "value": 9963000,
+      "change": -9614000,
+      "sign": "-9.614.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 10233000,
-        "date": "28 nov 2025"
-      },
       {
         "value": 9963000,
         "date": "29 nov 2025"
@@ -2213,11 +2211,15 @@
       {
         "value": 359000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 349000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
-      "value": 10233000,
-      "date": "28 nov 2025"
+      "value": 9963000,
+      "date": "29 nov 2025"
     },
     "min": {
       "value": 329000,
@@ -2228,27 +2230,27 @@
     "63868": {
       "id": 63868,
       "id_team": 2,
-      "id_match": 38059,
-      "id_gameweek": 4055,
-      "id_home": 23,
+      "id_match": 39778,
+      "id_gameweek": 4064,
+      "id_home": 3,
       "id_away": 2,
       "date": {
-        "ts": 1795887000,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796243400,
+        "text": "mié 21:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "mié",
+          "time": "21:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Elche",
+      "home": "Barcelona",
       "away": "Atlético",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     }
   },
@@ -2263,8 +2265,8 @@
   "away": {
     "63868": {
       "id": 63868,
-      "points": 5,
-      "avg": 1.6667
+      "points": 7,
+      "avg": 1.75
     }
   },
   "owners": [],

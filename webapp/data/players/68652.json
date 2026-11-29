@@ -3,15 +3,15 @@
     "id": 68652,
     "name": "Ville Koski",
     "position": 2,
-    "points": 69,
-    "avg": 5.3,
+    "points": 75,
+    "avg": 5.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/68652.png?version=20260323141101",
     "isFavorite": 0,
-    "value": 21021000,
-    "previousValue": 21266000,
+    "value": 20994000,
+    "previousValue": 21021000,
     "videoFrame": null,
     "team": {
       "id": 48,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 21021000,
+      "floor": 20994000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 31531500,
+      "value": 31491000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 21021000,
+      "price": 20994000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 185,
       "weight": null
     },
-    "clausesRanking": 214
+    "clausesRanking": 186
   },
   "id": 68652,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 1,
     "cards": 0
   },
@@ -298,12 +298,12 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 6,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -695,10 +695,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 69,
-      "avg": 5.3077,
+      "points": 75,
+      "avg": 5.3571,
       "id_team": 48,
-      "last_gameweek": 13
+      "last_gameweek": 14
     },
     {
       "season": "25/26",
@@ -711,21 +711,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 21266000,
-      "change": -245000,
-      "sign": -245
+      "value": 21021000,
+      "change": -27000,
+      "sign": -27
     },
     {
       "time": "Una semana",
-      "value": 22680000,
-      "change": -1659000,
-      "sign": "-1.659.000"
+      "value": 22310000,
+      "change": -1316000,
+      "sign": "-1.316.000"
     },
     {
       "time": "Un mes",
-      "value": 23943000,
-      "change": -2922000,
-      "sign": "-2.922.000"
+      "value": 23935000,
+      "change": -2941000,
+      "sign": "-2.941.000"
     }
   ],
   "values_chart": {
@@ -1937,6 +1937,10 @@
       {
         "value": 21021000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 20994000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -1952,28 +1956,28 @@
     "68652": {
       "id": 68652,
       "id_team": 48,
-      "id_match": 38064,
-      "id_gameweek": 4055,
-      "id_home": 15,
-      "id_away": 48,
+      "id_match": 39695,
+      "id_gameweek": 4056,
+      "id_home": 48,
+      "id_away": 8,
       "date": {
-        "ts": 1795896000,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796414400,
+        "text": "vie 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "vie",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Real Madrid",
-      "away": "Alavés",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
+      "home": "Alavés",
+      "away": "Espanyol",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     }
   },
   "starter": false,
@@ -1987,8 +1991,8 @@
   "away": {
     "68652": {
       "id": 68652,
-      "points": 33,
-      "avg": 5.5
+      "points": 39,
+      "avg": 5.5714
     }
   },
   "owners": [],

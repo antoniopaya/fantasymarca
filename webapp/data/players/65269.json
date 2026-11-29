@@ -3,7 +3,7 @@
     "id": 65269,
     "name": "Ali Houary",
     "position": 3,
-    "points": 7,
+    "points": 9,
     "avg": 1.8,
     "status": null,
     "id_competition": 1,
@@ -11,7 +11,7 @@
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/65269.png?version=20250818204307",
     "isFavorite": 0,
     "value": 329000,
-    "previousValue": 509000,
+    "previousValue": 329000,
     "videoFrame": null,
     "team": {
       "id": 23,
@@ -68,11 +68,11 @@
       "height": 178,
       "weight": null
     },
-    "clausesRanking": 352
+    "clausesRanking": 344
   },
   "id": 65269,
   "player_extra": {
-    "matches": 4,
+    "matches": 5,
     "goals": 0,
     "cards": 1
   },
@@ -319,12 +319,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -716,10 +718,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 7,
-      "avg": 1.75,
+      "points": 9,
+      "avg": 1.8,
       "id_team": 23,
-      "last_gameweek": 12
+      "last_gameweek": 14
     },
     {
       "season": "25/26",
@@ -732,21 +734,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 509000,
-      "change": -180000,
-      "sign": -180
-    },
-    {
-      "time": "Una semana",
       "value": 329000,
       "change": 0,
       "sign": 0
     },
     {
+      "time": "Una semana",
+      "value": 369000,
+      "change": -40000,
+      "sign": -40
+    },
+    {
       "time": "Un mes",
-      "value": 365000,
-      "change": -36000,
-      "sign": -36
+      "value": 421000,
+      "change": -92000,
+      "sign": -92
     },
     {
       "time": "Un año",
@@ -757,10 +759,6 @@
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 329000,
-        "date": "28 nov 2025"
-      },
       {
         "value": 329000,
         "date": "29 nov 2025"
@@ -1580,6 +1578,10 @@
       {
         "value": 329000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 329000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -1595,36 +1597,36 @@
     "65269": {
       "id": 65269,
       "id_team": 23,
-      "id_match": 38059,
-      "id_gameweek": 4055,
-      "id_home": 23,
-      "id_away": 2,
+      "id_match": 39698,
+      "id_gameweek": 4056,
+      "id_home": 50,
+      "id_away": 23,
       "date": {
-        "ts": 1795887000,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796562000,
+        "text": "dom 14:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "dom",
+          "time": "14:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Elche",
-      "away": "Atlético",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "home": "Osasuna",
+      "away": "Elche",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     }
   },
   "starter": false,
   "home": {
     "65269": {
       "id": 65269,
-      "points": 1,
-      "avg": 0.5
+      "points": 3,
+      "avg": 1
     }
   },
   "away": {

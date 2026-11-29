@@ -3,15 +3,15 @@
     "id": 22601,
     "name": "Pepelu",
     "position": 3,
-    "points": 63,
-    "avg": 4.8,
+    "points": 65,
+    "avg": 4.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/22601.png?version=20260413101012",
     "isFavorite": 0,
-    "value": 21897000,
-    "previousValue": 21781000,
+    "value": 22083000,
+    "previousValue": 21897000,
     "videoFrame": null,
     "team": {
       "id": 19,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 21897000,
+      "floor": 22083000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 32845500,
+      "value": 33124500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 21897000,
+      "price": 22083000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 185,
       "weight": 73
     },
-    "clausesRanking": 98
+    "clausesRanking": 103
   },
   "id": 22601,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 1,
     "cards": 3
   },
@@ -306,12 +306,12 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 50,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     },
@@ -703,10 +703,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 63,
-      "avg": 4.8462,
+      "points": 65,
+      "avg": 4.6429,
       "id_team": 19,
-      "last_gameweek": 13
+      "last_gameweek": 14
     },
     {
       "season": "25/26",
@@ -733,35 +733,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 21781000,
-      "change": 116000,
-      "sign": 116
+      "value": 21897000,
+      "change": 186000,
+      "sign": 186
     },
     {
       "time": "Una semana",
-      "value": 21130000,
-      "change": 767000,
-      "sign": 767
+      "value": 20912000,
+      "change": 1171000,
+      "sign": "+1.171.000"
     },
     {
       "time": "Un mes",
-      "value": 14606000,
-      "change": 7291000,
-      "sign": "+7.291.000"
+      "value": 15237000,
+      "change": 6846000,
+      "sign": "+6.846.000"
     },
     {
       "time": "Un año",
-      "value": 9866000,
-      "change": 12031000,
-      "sign": "+12.031.000"
+      "value": 9986000,
+      "change": 12097000,
+      "sign": "+12.097.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 9866000,
-        "date": "28 nov 2025"
-      },
       {
         "value": 9986000,
         "date": "29 nov 2025"
@@ -2221,6 +2217,10 @@
       {
         "value": 21897000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 22083000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -2236,36 +2236,36 @@
     "22601": {
       "id": 22601,
       "id_team": 19,
-      "id_match": 39692,
-      "id_gameweek": 4055,
-      "id_home": 19,
-      "id_away": 50,
+      "id_match": 39697,
+      "id_gameweek": 4056,
+      "id_home": 9,
+      "id_away": 19,
       "date": {
-        "ts": 1795957200,
-        "text": "dom 14:00",
-        "format": "EEE H:mm",
+        "ts": 1796578200,
+        "text": "6 dic 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "dom",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "6 dic",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Valencia",
-      "away": "Osasuna",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
+      "home": "Getafe",
+      "away": "Valencia",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
   "starter": false,
   "home": {
     "22601": {
       "id": 22601,
-      "points": 31,
-      "avg": 4.4286
+      "points": 33,
+      "avg": 4.125
     }
   },
   "away": {

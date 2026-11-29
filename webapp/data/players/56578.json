@@ -3,15 +3,15 @@
     "id": 56578,
     "name": "Johnny Cardoso",
     "position": 3,
-    "points": 33,
-    "avg": 4.1,
+    "points": 35,
+    "avg": 3.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/56578.png?version=20250818184253",
     "isFavorite": 0,
-    "value": 5856000,
-    "previousValue": 5673000,
+    "value": 6023000,
+    "previousValue": 5856000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 5856000,
+      "floor": 6023000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
-      "tier": 2,
-      "shield2WeeksSku": "shield_t2_2w",
-      "shield1MonthSku": "shield_t2_1m",
-      "value": 8784000,
+      "tier": 3,
+      "shield2WeeksSku": "shield_t3_2w",
+      "shield1MonthSku": "shield_t3_1m",
+      "value": 9034500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 5856000,
+      "price": 6023000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
   },
   "id": 56578,
   "player_extra": {
-    "matches": 8,
+    "matches": 9,
     "goals": 1,
     "cards": 3
   },
@@ -346,12 +346,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 23,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     },
@@ -743,10 +745,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 33,
-      "avg": 4.125,
+      "points": 35,
+      "avg": 3.8889,
       "id_team": 2,
-      "last_gameweek": 13
+      "last_gameweek": 14
     },
     {
       "season": "25/26",
@@ -773,35 +775,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 5673000,
-      "change": 183000,
-      "sign": 183
+      "value": 5856000,
+      "change": 167000,
+      "sign": 167
     },
     {
       "time": "Una semana",
-      "value": 4720000,
-      "change": 1136000,
-      "sign": "+1.136.000"
+      "value": 4699000,
+      "change": 1324000,
+      "sign": "+1.324.000"
     },
     {
       "time": "Un mes",
-      "value": 7388000,
-      "change": -1532000,
-      "sign": "-1.532.000"
+      "value": 7206000,
+      "change": -1183000,
+      "sign": "-1.183.000"
     },
     {
       "time": "Un año",
-      "value": 8513000,
-      "change": -2657000,
-      "sign": "-2.657.000"
+      "value": 8653000,
+      "change": -2630000,
+      "sign": "-2.630.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 8513000,
-        "date": "28 nov 2025"
-      },
       {
         "value": 8653000,
         "date": "29 nov 2025"
@@ -2261,6 +2259,10 @@
       {
         "value": 5856000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 6023000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -2276,27 +2278,27 @@
     "56578": {
       "id": 56578,
       "id_team": 2,
-      "id_match": 38059,
-      "id_gameweek": 4055,
-      "id_home": 23,
+      "id_match": 39778,
+      "id_gameweek": 4064,
+      "id_home": 3,
       "id_away": 2,
       "date": {
-        "ts": 1795887000,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796243400,
+        "text": "mié 21:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "mié",
+          "time": "21:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Elche",
+      "home": "Barcelona",
       "away": "Atlético",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     }
   },
@@ -2311,8 +2313,8 @@
   "away": {
     "56578": {
       "id": 56578,
-      "points": 16,
-      "avg": 3.2
+      "points": 18,
+      "avg": 3
     }
   },
   "owners": [],

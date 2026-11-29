@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/15345.png?version=20251004232955",
     "isFavorite": 0,
-    "value": 1482000,
-    "previousValue": 1638000,
+    "value": 1336000,
+    "previousValue": 1482000,
     "videoFrame": null,
     "team": {
       "id": 16,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 1482000,
+      "floor": 1336000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 1,
       "shield2WeeksSku": "shield_t1_2w",
       "shield1MonthSku": "shield_t1_1m",
-      "value": 2223000,
+      "value": 2004000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 1482000,
+      "price": 1336000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 175,
       "weight": 72
     },
-    "clausesRanking": 258
+    "clausesRanking": 343
   },
   "id": 15345,
   "player_extra": {
@@ -729,35 +729,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 1638000,
-      "change": -156000,
-      "sign": -156
+      "value": 1482000,
+      "change": -146000,
+      "sign": -146
     },
     {
       "time": "Una semana",
-      "value": 1995000,
-      "change": -513000,
-      "sign": -513
+      "value": 2141000,
+      "change": -805000,
+      "sign": -805
     },
     {
       "time": "Un mes",
-      "value": 395000,
-      "change": 1087000,
-      "sign": "+1.087.000"
+      "value": 481000,
+      "change": 855000,
+      "sign": 855
     },
     {
       "time": "Un año",
-      "value": 1242000,
-      "change": 240000,
-      "sign": 240
+      "value": 1265000,
+      "change": 71000,
+      "sign": 71
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 1242000,
-        "date": "28 nov 2025"
-      },
       {
         "value": 1265000,
         "date": "29 nov 2025"
@@ -2217,6 +2213,10 @@
       {
         "value": 1482000,
         "date": "28 nov 2026"
+      },
+      {
+        "value": 1336000,
+        "date": "29 nov 2026"
       }
     ],
     "max": {
@@ -2238,12 +2238,12 @@
       "id_away": 17,
       "date": {
         "ts": 1795982400,
-        "text": "dom 21:00",
-        "format": "EEE H:mm",
+        "text": "Hoy 21:00",
+        "format": "'Hoy' H:mm",
         "splitted": {
-          "date": "dom",
+          "date": "Hoy",
           "time": "21:00",
-          "format": "EEE"
+          "format": "'Hoy'"
         }
       },
       "status": "fixture",
