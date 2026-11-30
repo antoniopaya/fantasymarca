@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/65476.png?version=20250826090602",
     "isFavorite": 0,
-    "value": 2090000,
-    "previousValue": 2197000,
+    "value": 2016000,
+    "previousValue": 2090000,
     "videoFrame": null,
     "team": {
       "id": 8,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2090000,
+      "floor": 2016000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 3135000,
+      "value": 3024000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2090000,
+      "price": 2016000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
       "height": 186,
       "weight": null
     },
-    "clausesRanking": 172
+    "clausesRanking": 237
   },
   "id": 65476,
   "player_extra": {
@@ -319,8 +319,8 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": "?",
+        "isLive": true
       },
       "events": null,
       "injury": null,
@@ -364,8 +364,8 @@
       "id": 4058,
       "number": 17,
       "shortName": "J17",
-      "startDate": "2026-12-20 20:00:00",
-      "endDate": "2026-12-20 20:00:00",
+      "startDate": "2026-12-19 14:00:00",
+      "endDate": "2026-12-21 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -732,35 +732,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 2197000,
-      "change": -107000,
-      "sign": -107
+      "value": 2090000,
+      "change": -74000,
+      "sign": -74
     },
     {
       "time": "Una semana",
-      "value": 1827000,
-      "change": 263000,
-      "sign": 263
+      "value": 2081000,
+      "change": -65000,
+      "sign": -65
     },
     {
       "time": "Un mes",
-      "value": 5840000,
-      "change": -3750000,
-      "sign": "-3.750.000"
+      "value": 5736000,
+      "change": -3720000,
+      "sign": "-3.720.000"
     },
     {
       "time": "Un año",
-      "value": 9538000,
-      "change": -7448000,
-      "sign": "-7.448.000"
+      "value": 9194000,
+      "change": -7178000,
+      "sign": "-7.178.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 9538000,
-        "date": "29 nov 2025"
-      },
       {
         "value": 9194000,
         "date": "30 nov 2025"
@@ -2220,11 +2216,15 @@
       {
         "value": 2090000,
         "date": "29 nov 2026"
+      },
+      {
+        "value": 2016000,
+        "date": "30 nov 2026"
       }
     ],
     "max": {
-      "value": 9538000,
-      "date": "29 nov 2025"
+      "value": 9194000,
+      "date": "30 nov 2025"
     },
     "min": {
       "value": 329000,
@@ -2235,16 +2235,16 @@
     "65476": {
       "id": 65476,
       "id_team": 8,
-      "id_match": 38060,
-      "id_gameweek": 4055,
-      "id_home": 8,
-      "id_away": 9,
+      "id_match": 39695,
+      "id_gameweek": 4056,
+      "id_home": 48,
+      "id_away": 8,
       "date": {
-        "ts": 1796068800,
-        "text": "lun 21:00",
+        "ts": 1796414400,
+        "text": "vie 21:00",
         "format": "EEE H:mm",
         "splitted": {
-          "date": "lun",
+          "date": "vie",
           "time": "21:00",
           "format": "EEE"
         }
@@ -2252,11 +2252,11 @@
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Espanyol",
-      "away": "Getafe",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
+      "home": "Alavés",
+      "away": "Espanyol",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     }
   },
   "starter": false,

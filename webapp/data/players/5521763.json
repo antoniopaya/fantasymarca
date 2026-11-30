@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/5521763.png?version=20261030235745",
     "isFavorite": 0,
-    "value": 377000,
-    "previousValue": 329000,
+    "value": 361000,
+    "previousValue": 377000,
     "videoFrame": null,
     "team": {
       "id": 8,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 377000,
+      "price": 361000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 175,
       "weight": null
     },
-    "clausesRanking": null
+    "clausesRanking": 406
   },
   "id": 5521763,
   "player_extra": {
@@ -294,8 +294,8 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": "?",
+        "isLive": true
       },
       "events": null,
       "injury": null,
@@ -339,8 +339,8 @@
       "id": 4058,
       "number": 17,
       "shortName": "J17",
-      "startDate": "2026-12-20 20:00:00",
-      "endDate": "2026-12-20 20:00:00",
+      "startDate": "2026-12-19 14:00:00",
+      "endDate": "2026-12-21 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -700,15 +700,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 329000,
-      "change": 48000,
-      "sign": 48
+      "value": 377000,
+      "change": -16000,
+      "sign": -16
     },
     {
       "time": "Una semana",
-      "value": 329000,
-      "change": 48000,
-      "sign": 48
+      "value": 481000,
+      "change": -120000,
+      "sign": -120
+    },
+    {
+      "time": "Un mes",
+      "value": 360000,
+      "change": 1000,
+      "sign": 1
     }
   ],
   "values_chart": {
@@ -836,6 +842,10 @@
       {
         "value": 377000,
         "date": "29 nov 2026"
+      },
+      {
+        "value": 361000,
+        "date": "30 nov 2026"
       }
     ],
     "max": {
@@ -851,16 +861,16 @@
     "5521763": {
       "id": 5521763,
       "id_team": 8,
-      "id_match": 38060,
-      "id_gameweek": 4055,
-      "id_home": 8,
-      "id_away": 9,
+      "id_match": 39695,
+      "id_gameweek": 4056,
+      "id_home": 48,
+      "id_away": 8,
       "date": {
-        "ts": 1796068800,
-        "text": "lun 21:00",
+        "ts": 1796414400,
+        "text": "vie 21:00",
         "format": "EEE H:mm",
         "splitted": {
-          "date": "lun",
+          "date": "vie",
           "time": "21:00",
           "format": "EEE"
         }
@@ -868,11 +878,11 @@
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Espanyol",
-      "away": "Getafe",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
+      "home": "Alavés",
+      "away": "Espanyol",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     }
   },
   "starter": false,

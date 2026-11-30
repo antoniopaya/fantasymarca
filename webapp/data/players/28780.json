@@ -3,15 +3,15 @@
     "id": 28780,
     "name": "Luismi Cruz",
     "position": 3,
-    "points": 58,
-    "avg": 4.5,
+    "points": 60,
+    "avg": 4.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/28780.png?version=20260621103122",
     "isFavorite": 0,
-    "value": 12636000,
-    "previousValue": 13040000,
+    "value": 12241000,
+    "previousValue": 12636000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 12636000,
+      "floor": 12241000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 18954000,
+      "value": 18361500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 12636000,
+      "price": 12241000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
   },
   "id": 28780,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 1,
     "cards": 2
   },
@@ -323,10 +323,12 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": 2,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
       "teamPlayed": true,
       "rivalId": 3,
@@ -368,8 +370,8 @@
       "id": 4058,
       "number": 17,
       "shortName": "J17",
-      "startDate": "2026-12-20 20:00:00",
-      "endDate": "2026-12-20 20:00:00",
+      "startDate": "2026-12-19 14:00:00",
+      "endDate": "2026-12-21 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -720,30 +722,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 58,
-      "avg": 4.4615,
+      "points": 60,
+      "avg": 4.2857,
       "id_team": 6,
-      "last_gameweek": 13
+      "last_gameweek": 14
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 13040000,
-      "change": -404000,
-      "sign": -404
+      "value": 12636000,
+      "change": -395000,
+      "sign": -395
     },
     {
       "time": "Una semana",
-      "value": 15804000,
-      "change": -3168000,
-      "sign": "-3.168.000"
+      "value": 15282000,
+      "change": -3041000,
+      "sign": "-3.041.000"
     },
     {
       "time": "Un mes",
-      "value": 14020000,
-      "change": -1384000,
-      "sign": "-1.384.000"
+      "value": 13482000,
+      "change": -1241000,
+      "sign": "-1.241.000"
     }
   ],
   "values_chart": {
@@ -1391,6 +1393,10 @@
       {
         "value": 12636000,
         "date": "29 nov 2026"
+      },
+      {
+        "value": 12241000,
+        "date": "30 nov 2026"
       }
     ],
     "max": {
@@ -1434,8 +1440,8 @@
   "home": {
     "28780": {
       "id": 28780,
-      "points": 24,
-      "avg": 4
+      "points": 26,
+      "avg": 3.7143
     }
   },
   "away": {

@@ -3,15 +3,15 @@
     "id": 53107,
     "name": "Sergi Cardona",
     "position": 2,
-    "points": 34,
-    "avg": 4.3,
+    "points": 36,
+    "avg": 4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/53107.png?version=20251006021432",
     "isFavorite": 0,
-    "value": 12104000,
-    "previousValue": 12393000,
+    "value": 11706000,
+    "previousValue": 12104000,
     "videoFrame": null,
     "team": {
       "id": 20,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 12104000,
+      "floor": 11706000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 18156000,
+      "value": 17559000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 12104000,
+      "price": 11706000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 186,
       "weight": null
     },
-    "clausesRanking": 332
+    "clausesRanking": 327
   },
   "id": 53107,
   "player_extra": {
-    "matches": 8,
+    "matches": 9,
     "goals": 0,
     "cards": 1
   },
@@ -302,12 +302,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 5,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     },
@@ -347,8 +349,8 @@
       "id": 4058,
       "number": 17,
       "shortName": "J17",
-      "startDate": "2026-12-20 20:00:00",
-      "endDate": "2026-12-20 20:00:00",
+      "startDate": "2026-12-19 14:00:00",
+      "endDate": "2026-12-21 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -699,10 +701,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 34,
-      "avg": 4.25,
+      "points": 36,
+      "avg": 4,
       "id_team": 20,
-      "last_gameweek": 13
+      "last_gameweek": 14
     },
     {
       "season": "25/26",
@@ -729,35 +731,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 12393000,
-      "change": -289000,
-      "sign": -289
+      "value": 12104000,
+      "change": -398000,
+      "sign": -398
     },
     {
       "time": "Una semana",
-      "value": 14663000,
-      "change": -2559000,
-      "sign": "-2.559.000"
+      "value": 14151000,
+      "change": -2445000,
+      "sign": "-2.445.000"
     },
     {
       "time": "Un mes",
-      "value": 10237000,
-      "change": 1867000,
-      "sign": "+1.867.000"
+      "value": 10671000,
+      "change": 1035000,
+      "sign": "+1.035.000"
     },
     {
       "time": "Un año",
-      "value": 18976000,
-      "change": -6872000,
-      "sign": "-6.872.000"
+      "value": 18552000,
+      "change": -6846000,
+      "sign": "-6.846.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 18976000,
-        "date": "29 nov 2025"
-      },
       {
         "value": 18552000,
         "date": "30 nov 2025"
@@ -2217,6 +2215,10 @@
       {
         "value": 12104000,
         "date": "29 nov 2026"
+      },
+      {
+        "value": 11706000,
+        "date": "30 nov 2026"
       }
     ],
     "max": {
@@ -2232,28 +2234,28 @@
     "53107": {
       "id": 53107,
       "id_team": 20,
-      "id_match": 38057,
-      "id_gameweek": 4055,
-      "id_home": 5,
-      "id_away": 20,
+      "id_match": 39702,
+      "id_gameweek": 4056,
+      "id_home": 20,
+      "id_away": 16,
       "date": {
-        "ts": 1795973400,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796491800,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "sáb",
           "time": "18:30",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Celta",
-      "away": "Villarreal",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version="
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     }
   },
   "starter": false,
@@ -2267,8 +2269,8 @@
   "away": {
     "53107": {
       "id": 53107,
-      "points": 16,
-      "avg": 4
+      "points": 18,
+      "avg": 3.6
     }
   },
   "owners": [],

@@ -3,15 +3,15 @@
     "id": 65179,
     "name": "Andrés Castrín",
     "position": 2,
-    "points": 50,
-    "avg": 4.2,
+    "points": 53,
+    "avg": 4.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/65179.png?version=20250817184950",
     "isFavorite": 0,
-    "value": 14239000,
-    "previousValue": 13883000,
+    "value": 14630000,
+    "previousValue": 14239000,
     "videoFrame": null,
     "team": {
       "id": 17,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 14239000,
+      "floor": 14630000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 21358500,
+      "value": 21945000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 14239000,
+      "price": 14630000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 188,
       "weight": null
     },
-    "clausesRanking": 170
+    "clausesRanking": 150
   },
   "id": 65179,
   "player_extra": {
-    "matches": 12,
+    "matches": 13,
     "goals": 0,
-    "cards": 3
+    "cards": 4
   },
   "points": [
     {
@@ -302,12 +302,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 16,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     },
@@ -347,8 +349,8 @@
       "id": 4058,
       "number": 17,
       "shortName": "J17",
-      "startDate": "2026-12-20 20:00:00",
-      "endDate": "2026-12-20 20:00:00",
+      "startDate": "2026-12-19 14:00:00",
+      "endDate": "2026-12-21 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -699,10 +701,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 50,
-      "avg": 4.1667,
+      "points": 53,
+      "avg": 4.0769,
       "id_team": 17,
-      "last_gameweek": 13
+      "last_gameweek": 14
     },
     {
       "season": "25/26",
@@ -715,35 +717,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 13883000,
-      "change": 356000,
-      "sign": 356
+      "value": 14239000,
+      "change": 391000,
+      "sign": 391
     },
     {
       "time": "Una semana",
-      "value": 12670000,
-      "change": 1569000,
-      "sign": "+1.569.000"
+      "value": 12464000,
+      "change": 2166000,
+      "sign": "+2.166.000"
     },
     {
       "time": "Un mes",
-      "value": 19024000,
-      "change": -4785000,
-      "sign": "-4.785.000"
+      "value": 19446000,
+      "change": -4816000,
+      "sign": "-4.816.000"
     },
     {
       "time": "Un año",
-      "value": 329000,
-      "change": 13910000,
-      "sign": "+13.910.000"
+      "value": 481000,
+      "change": 14149000,
+      "sign": "+14.149.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 329000,
-        "date": "29 nov 2025"
-      },
       {
         "value": 481000,
         "date": "30 nov 2025"
@@ -2203,6 +2201,10 @@
       {
         "value": 14239000,
         "date": "29 nov 2026"
+      },
+      {
+        "value": 14630000,
+        "date": "30 nov 2026"
       }
     ],
     "max": {
@@ -2218,28 +2220,28 @@
     "65179": {
       "id": 65179,
       "id_team": 17,
-      "id_match": 39691,
-      "id_gameweek": 4055,
-      "id_home": 16,
-      "id_away": 17,
+      "id_match": 39701,
+      "id_gameweek": 4056,
+      "id_home": 17,
+      "id_away": 13,
       "date": {
-        "ts": 1795982400,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796673600,
+        "text": "lun 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "lun",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Sevilla",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version="
+      "home": "Sevilla",
+      "away": "Málaga",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version="
     }
   },
   "starter": false,
@@ -2253,8 +2255,8 @@
   "away": {
     "65179": {
       "id": 65179,
-      "points": 20,
-      "avg": 3.3333
+      "points": 23,
+      "avg": 3.2857
     }
   },
   "owners": [],

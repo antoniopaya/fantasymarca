@@ -3,15 +3,15 @@
     "id": 22495,
     "name": "Giorgi Kochorashvili",
     "position": 3,
-    "points": 22,
-    "avg": 2.8,
+    "points": 24,
+    "avg": 2.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/22495.png?version=20260821132838",
     "isFavorite": 0,
-    "value": 1122000,
-    "previousValue": 1200000,
+    "value": 1066000,
+    "previousValue": 1122000,
     "videoFrame": null,
     "team": {
       "id": 17,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 1122000,
+      "floor": 1066000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 1,
       "shield2WeeksSku": "shield_t1_2w",
       "shield1MonthSku": "shield_t1_1m",
-      "value": 1683000,
+      "value": 1599000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 1122000,
+      "price": 1066000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 137
+    "clausesRanking": 141
   },
   "id": 22495,
   "player_extra": {
-    "matches": 8,
+    "matches": 9,
     "goals": 0,
     "cards": 1
   },
@@ -319,12 +319,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 16,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     },
@@ -364,8 +366,8 @@
       "id": 4058,
       "number": 17,
       "shortName": "J17",
-      "startDate": "2026-12-20 20:00:00",
-      "endDate": "2026-12-20 20:00:00",
+      "startDate": "2026-12-19 14:00:00",
+      "endDate": "2026-12-21 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -716,30 +718,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 22,
-      "avg": 2.75,
+      "points": 24,
+      "avg": 2.6667,
       "id_team": 17,
-      "last_gameweek": 13
+      "last_gameweek": 14
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 1200000,
-      "change": -78000,
-      "sign": -78
+      "value": 1122000,
+      "change": -56000,
+      "sign": -56
     },
     {
       "time": "Una semana",
-      "value": 599000,
-      "change": 523000,
-      "sign": 523
+      "value": 699000,
+      "change": 367000,
+      "sign": 367
     },
     {
       "time": "Un mes",
-      "value": 2257000,
-      "change": -1135000,
-      "sign": "-1.135.000"
+      "value": 2191000,
+      "change": -1125000,
+      "sign": "-1.125.000"
     }
   ],
   "values_chart": {
@@ -1147,6 +1149,10 @@
       {
         "value": 1122000,
         "date": "29 nov 2026"
+      },
+      {
+        "value": 1066000,
+        "date": "30 nov 2026"
       }
     ],
     "max": {
@@ -1162,28 +1168,28 @@
     "22495": {
       "id": 22495,
       "id_team": 17,
-      "id_match": 39691,
-      "id_gameweek": 4055,
-      "id_home": 16,
-      "id_away": 17,
+      "id_match": 39701,
+      "id_gameweek": 4056,
+      "id_home": 17,
+      "id_away": 13,
       "date": {
-        "ts": 1795982400,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796673600,
+        "text": "lun 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "lun",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Sevilla",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version="
+      "home": "Sevilla",
+      "away": "Málaga",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version="
     }
   },
   "starter": false,
@@ -1197,8 +1203,8 @@
   "away": {
     "22495": {
       "id": 22495,
-      "points": 9,
-      "avg": 2.25
+      "points": 11,
+      "avg": 2.2
     }
   },
   "owners": [],

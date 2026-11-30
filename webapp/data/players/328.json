@@ -5,17 +5,17 @@
     "position": 2,
     "points": 8,
     "avg": 2,
-    "status": "doubt",
+    "status": "injury",
     "id_competition": 1,
     "injury": {
-      "category": "doubt",
+      "category": "injury",
       "description": "Lesión muscular",
-      "duration": "Duda esta jornada"
+      "duration": "Baja esta jornada"
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/328.png?version=20251003183531",
     "isFavorite": 0,
-    "value": 12174000,
-    "previousValue": 12609000,
+    "value": 11826000,
+    "previousValue": 12174000,
     "videoFrame": null,
     "team": {
       "id": 9,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 12174000,
+      "floor": 11826000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 18261000,
+      "value": 17739000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 12174000,
+      "price": 11826000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
       "height": 173,
       "weight": 73
     },
-    "clausesRanking": 364
+    "clausesRanking": null
   },
   "id": 328,
   "player_extra": {
@@ -301,8 +301,8 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": "?",
+        "isLive": true
       },
       "events": null,
       "injury": null,
@@ -346,8 +346,8 @@
       "id": 4058,
       "number": 17,
       "shortName": "J17",
-      "startDate": "2026-12-20 20:00:00",
-      "endDate": "2026-12-20 20:00:00",
+      "startDate": "2026-12-19 14:00:00",
+      "endDate": "2026-12-21 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -728,35 +728,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 12609000,
-      "change": -435000,
-      "sign": -435
+      "value": 12174000,
+      "change": -348000,
+      "sign": -348
     },
     {
       "time": "Una semana",
-      "value": 14659000,
-      "change": -2485000,
-      "sign": "-2.485.000"
+      "value": 14826000,
+      "change": -3000000,
+      "sign": "-3.000.000"
     },
     {
       "time": "Un mes",
-      "value": 6790000,
-      "change": 5384000,
-      "sign": "+5.384.000"
+      "value": 7036000,
+      "change": 4790000,
+      "sign": "+4.790.000"
     },
     {
       "time": "Un año",
-      "value": 4694000,
-      "change": 7480000,
-      "sign": "+7.480.000"
+      "value": 4612000,
+      "change": 7214000,
+      "sign": "+7.214.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 4694000,
-        "date": "29 nov 2025"
-      },
       {
         "value": 4612000,
         "date": "30 nov 2025"
@@ -1736,6 +1732,10 @@
       {
         "value": 12174000,
         "date": "29 nov 2026"
+      },
+      {
+        "value": 11826000,
+        "date": "30 nov 2026"
       }
     ],
     "max": {
@@ -1751,28 +1751,28 @@
     "328": {
       "id": 328,
       "id_team": 9,
-      "id_match": 38060,
-      "id_gameweek": 4055,
-      "id_home": 8,
-      "id_away": 9,
+      "id_match": 39697,
+      "id_gameweek": 4056,
+      "id_home": 9,
+      "id_away": 19,
       "date": {
-        "ts": 1796068800,
-        "text": "lun 21:00",
+        "ts": 1796578200,
+        "text": "dom 18:30",
         "format": "EEE H:mm",
         "splitted": {
-          "date": "lun",
-          "time": "21:00",
+          "date": "dom",
+          "time": "18:30",
           "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Espanyol",
-      "away": "Getafe",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
+      "home": "Getafe",
+      "away": "Valencia",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
   "starter": false,
