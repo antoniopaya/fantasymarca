@@ -3,15 +3,15 @@
     "id": 63727,
     "name": "Marcos Fernández",
     "position": 4,
-    "points": 32,
-    "avg": 3.2,
+    "points": 34,
+    "avg": 3.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/63727.png?version=20250610230715",
     "isFavorite": 0,
-    "value": 2618000,
-    "previousValue": 2742000,
+    "value": 2352000,
+    "previousValue": 2501000,
     "videoFrame": null,
     "team": {
       "id": 8,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2618000,
+      "floor": 2352000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 3927000,
+      "value": 3528000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2618000,
+      "price": 2352000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 272
+    "clausesRanking": 257
   },
   "id": 63727,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 1,
     "cards": 2
   },
@@ -316,12 +316,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": 2,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 9,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     },
@@ -713,30 +715,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 32,
-      "avg": 3.2,
+      "points": 34,
+      "avg": 3.0909,
       "id_team": 8,
-      "last_gameweek": 12
+      "last_gameweek": 14
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 2742000,
-      "change": -124000,
-      "sign": -124
+      "value": 2501000,
+      "change": -149000,
+      "sign": -149
     },
     {
       "time": "Una semana",
-      "value": 3960000,
-      "change": -1342000,
-      "sign": "-1.342.000"
+      "value": 3434000,
+      "change": -1082000,
+      "sign": "-1.082.000"
     },
     {
       "time": "Un mes",
-      "value": 8704000,
-      "change": -6086000,
-      "sign": "-6.086.000"
+      "value": 7771000,
+      "change": -5419000,
+      "sign": "-5.419.000"
     }
   ],
   "values_chart": {
@@ -1344,6 +1346,14 @@
       {
         "value": 2618000,
         "date": "30 nov 2026"
+      },
+      {
+        "value": 2501000,
+        "date": "1 dic 2026"
+      },
+      {
+        "value": 2352000,
+        "date": "2 dic 2026"
       }
     ],
     "max": {
@@ -1387,8 +1397,8 @@
   "home": {
     "63727": {
       "id": 63727,
-      "points": 17,
-      "avg": 3.4
+      "points": 19,
+      "avg": 3.1667
     }
   },
   "away": {

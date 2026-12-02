@@ -3,15 +3,15 @@
     "id": 60271,
     "name": "Rafa Bauza",
     "position": 3,
-    "points": 21,
-    "avg": 3,
+    "points": 27,
+    "avg": 3.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/60271.png?version=20250204160552",
     "isFavorite": 0,
-    "value": 504000,
-    "previousValue": 481000,
+    "value": 794000,
+    "previousValue": 619000,
     "videoFrame": null,
     "team": {
       "id": 8,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 666666.6666666666,
+      "floor": 794000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 1,
       "shield2WeeksSku": "shield_t1_2w",
       "shield1MonthSku": "shield_t1_1m",
-      "value": 1000000,
+      "value": 1191000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 504000,
+      "price": 794000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 183,
       "weight": null
     },
-    "clausesRanking": 276
+    "clausesRanking": 142
   },
   "id": 60271,
   "player_extra": {
@@ -307,12 +307,14 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": 1,
-        "isLive": true
+        "points": 8,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 9,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     },
@@ -704,10 +706,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 20,
-      "avg": 3.3333,
+      "points": 28,
+      "avg": 4,
       "id_team": 8,
-      "last_gameweek": 13
+      "last_gameweek": 14
     },
     {
       "season": "24/25",
@@ -720,21 +722,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 481000,
-      "change": 23000,
-      "sign": 23
+      "value": 619000,
+      "change": 175000,
+      "sign": 175
     },
     {
       "time": "Una semana",
-      "value": 405000,
-      "change": 99000,
-      "sign": 99
+      "value": 422000,
+      "change": 372000,
+      "sign": 372
     },
     {
       "time": "Un mes",
-      "value": 525000,
-      "change": -21000,
-      "sign": -21
+      "value": 797000,
+      "change": -3000,
+      "sign": -3
     }
   ],
   "values_chart": {
@@ -1342,6 +1344,14 @@
       {
         "value": 504000,
         "date": "30 nov 2026"
+      },
+      {
+        "value": 619000,
+        "date": "1 dic 2026"
+      },
+      {
+        "value": 794000,
+        "date": "2 dic 2026"
       }
     ],
     "max": {
@@ -1372,7 +1382,7 @@
         }
       },
       "status": "fixture",
-      "confirmed": null,
+      "confirmed": 0,
       "minute": null,
       "home": "Alavés",
       "away": "Espanyol",
@@ -1385,8 +1395,8 @@
   "home": {
     "60271": {
       "id": 60271,
-      "points": 7,
-      "avg": 3.5
+      "points": 15,
+      "avg": 5
     }
   },
   "away": {

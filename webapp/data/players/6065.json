@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/6065.png?version=20240626192223",
     "isFavorite": 0,
-    "value": 4338000,
-    "previousValue": 4279000,
+    "value": 4301000,
+    "previousValue": 4346000,
     "videoFrame": null,
     "team": {
       "id": 8,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 4338000,
+      "floor": 4301000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 6507000,
+      "value": 6451500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 4338000,
+      "price": 4301000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 179,
       "weight": 70
     },
-    "clausesRanking": 72
+    "clausesRanking": 87
   },
   "id": 6065,
   "player_extra": {
@@ -309,12 +309,12 @@
       "startDate": "2026-11-27 21:00:00",
       "endDate": "2026-11-30 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": null,
+        "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 9,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     },
@@ -729,39 +729,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 4279000,
-      "change": 59000,
-      "sign": 59
+      "value": 4346000,
+      "change": -45000,
+      "sign": -45
     },
     {
       "time": "Una semana",
-      "value": 3232000,
-      "change": 1106000,
-      "sign": "+1.106.000"
+      "value": 3597000,
+      "change": 704000,
+      "sign": 704
     },
     {
       "time": "Un mes",
-      "value": 362000,
-      "change": 3976000,
-      "sign": "+3.976.000"
+      "value": 497000,
+      "change": 3804000,
+      "sign": "+3.804.000"
     },
     {
       "time": "Un año",
-      "value": 35918000,
-      "change": -31580000,
-      "sign": "-31.580.000"
+      "value": 36554000,
+      "change": -32253000,
+      "sign": "-32.253.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 35918000,
-        "date": "30 nov 2025"
-      },
-      {
-        "value": 36344000,
-        "date": "1 dic 2025"
-      },
       {
         "value": 36554000,
         "date": "2 dic 2025"
@@ -2217,6 +2209,14 @@
       {
         "value": 4338000,
         "date": "30 nov 2026"
+      },
+      {
+        "value": 4346000,
+        "date": "1 dic 2026"
+      },
+      {
+        "value": 4301000,
+        "date": "2 dic 2026"
       }
     ],
     "max": {
@@ -2247,7 +2247,7 @@
         }
       },
       "status": "fixture",
-      "confirmed": null,
+      "confirmed": 0,
       "minute": null,
       "home": "Alavés",
       "away": "Espanyol",
