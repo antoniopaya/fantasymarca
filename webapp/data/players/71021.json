@@ -3,15 +3,15 @@
     "id": 71021,
     "name": "Alejandro Grimaldo",
     "position": 2,
-    "points": 111,
-    "avg": 8.5,
+    "points": 115,
+    "avg": 8.2,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71021.png?version=20260630163041",
     "isFavorite": 0,
-    "value": 54586000,
-    "previousValue": 54103000,
+    "value": 54991000,
+    "previousValue": 54586000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 54586000,
+      "floor": 54991000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 81879000,
+      "value": 82486500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 54586000,
+      "price": 54991000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 171,
       "weight": null
     },
-    "clausesRanking": 15
+    "clausesRanking": 19
   },
   "id": 71021,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 6,
     "cards": 1
   },
@@ -456,12 +456,14 @@
       "startDate": "2026-12-02 19:00:00",
       "endDate": "2027-02-07 20:00:00",
       "points": {
-        "points": null,
+        "points": 4,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 3,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     },
@@ -709,30 +711,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 111,
-      "avg": 8.5385,
+      "points": 115,
+      "avg": 8.2143,
       "id_team": 2,
-      "last_gameweek": 14
+      "last_gameweek": 23
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 54103000,
-      "change": 483000,
-      "sign": 483
+      "value": 54586000,
+      "change": 405000,
+      "sign": 405
     },
     {
       "time": "Una semana",
-      "value": 51634000,
-      "change": 2952000,
-      "sign": "+2.952.000"
+      "value": 52093000,
+      "change": 2898000,
+      "sign": "+2.898.000"
     },
     {
       "time": "Un mes",
-      "value": 45899000,
-      "change": 8687000,
-      "sign": "+8.687.000"
+      "value": 46273000,
+      "change": 8718000,
+      "sign": "+8.718.000"
     }
   ],
   "values_chart": {
@@ -1356,11 +1358,15 @@
       {
         "value": 54586000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 54991000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
-      "value": 54586000,
-      "date": "2 dic 2026"
+      "value": 54991000,
+      "date": "3 dic 2026"
     },
     "min": {
       "value": 16133000,
@@ -1371,28 +1377,28 @@
     "71021": {
       "id": 71021,
       "id_team": 2,
-      "id_match": 39778,
-      "id_gameweek": 4064,
-      "id_home": 3,
-      "id_away": 2,
+      "id_match": 39694,
+      "id_gameweek": 4056,
+      "id_home": 2,
+      "id_away": 4,
       "date": {
-        "ts": 1796243400,
-        "text": "Hoy 21:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796587200,
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:30",
-          "format": "'Hoy'"
+          "date": "dom",
+          "time": "21:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": 0,
       "minute": null,
-      "home": "Barcelona",
-      "away": "Atlético",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "home": "Atlético",
+      "away": "Betis",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     }
   },
   "starter": false,
@@ -1406,8 +1412,8 @@
   "away": {
     "71021": {
       "id": 71021,
-      "points": 77,
-      "avg": 9.625
+      "points": 81,
+      "avg": 9
     }
   },
   "owners": [],

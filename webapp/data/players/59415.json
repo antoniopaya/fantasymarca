@@ -3,15 +3,15 @@
     "id": 59415,
     "name": "Dani Olmo",
     "position": 3,
-    "points": 58,
-    "avg": 5.3,
+    "points": 71,
+    "avg": 5.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/59415.png?version=20260217184404",
     "isFavorite": 0,
-    "value": 40933000,
-    "previousValue": 40633000,
+    "value": 41167000,
+    "previousValue": 40933000,
     "videoFrame": null,
     "team": {
       "id": 3,
@@ -34,26 +34,26 @@
       "price": null
     },
     "clause": {
-      "floor": 40933000,
+      "floor": 41167000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 61399500,
+      "value": 61750500,
       "percentage": 50
     },
     "market": {
-      "id": 2020145059,
-      "isPublic": 1,
-      "price": 40933000,
-      "loanable": 0
+      "id": null,
+      "isPublic": null,
+      "price": 41167000,
+      "loanable": null
     },
     "bid": {
       "isActive": 0,
       "amount": null,
-      "input": 40933000,
+      "input": null,
       "barter": [],
       "type": null,
       "days": null
@@ -68,11 +68,11 @@
       "height": 182,
       "weight": null
     },
-    "clausesRanking": 29
+    "clausesRanking": 34
   },
   "id": 59415,
   "player_extra": {
-    "matches": 11,
+    "matches": 12,
     "goals": 2,
     "cards": 1
   },
@@ -490,12 +490,15 @@
       "startDate": "2026-12-02 19:00:00",
       "endDate": "2027-02-07 20:00:00",
       "points": {
-        "points": null,
+        "points": 13,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out",
+        "assist"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -743,10 +746,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 58,
-      "avg": 5.2727,
+      "points": 71,
+      "avg": 5.9167,
       "id_team": 3,
-      "last_gameweek": 14
+      "last_gameweek": 23
     },
     {
       "season": "25/26",
@@ -766,35 +769,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 40633000,
-      "change": 300000,
-      "sign": 300
+      "value": 40933000,
+      "change": 234000,
+      "sign": 234
     },
     {
       "time": "Una semana",
-      "value": 36665000,
-      "change": 4268000,
-      "sign": "+4.268.000"
+      "value": 37351000,
+      "change": 3816000,
+      "sign": "+3.816.000"
     },
     {
       "time": "Un mes",
-      "value": 32546000,
-      "change": 8387000,
-      "sign": "+8.387.000"
+      "value": 31989000,
+      "change": 9178000,
+      "sign": "+9.178.000"
     },
     {
       "time": "Un año",
-      "value": 36869000,
-      "change": 4064000,
-      "sign": "+4.064.000"
+      "value": 37520000,
+      "change": 3647000,
+      "sign": "+3.647.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 36869000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 37520000,
         "date": "3 dic 2025"
@@ -2254,6 +2253,10 @@
       {
         "value": 40933000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 41167000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2269,36 +2272,36 @@
     "59415": {
       "id": 59415,
       "id_team": 3,
-      "id_match": 39778,
-      "id_gameweek": 4064,
+      "id_match": 39696,
+      "id_gameweek": 4056,
       "id_home": 3,
-      "id_away": 2,
+      "id_away": 5,
       "date": {
-        "ts": 1796243400,
-        "text": "Hoy 21:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796500800,
+        "text": "sáb 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:30",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "21:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
       "home": "Barcelona",
-      "away": "Atlético",
+      "away": "Celta",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     }
   },
   "starter": false,
   "home": {
     "59415": {
       "id": 59415,
-      "points": 24,
-      "avg": 4.8
+      "points": 37,
+      "avg": 6.1667
     }
   },
   "away": {

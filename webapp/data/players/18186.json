@@ -3,15 +3,15 @@
     "id": 18186,
     "name": "Jules Koundé",
     "position": 2,
-    "points": 38,
-    "avg": 4.8,
+    "points": 45,
+    "avg": 5,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/18186.png?version=20260217184253",
     "isFavorite": 0,
-    "value": 17290000,
-    "previousValue": 17081000,
+    "value": 17663000,
+    "previousValue": 17290000,
     "videoFrame": null,
     "team": {
       "id": 3,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 17290000,
+      "floor": 17663000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 25935000,
+      "value": 26494500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 17290000,
+      "price": 17663000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 180,
       "weight": 70
     },
-    "clausesRanking": 252
+    "clausesRanking": 225
   },
   "id": 18186,
   "player_extra": {
-    "matches": 8,
+    "matches": 9,
     "goals": 1,
     "cards": 0
   },
@@ -477,12 +477,14 @@
       "startDate": "2026-12-02 19:00:00",
       "endDate": "2027-02-07 20:00:00",
       "points": {
-        "points": null,
+        "points": 7,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -730,10 +732,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 38,
-      "avg": 4.75,
+      "points": 45,
+      "avg": 5,
       "id_team": 3,
-      "last_gameweek": 14
+      "last_gameweek": 23
     },
     {
       "season": "25/26",
@@ -760,35 +762,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 17081000,
-      "change": 209000,
-      "sign": 209
+      "value": 17290000,
+      "change": 373000,
+      "sign": 373
     },
     {
       "time": "Una semana",
-      "value": 17796000,
-      "change": -506000,
-      "sign": -506
+      "value": 17713000,
+      "change": -50000,
+      "sign": -50
     },
     {
       "time": "Un mes",
-      "value": 17383000,
-      "change": -93000,
-      "sign": -93
+      "value": 17069000,
+      "change": 594000,
+      "sign": 594
     },
     {
       "time": "Un año",
-      "value": 33803000,
-      "change": -16513000,
-      "sign": "-16.513.000"
+      "value": 34112000,
+      "change": -16449000,
+      "sign": "-16.449.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 33803000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 34112000,
         "date": "3 dic 2025"
@@ -2248,6 +2246,10 @@
       {
         "value": 17290000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 17663000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2263,36 +2265,36 @@
     "18186": {
       "id": 18186,
       "id_team": 3,
-      "id_match": 39778,
-      "id_gameweek": 4064,
+      "id_match": 39696,
+      "id_gameweek": 4056,
       "id_home": 3,
-      "id_away": 2,
+      "id_away": 5,
       "date": {
-        "ts": 1796243400,
-        "text": "Hoy 21:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796500800,
+        "text": "sáb 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:30",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "21:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
       "home": "Barcelona",
-      "away": "Atlético",
+      "away": "Celta",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     }
   },
   "starter": false,
   "home": {
     "18186": {
       "id": 18186,
-      "points": 22,
-      "avg": 5.5
+      "points": 29,
+      "avg": 5.8
     }
   },
   "away": {

@@ -5,17 +5,17 @@
     "position": 3,
     "points": 30,
     "avg": 3.3,
-    "status": "injury",
+    "status": "doubt",
     "id_competition": 1,
     "injury": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en el sóleo",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/15566.png?version=20251004234650",
     "isFavorite": 0,
-    "value": 570000,
-    "previousValue": 845000,
+    "value": 397000,
+    "previousValue": 570000,
     "videoFrame": null,
     "team": {
       "id": 16,
@@ -51,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 570000,
+      "price": 397000,
       "loanable": null
     },
     "bid": {
@@ -484,8 +484,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 314732,
+        "id_player": 15566,
+        "category": "injury",
+        "description": "Lesión en el sóleo",
+        "duration": "Duda esta jornada",
+        "since": "2026-12-01 18:06:01",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -770,35 +779,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 845000,
-      "change": -275000,
-      "sign": -275
+      "value": 570000,
+      "change": -173000,
+      "sign": -173
     },
     {
       "time": "Una semana",
-      "value": 2115000,
-      "change": -1545000,
-      "sign": "-1.545.000"
+      "value": 1951000,
+      "change": -1554000,
+      "sign": "-1.554.000"
     },
     {
       "time": "Un mes",
-      "value": 6879000,
-      "change": -6309000,
-      "sign": "-6.309.000"
+      "value": 6646000,
+      "change": -6249000,
+      "sign": "-6.249.000"
     },
     {
       "time": "Un año",
-      "value": 472000,
-      "change": 98000,
-      "sign": 98
+      "value": 466000,
+      "change": -69000,
+      "sign": -69
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 472000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 466000,
         "date": "3 dic 2025"
@@ -2258,6 +2263,10 @@
       {
         "value": 570000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 397000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2273,28 +2282,28 @@
     "15566": {
       "id": 15566,
       "id_team": 16,
-      "id_match": 39781,
-      "id_gameweek": 4064,
-      "id_home": 16,
-      "id_away": 15,
+      "id_match": 39702,
+      "id_gameweek": 4056,
+      "id_home": 20,
+      "id_away": 16,
       "date": {
-        "ts": 1796234400,
-        "text": "Hoy 19:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796491800,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "19:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "18:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     }
   },
   "starter": false,

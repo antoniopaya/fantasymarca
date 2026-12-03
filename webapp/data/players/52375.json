@@ -3,15 +3,19 @@
     "id": 52375,
     "name": "Lamine Yamal",
     "position": 4,
-    "points": 192,
-    "avg": 13.7,
-    "status": null,
+    "points": 207,
+    "avg": 13.8,
+    "status": "injury",
     "id_competition": 1,
-    "injury": [],
+    "injury": {
+      "category": "injury",
+      "description": "Lesión en el bíceps femoral",
+      "duration": "Baja hasta Enero"
+    },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/52375.png?version=20261123174001",
     "isFavorite": 0,
-    "value": 83397000,
-    "previousValue": 83289000,
+    "value": 83476000,
+    "previousValue": 83397000,
     "videoFrame": null,
     "team": {
       "id": 3,
@@ -34,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 83397000,
+      "floor": 83476000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 125095500,
+      "value": 125214000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 83397000,
+      "price": 83476000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +72,13 @@
       "height": 183,
       "weight": null
     },
-    "clausesRanking": 20
+    "clausesRanking": 18
   },
   "id": 52375,
   "player_extra": {
-    "matches": 14,
-    "goals": 11,
-    "cards": 3
+    "matches": 15,
+    "goals": 12,
+    "cards": 4
   },
   "points": [
     {
@@ -479,12 +483,16 @@
       "startDate": "2026-12-02 19:00:00",
       "endDate": "2027-02-07 20:00:00",
       "points": {
-        "points": null,
+        "points": 15,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow",
+        "sub_out",
+        "goal"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -732,10 +740,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 192,
-      "avg": 13.7143,
+      "points": 207,
+      "avg": 13.8,
       "id_team": 3,
-      "last_gameweek": 14
+      "last_gameweek": 23
     },
     {
       "season": "25/26",
@@ -762,35 +770,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 83289000,
-      "change": 108000,
-      "sign": 108
+      "value": 83397000,
+      "change": 79000,
+      "sign": 79
     },
     {
       "time": "Una semana",
-      "value": 83008000,
-      "change": 389000,
-      "sign": 389
+      "value": 83094000,
+      "change": 382000,
+      "sign": 382
     },
     {
       "time": "Un mes",
-      "value": 81710000,
-      "change": 1687000,
-      "sign": "+1.687.000"
+      "value": 81807000,
+      "change": 1669000,
+      "sign": "+1.669.000"
     },
     {
       "time": "Un año",
-      "value": 80320000,
-      "change": 3077000,
-      "sign": "+3.077.000"
+      "value": 80342000,
+      "change": 3134000,
+      "sign": "+3.134.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 80320000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 80342000,
         "date": "3 dic 2025"
@@ -2250,6 +2254,10 @@
       {
         "value": 83397000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 83476000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2265,36 +2273,36 @@
     "52375": {
       "id": 52375,
       "id_team": 3,
-      "id_match": 39778,
-      "id_gameweek": 4064,
+      "id_match": 39696,
+      "id_gameweek": 4056,
       "id_home": 3,
-      "id_away": 2,
+      "id_away": 5,
       "date": {
-        "ts": 1796243400,
-        "text": "Hoy 21:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796500800,
+        "text": "sáb 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:30",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "21:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
       "home": "Barcelona",
-      "away": "Atlético",
+      "away": "Celta",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     }
   },
   "starter": false,
   "home": {
     "52375": {
       "id": 52375,
-      "points": 83,
-      "avg": 11.8571
+      "points": 98,
+      "avg": 12.25
     }
   },
   "away": {

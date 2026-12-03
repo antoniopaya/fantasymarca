@@ -3,15 +3,15 @@
     "id": 5917,
     "name": "Igor Zubeldia",
     "position": 2,
-    "points": 34,
-    "avg": 3.8,
+    "points": 33,
+    "avg": 3.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/5917.png?version=20251004233803",
     "isFavorite": 0,
-    "value": 7409000,
-    "previousValue": 7629000,
+    "value": 7152000,
+    "previousValue": 7409000,
     "videoFrame": null,
     "team": {
       "id": 16,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 7409000,
+      "floor": 7152000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 3,
       "shield2WeeksSku": "shield_t3_2w",
       "shield1MonthSku": "shield_t3_1m",
-      "value": 11113500,
+      "value": 10728000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 7409000,
+      "price": 7152000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 180,
       "weight": 75
     },
-    "clausesRanking": 188
+    "clausesRanking": 242
   },
   "id": 5917,
   "player_extra": {
-    "matches": 9,
+    "matches": 10,
     "goals": 0,
-    "cards": 3
+    "cards": 4
   },
   "points": [
     {
@@ -457,12 +457,15 @@
       "startDate": "2026-12-02 19:00:00",
       "endDate": "2027-02-07 20:00:00",
       "points": {
-        "points": null,
+        "points": -1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow",
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -710,10 +713,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 34,
-      "avg": 3.7778,
+      "points": 33,
+      "avg": 3.3,
       "id_team": 16,
-      "last_gameweek": 13
+      "last_gameweek": 23
     },
     {
       "season": "25/26",
@@ -740,35 +743,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 7629000,
-      "change": -220000,
-      "sign": -220
+      "value": 7409000,
+      "change": -257000,
+      "sign": -257
     },
     {
       "time": "Una semana",
-      "value": 7580000,
-      "change": -171000,
-      "sign": -171
+      "value": 7747000,
+      "change": -595000,
+      "sign": -595
     },
     {
       "time": "Un mes",
-      "value": 5949000,
-      "change": 1460000,
-      "sign": "+1.460.000"
+      "value": 5701000,
+      "change": 1451000,
+      "sign": "+1.451.000"
     },
     {
       "time": "Un año",
-      "value": 12430000,
-      "change": -5021000,
-      "sign": "-5.021.000"
+      "value": 12054000,
+      "change": -4902000,
+      "sign": "-4.902.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 12430000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 12054000,
         "date": "3 dic 2025"
@@ -2228,6 +2227,10 @@
       {
         "value": 7409000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 7152000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2243,36 +2246,36 @@
     "5917": {
       "id": 5917,
       "id_team": 16,
-      "id_match": 39781,
-      "id_gameweek": 4064,
-      "id_home": 16,
-      "id_away": 15,
+      "id_match": 39702,
+      "id_gameweek": 4056,
+      "id_home": 20,
+      "id_away": 16,
       "date": {
-        "ts": 1796234400,
-        "text": "Hoy 19:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796491800,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "19:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "18:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     }
   },
   "starter": false,
   "home": {
     "5917": {
       "id": 5917,
-      "points": 23,
-      "avg": 5.75
+      "points": 22,
+      "avg": 4.4
     }
   },
   "away": {

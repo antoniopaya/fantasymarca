@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/15342.png?version=20251004233329",
     "isFavorite": 0,
-    "value": 18735000,
-    "previousValue": 19657000,
+    "value": 17850000,
+    "previousValue": 18735000,
     "videoFrame": null,
     "team": {
       "id": 16,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 18735000,
+      "floor": 17850000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 28102500,
+      "value": 26775000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 18735000,
+      "price": 17850000,
       "loanable": null
     },
     "bid": {
@@ -488,8 +488,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 314675,
+        "id_player": 15342,
+        "category": "injury",
+        "description": "Rotura en los isquiotibiales",
+        "duration": "Baja hasta Mayo",
+        "since": "2026-12-01 08:53:24",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -767,35 +776,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 19657000,
-      "change": -922000,
-      "sign": -922
+      "value": 18735000,
+      "change": -885000,
+      "sign": -885
     },
     {
       "time": "Una semana",
-      "value": 22882000,
-      "change": -4147000,
-      "sign": "-4.147.000"
+      "value": 22310000,
+      "change": -4460000,
+      "sign": "-4.460.000"
     },
     {
       "time": "Un mes",
-      "value": 35656000,
-      "change": -16921000,
-      "sign": "-16.921.000"
+      "value": 35025000,
+      "change": -17175000,
+      "sign": "-17.175.000"
     },
     {
       "time": "Un año",
-      "value": 37441000,
-      "change": -18706000,
-      "sign": "-18.706.000"
+      "value": 38189000,
+      "change": -20339000,
+      "sign": "-20.339.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 37441000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 38189000,
         "date": "3 dic 2025"
@@ -2255,6 +2260,10 @@
       {
         "value": 18735000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 17850000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2262,36 +2271,36 @@
       "date": "18 dic 2025"
     },
     "min": {
-      "value": 18735000,
-      "date": "2 dic 2026"
+      "value": 17850000,
+      "date": "3 dic 2026"
     }
   },
   "next_match": {
     "15342": {
       "id": 15342,
       "id_team": 16,
-      "id_match": 39781,
-      "id_gameweek": 4064,
-      "id_home": 16,
-      "id_away": 15,
+      "id_match": 39702,
+      "id_gameweek": 4056,
+      "id_home": 20,
+      "id_away": 16,
       "date": {
-        "ts": 1796234400,
-        "text": "Hoy 19:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796491800,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "19:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "18:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     }
   },
   "starter": false,

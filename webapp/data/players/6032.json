@@ -3,15 +3,15 @@
     "id": 6032,
     "name": "Alex Remiro",
     "position": 1,
-    "points": 47,
-    "avg": 3.6,
+    "points": 48,
+    "avg": 3.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/6032.png?version=20251004233029",
     "isFavorite": 0,
-    "value": 26848000,
-    "previousValue": 27308000,
+    "value": 26392000,
+    "previousValue": 26848000,
     "videoFrame": null,
     "team": {
       "id": 16,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 26848000,
+      "floor": 26392000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 40272000,
+      "value": 39588000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 26848000,
+      "price": 26392000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 191,
       "weight": 80
     },
-    "clausesRanking": 302
+    "clausesRanking": 280
   },
   "id": 6032,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 0,
     "cards": 1
   },
@@ -438,12 +438,12 @@
       "startDate": "2026-12-02 19:00:00",
       "endDate": "2027-02-07 20:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -691,10 +691,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 47,
-      "avg": 3.6154,
+      "points": 48,
+      "avg": 3.4286,
       "id_team": 16,
-      "last_gameweek": 14
+      "last_gameweek": 23
     },
     {
       "season": "25/26",
@@ -721,35 +721,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 27308000,
-      "change": -460000,
-      "sign": -460
+      "value": 26848000,
+      "change": -456000,
+      "sign": -456
     },
     {
       "time": "Una semana",
-      "value": 29422000,
-      "change": -2574000,
-      "sign": "-2.574.000"
+      "value": 29077000,
+      "change": -2685000,
+      "sign": "-2.685.000"
     },
     {
       "time": "Un mes",
-      "value": 30767000,
-      "change": -3919000,
-      "sign": "-3.919.000"
+      "value": 30885000,
+      "change": -4493000,
+      "sign": "-4.493.000"
     },
     {
       "time": "Un año",
-      "value": 18690000,
-      "change": 8158000,
-      "sign": "+8.158.000"
+      "value": 18819000,
+      "change": 7573000,
+      "sign": "+7.573.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 18690000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 18819000,
         "date": "3 dic 2025"
@@ -2209,6 +2205,10 @@
       {
         "value": 26848000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 26392000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2224,36 +2224,36 @@
     "6032": {
       "id": 6032,
       "id_team": 16,
-      "id_match": 39781,
-      "id_gameweek": 4064,
-      "id_home": 16,
-      "id_away": 15,
+      "id_match": 39702,
+      "id_gameweek": 4056,
+      "id_home": 20,
+      "id_away": 16,
       "date": {
-        "ts": 1796234400,
-        "text": "Hoy 19:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796491800,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "19:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "18:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": 0,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     }
   },
   "starter": false,
   "home": {
     "6032": {
       "id": 6032,
-      "points": 35,
-      "avg": 5
+      "points": 36,
+      "avg": 4.5
     }
   },
   "away": {

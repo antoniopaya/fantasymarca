@@ -5,17 +5,13 @@
     "position": 2,
     "points": 41,
     "avg": 3.4,
-    "status": "five",
+    "status": null,
     "id_competition": 1,
-    "injury": {
-      "category": "five",
-      "description": "Acumulación de tarjetas",
-      "duration": "Baja esta jornada"
-    },
+    "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/56925.png?version=20251004233907",
     "isFavorite": 0,
-    "value": 16003000,
-    "previousValue": 16745000,
+    "value": 15340000,
+    "previousValue": 16003000,
     "videoFrame": null,
     "team": {
       "id": 16,
@@ -38,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 16003000,
+      "floor": 15340000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 24004500,
+      "value": 23010000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 16003000,
+      "price": 15340000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +68,7 @@
       "height": 176,
       "weight": 71
     },
-    "clausesRanking": 296
+    "clausesRanking": 287
   },
   "id": 56925,
   "player_extra": {
@@ -474,7 +470,7 @@
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -752,35 +748,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 16745000,
-      "change": -742000,
-      "sign": -742
+      "value": 16003000,
+      "change": -663000,
+      "sign": -663
     },
     {
       "time": "Una semana",
-      "value": 19420000,
-      "change": -3417000,
-      "sign": "-3.417.000"
+      "value": 18897000,
+      "change": -3557000,
+      "sign": "-3.557.000"
     },
     {
       "time": "Un mes",
-      "value": 13100000,
-      "change": 2903000,
-      "sign": "+2.903.000"
+      "value": 13466000,
+      "change": 1874000,
+      "sign": "+1.874.000"
     },
     {
       "time": "Un año",
-      "value": 11378000,
-      "change": 4625000,
-      "sign": "+4.625.000"
+      "value": 11297000,
+      "change": 4043000,
+      "sign": "+4.043.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 11378000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 11297000,
         "date": "3 dic 2025"
@@ -2240,6 +2232,10 @@
       {
         "value": 16003000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 15340000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2255,28 +2251,28 @@
     "56925": {
       "id": 56925,
       "id_team": 16,
-      "id_match": 39781,
-      "id_gameweek": 4064,
-      "id_home": 16,
-      "id_away": 15,
+      "id_match": 39702,
+      "id_gameweek": 4056,
+      "id_home": 20,
+      "id_away": 16,
       "date": {
-        "ts": 1796234400,
-        "text": "Hoy 19:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1796491800,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "19:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "18:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     }
   },
   "starter": false,

@@ -3,15 +3,15 @@
     "id": 4764213,
     "name": "Gabriel Jesus",
     "position": 4,
-    "points": 37,
-    "avg": 5.3,
+    "points": 38,
+    "avg": 4.8,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/4764213.png?version=20260901151907",
     "isFavorite": 0,
-    "value": 21891000,
-    "previousValue": 22338000,
+    "value": 21508000,
+    "previousValue": 21891000,
     "videoFrame": null,
     "team": {
       "id": 3,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 21891000,
+      "floor": 21508000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 32836500,
+      "value": 32262000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 21891000,
+      "price": 21508000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 175,
       "weight": null
     },
-    "clausesRanking": 346
+    "clausesRanking": 328
   },
   "id": 4764213,
   "player_extra": {
-    "matches": 7,
+    "matches": 8,
     "goals": 3,
     "cards": 0
   },
@@ -454,12 +454,14 @@
       "startDate": "2026-12-02 19:00:00",
       "endDate": "2027-02-07 20:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -707,30 +709,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 37,
-      "avg": 5.2857,
+      "points": 38,
+      "avg": 4.75,
       "id_team": 3,
-      "last_gameweek": 11
+      "last_gameweek": 23
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 22338000,
-      "change": -447000,
-      "sign": -447
+      "value": 21891000,
+      "change": -383000,
+      "sign": -383
     },
     {
       "time": "Una semana",
-      "value": 25050000,
-      "change": -3159000,
-      "sign": "-3.159.000"
+      "value": 24595000,
+      "change": -3087000,
+      "sign": "-3.087.000"
     },
     {
       "time": "Un mes",
-      "value": 30900000,
-      "change": -9009000,
-      "sign": "-9.009.000"
+      "value": 31086000,
+      "change": -9578000,
+      "sign": "-9.578.000"
     }
   ],
   "values_chart": {
@@ -1102,6 +1104,10 @@
       {
         "value": 21891000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 21508000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -1117,36 +1123,36 @@
     "4764213": {
       "id": 4764213,
       "id_team": 3,
-      "id_match": 39778,
-      "id_gameweek": 4064,
+      "id_match": 39696,
+      "id_gameweek": 4056,
       "id_home": 3,
-      "id_away": 2,
+      "id_away": 5,
       "date": {
-        "ts": 1796243400,
-        "text": "Hoy 21:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796500800,
+        "text": "sáb 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:30",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "21:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": null,
+      "confirmed": 0,
       "minute": null,
       "home": "Barcelona",
-      "away": "Atlético",
+      "away": "Celta",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     }
   },
   "starter": false,
   "home": {
     "4764213": {
       "id": 4764213,
-      "points": 26,
-      "avg": 6.5
+      "points": 27,
+      "avg": 5.4
     }
   },
   "away": {

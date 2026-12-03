@@ -3,19 +3,19 @@
     "id": 48556,
     "name": "Andreas Christensen",
     "position": 2,
-    "points": 27,
-    "avg": 3.4,
+    "points": 29,
+    "avg": 3.2,
     "status": "doubt",
     "id_competition": 1,
     "injury": {
       "category": "doubt",
-      "description": "Contusión",
+      "description": "Molestias",
       "duration": "Duda esta jornada"
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/48556.png?version=20260217183949",
     "isFavorite": 0,
-    "value": 3182000,
-    "previousValue": 3087000,
+    "value": 3273000,
+    "previousValue": 3182000,
     "videoFrame": null,
     "team": {
       "id": 3,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 3182000,
+      "floor": 3273000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 4773000,
+      "value": 4909500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 3182000,
+      "price": 3273000,
       "loanable": null
     },
     "bid": {
@@ -72,11 +72,11 @@
       "height": 188,
       "weight": 78
     },
-    "clausesRanking": 241
+    "clausesRanking": 218
   },
   "id": 48556,
   "player_extra": {
-    "matches": 8,
+    "matches": 9,
     "goals": 0,
     "cards": 0
   },
@@ -487,12 +487,14 @@
       "startDate": "2026-12-02 19:00:00",
       "endDate": "2027-02-07 20:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -740,10 +742,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 27,
-      "avg": 3.375,
+      "points": 29,
+      "avg": 3.2222,
       "id_team": 3,
-      "last_gameweek": 14
+      "last_gameweek": 23
     },
     {
       "season": "25/26",
@@ -770,35 +772,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 3087000,
-      "change": 95000,
-      "sign": 95
+      "value": 3182000,
+      "change": 91000,
+      "sign": 91
     },
     {
       "time": "Una semana",
-      "value": 3772000,
-      "change": -590000,
-      "sign": -590
+      "value": 3610000,
+      "change": -337000,
+      "sign": -337
     },
     {
       "time": "Un mes",
-      "value": 1207000,
-      "change": 1975000,
-      "sign": "+1.975.000"
+      "value": 1280000,
+      "change": 1993000,
+      "sign": "+1.993.000"
     },
     {
       "time": "Un año",
-      "value": 1241000,
-      "change": 1941000,
-      "sign": "+1.941.000"
+      "value": 1272000,
+      "change": 2001000,
+      "sign": "+2.001.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 1241000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 1272000,
         "date": "3 dic 2025"
@@ -2258,6 +2256,10 @@
       {
         "value": 3182000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 3273000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2273,36 +2275,36 @@
     "48556": {
       "id": 48556,
       "id_team": 3,
-      "id_match": 39778,
-      "id_gameweek": 4064,
+      "id_match": 39696,
+      "id_gameweek": 4056,
       "id_home": 3,
-      "id_away": 2,
+      "id_away": 5,
       "date": {
-        "ts": 1796243400,
-        "text": "Hoy 21:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796500800,
+        "text": "sáb 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:30",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "21:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
       "home": "Barcelona",
-      "away": "Atlético",
+      "away": "Celta",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     }
   },
   "starter": false,
   "home": {
     "48556": {
       "id": 48556,
-      "points": 3,
-      "avg": 1.5
+      "points": 5,
+      "avg": 1.6667
     }
   },
   "away": {

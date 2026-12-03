@@ -3,15 +3,15 @@
     "id": 29222,
     "name": "Giuliano Simeone",
     "position": 3,
-    "points": 86,
-    "avg": 6.1,
+    "points": 87,
+    "avg": 5.8,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/29222.png?version=20251003193744",
     "isFavorite": 0,
-    "value": 46829000,
-    "previousValue": 46940000,
+    "value": 46536000,
+    "previousValue": 46829000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 46829000,
+      "floor": 46536000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 70243500,
+      "value": 69804000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 46829000,
+      "price": 46536000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 173,
       "weight": null
     },
-    "clausesRanking": 94
+    "clausesRanking": 109
   },
   "id": 29222,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 4,
     "cards": 1
   },
@@ -460,12 +460,12 @@
       "startDate": "2026-12-02 19:00:00",
       "endDate": "2027-02-07 20:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 3,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     },
@@ -713,10 +713,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 86,
-      "avg": 6.1429,
+      "points": 87,
+      "avg": 5.8,
       "id_team": 2,
-      "last_gameweek": 14
+      "last_gameweek": 23
     },
     {
       "season": "25/26",
@@ -743,35 +743,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 46940000,
-      "change": -111000,
-      "sign": -111
+      "value": 46829000,
+      "change": -293000,
+      "sign": -293
     },
     {
       "time": "Una semana",
-      "value": 46589000,
-      "change": 240000,
-      "sign": 240
+      "value": 46813000,
+      "change": -277000,
+      "sign": -277
     },
     {
       "time": "Un mes",
-      "value": 40983000,
-      "change": 5846000,
-      "sign": "+5.846.000"
+      "value": 41188000,
+      "change": 5348000,
+      "sign": "+5.348.000"
     },
     {
       "time": "Un año",
-      "value": 48172000,
-      "change": -1343000,
-      "sign": "-1.343.000"
+      "value": 48005000,
+      "change": -1469000,
+      "sign": "-1.469.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 48172000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 48005000,
         "date": "3 dic 2025"
@@ -2231,11 +2227,15 @@
       {
         "value": 46829000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 46536000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
-      "value": 48172000,
-      "date": "2 dic 2025"
+      "value": 48005000,
+      "date": "3 dic 2025"
     },
     "min": {
       "value": 18223000,
@@ -2246,28 +2246,28 @@
     "29222": {
       "id": 29222,
       "id_team": 2,
-      "id_match": 39778,
-      "id_gameweek": 4064,
-      "id_home": 3,
-      "id_away": 2,
+      "id_match": 39694,
+      "id_gameweek": 4056,
+      "id_home": 2,
+      "id_away": 4,
       "date": {
-        "ts": 1796243400,
-        "text": "Hoy 21:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796587200,
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:30",
-          "format": "'Hoy'"
+          "date": "dom",
+          "time": "21:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": 0,
       "minute": null,
-      "home": "Barcelona",
-      "away": "Atlético",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "home": "Atlético",
+      "away": "Betis",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     }
   },
   "starter": false,
@@ -2281,8 +2281,8 @@
   "away": {
     "29222": {
       "id": 29222,
-      "points": 49,
-      "avg": 6.125
+      "points": 50,
+      "avg": 5.5556
     }
   },
   "owners": [],

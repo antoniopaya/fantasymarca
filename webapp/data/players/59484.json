@@ -5,17 +5,17 @@
     "position": 3,
     "points": 47,
     "avg": 4.3,
-    "status": "injury",
+    "status": "doubt",
     "id_competition": 1,
     "injury": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Molestias",
-      "duration": "Baja esta jornada"
+      "duration": "Duda esta jornada"
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/59484.png?version=20260217184633",
     "isFavorite": 0,
-    "value": 16608000,
-    "previousValue": 17206000,
+    "value": 15916000,
+    "previousValue": 16608000,
     "videoFrame": null,
     "team": {
       "id": 3,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 16608000,
+      "floor": 15916000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 24912000,
+      "value": 23874000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 16608000,
+      "price": 15916000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
       "height": 193,
       "weight": null
     },
-    "clausesRanking": 271
+    "clausesRanking": null
   },
   "id": 59484,
   "player_extra": {
@@ -479,8 +479,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 314719,
+        "id_player": 59484,
+        "category": "injury",
+        "description": "Molestias",
+        "duration": "Duda esta jornada",
+        "since": "2026-12-01 17:52:35",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -751,35 +760,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 17206000,
-      "change": -598000,
-      "sign": -598
+      "value": 16608000,
+      "change": -692000,
+      "sign": -692
     },
     {
       "time": "Una semana",
-      "value": 20391000,
-      "change": -3783000,
-      "sign": "-3.783.000"
+      "value": 20311000,
+      "change": -4395000,
+      "sign": "-4.395.000"
     },
     {
       "time": "Un mes",
-      "value": 9836000,
-      "change": 6772000,
-      "sign": "+6.772.000"
+      "value": 9632000,
+      "change": 6284000,
+      "sign": "+6.284.000"
     },
     {
       "time": "Un año",
-      "value": 538000,
-      "change": 16070000,
-      "sign": "+16.070.000"
+      "value": 621000,
+      "change": 15295000,
+      "sign": "+15.295.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 538000,
-        "date": "2 dic 2025"
-      },
       {
         "value": 621000,
         "date": "3 dic 2025"
@@ -2239,6 +2244,10 @@
       {
         "value": 16608000,
         "date": "2 dic 2026"
+      },
+      {
+        "value": 15916000,
+        "date": "3 dic 2026"
       }
     ],
     "max": {
@@ -2254,28 +2263,28 @@
     "59484": {
       "id": 59484,
       "id_team": 3,
-      "id_match": 39778,
-      "id_gameweek": 4064,
+      "id_match": 39696,
+      "id_gameweek": 4056,
       "id_home": 3,
-      "id_away": 2,
+      "id_away": 5,
       "date": {
-        "ts": 1796243400,
-        "text": "Hoy 21:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1796500800,
+        "text": "sáb 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:30",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "21:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
       "home": "Barcelona",
-      "away": "Atlético",
+      "away": "Celta",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     }
   },
   "starter": false,
