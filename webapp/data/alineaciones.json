@@ -1,10 +1,10 @@
 {
  "jornada": 15,
- "scraped_at": "2026-12-04T06:51+00:00",
+ "scraped_at": "2026-12-04T09:52+00:00",
  "sources": {
   "futbolfantasy": 20,
   "analiticafantasy": 20,
-  "analiticafantasy_at": "2026-12-04T06:51+00:00"
+  "analiticafantasy_at": "2026-12-04T09:52+00:00"
  },
  "teams": {
   "1": [
@@ -499,10 +499,10 @@
     "prob_ff": 50,
     "prob_af": 50,
     "starter_ff": false,
-    "starter_af": true,
+    "starter_af": false,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 4836153,
@@ -512,10 +512,10 @@
     "prob_ff": 50,
     "prob_af": 50,
     "starter_ff": true,
-    "starter_af": false,
+    "starter_af": true,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 15338,
@@ -806,6 +806,19 @@
     "discrepancy": false
    },
    {
+    "id": 59415,
+    "name": "Dani Olmo",
+    "prob": 40,
+    "status": "suplente",
+    "prob_ff": 40,
+    "prob_af": 40,
+    "starter_ff": false,
+    "starter_af": false,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": false
+   },
+   {
     "id": 18186,
     "name": "Jules Koundé",
     "prob": 30,
@@ -815,32 +828,6 @@
     "starter_ff": false,
     "starter_af": null,
     "af_info": null,
-    "sanctioned": false,
-    "discrepancy": true
-   },
-   {
-    "id": 59415,
-    "name": "Dani Olmo",
-    "prob": 25,
-    "status": "suplente",
-    "prob_ff": 40,
-    "prob_af": 10,
-    "starter_ff": false,
-    "starter_af": null,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
-    "id": 52375,
-    "name": "Lamine Yamal",
-    "prob": 25,
-    "status": "suplente",
-    "prob_ff": 0,
-    "prob_af": 50,
-    "starter_ff": false,
-    "starter_af": false,
-    "af_info": "Fatiga muscular",
     "sanctioned": false,
     "discrepancy": true
    },
@@ -938,6 +925,19 @@
    {
     "id": 71179,
     "name": "Hamza Abdelkarim",
+    "prob": 5,
+    "status": "suplente",
+    "prob_ff": 0,
+    "prob_af": 10,
+    "starter_ff": false,
+    "starter_af": null,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": false
+   },
+   {
+    "id": 52375,
+    "name": "Lamine Yamal",
     "prob": 5,
     "status": "suplente",
     "prob_ff": 0,
@@ -1211,6 +1211,19 @@
     "discrepancy": false
    },
    {
+    "id": 96,
+    "name": "Dani Ceballos",
+    "prob": 20,
+    "status": "suplente",
+    "prob_ff": 10,
+    "prob_af": 30,
+    "starter_ff": false,
+    "starter_af": false,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": false
+   },
+   {
     "id": 64562,
     "name": "Nelson Deossa",
     "prob": 15,
@@ -1239,19 +1252,6 @@
    {
     "id": 68677,
     "name": "Álvaro Fidalgo",
-    "prob": 10,
-    "status": "suplente",
-    "prob_ff": 10,
-    "prob_af": 10,
-    "starter_ff": false,
-    "starter_af": null,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
-    "id": 96,
-    "name": "Dani Ceballos",
     "prob": 10,
     "status": "suplente",
     "prob_ff": 10,
@@ -1454,10 +1454,10 @@
     "prob_ff": 50,
     "prob_af": 50,
     "starter_ff": true,
-    "starter_af": false,
+    "starter_af": true,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 18531,
@@ -1506,10 +1506,10 @@
     "prob_ff": 30,
     "prob_af": 50,
     "starter_ff": false,
-    "starter_af": true,
+    "starter_af": false,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 68516,
@@ -2077,10 +2077,10 @@
    {
     "id": 60888,
     "name": "Roberto Fernández",
-    "prob": 80,
+    "prob": 75,
     "status": "titular",
     "prob_ff": 80,
-    "prob_af": 80,
+    "prob_af": 70,
     "starter_ff": true,
     "starter_af": true,
     "af_info": null,
@@ -2114,12 +2114,25 @@
     "discrepancy": false
    },
    {
-    "id": 29163,
-    "name": "Omar El Hilali",
-    "prob": 70,
+    "id": 17568,
+    "name": "Pol Lozano",
+    "prob": 60,
     "status": "titular",
     "prob_ff": 70,
-    "prob_af": 70,
+    "prob_af": 50,
+    "starter_ff": true,
+    "starter_af": false,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": true
+   },
+   {
+    "id": 29163,
+    "name": "Omar El Hilali",
+    "prob": 60,
+    "status": "titular",
+    "prob_ff": 70,
+    "prob_af": 50,
     "starter_ff": true,
     "starter_af": true,
     "af_info": null,
@@ -2127,12 +2140,12 @@
     "discrepancy": false
    },
    {
-    "id": 17568,
-    "name": "Pol Lozano",
-    "prob": 60,
+    "id": 66706,
+    "name": "Javier Hernández",
+    "prob": 55,
     "status": "titular",
-    "prob_ff": 70,
-    "prob_af": 50,
+    "prob_ff": 50,
+    "prob_af": 60,
     "starter_ff": true,
     "starter_af": true,
     "af_info": null,
@@ -2158,19 +2171,6 @@
     "prob": 55,
     "status": "titular",
     "prob_ff": 60,
-    "prob_af": 50,
-    "starter_ff": true,
-    "starter_af": true,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
-    "id": 66706,
-    "name": "Javier Hernández",
-    "prob": 50,
-    "status": "titular",
-    "prob_ff": 50,
     "prob_af": 50,
     "starter_ff": true,
     "starter_af": true,
@@ -2231,12 +2231,12 @@
     "discrepancy": false
    },
    {
-    "id": 63727,
-    "name": "Marcos Fernández",
-    "prob": 35,
+    "id": 53095,
+    "name": "Bryan Zaragoza",
+    "prob": 45,
     "status": "suplente",
-    "prob_ff": 30,
-    "prob_af": 40,
+    "prob_ff": 40,
+    "prob_af": 50,
     "starter_ff": false,
     "starter_af": false,
     "af_info": null,
@@ -2246,25 +2246,25 @@
    {
     "id": 71149,
     "name": "Gabriel Moscardo",
-    "prob": 30,
+    "prob": 40,
     "status": "suplente",
     "prob_ff": 30,
-    "prob_af": 30,
+    "prob_af": 50,
     "starter_ff": false,
-    "starter_af": false,
+    "starter_af": true,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": false
+    "discrepancy": true
    },
    {
-    "id": 53095,
-    "name": "Bryan Zaragoza",
-    "prob": 25,
+    "id": 63727,
+    "name": "Marcos Fernández",
+    "prob": 35,
     "status": "suplente",
-    "prob_ff": 40,
-    "prob_af": 10,
+    "prob_ff": 30,
+    "prob_af": 40,
     "starter_ff": false,
-    "starter_af": null,
+    "starter_af": false,
     "af_info": null,
     "sanctioned": false,
     "discrepancy": false
@@ -2540,7 +2540,7 @@
     "prob_af": 50,
     "starter_ff": false,
     "starter_af": false,
-    "af_info": "Molestias físicas",
+    "af_info": null,
     "sanctioned": false,
     "discrepancy": false
    },
@@ -3141,10 +3141,10 @@
     "prob_ff": 50,
     "prob_af": 50,
     "starter_ff": false,
-    "starter_af": true,
+    "starter_af": false,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 27861,
@@ -3180,10 +3180,10 @@
     "prob_ff": 50,
     "prob_af": 50,
     "starter_ff": true,
-    "starter_af": false,
+    "starter_af": true,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 71002,
@@ -3199,26 +3199,13 @@
     "discrepancy": false
    },
    {
-    "id": 51060,
-    "name": "Juan Cruz",
-    "prob": 35,
+    "id": 71000,
+    "name": "Rafa Rodríguez",
+    "prob": 40,
     "status": "suplente",
     "prob_ff": 30,
-    "prob_af": 40,
+    "prob_af": 50,
     "starter_ff": false,
-    "starter_af": false,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
-    "id": 70998,
-    "name": "Izan Merino",
-    "prob": 30,
-    "status": "suplente",
-    "prob_ff": 0,
-    "prob_af": 60,
-    "starter_ff": null,
     "starter_af": true,
     "af_info": null,
     "sanctioned": false,
@@ -3238,8 +3225,8 @@
     "discrepancy": true
    },
    {
-    "id": 71000,
-    "name": "Rafa Rodríguez",
+    "id": 51060,
+    "name": "Juan Cruz",
     "prob": 20,
     "status": "suplente",
     "prob_ff": 30,
@@ -4180,19 +4167,6 @@
     "discrepancy": false
    },
    {
-    "id": 59623,
-    "name": "Jon Martín",
-    "prob": 60,
-    "status": "titular",
-    "prob_ff": 50,
-    "prob_af": 70,
-    "starter_ff": false,
-    "starter_af": true,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": true
-   },
-   {
     "id": 59789,
     "name": "Orri Steinn Óskarsson",
     "prob": 50,
@@ -4213,10 +4187,10 @@
     "prob_ff": 50,
     "prob_af": 50,
     "starter_ff": false,
-    "starter_af": true,
+    "starter_af": false,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 5917,
@@ -4232,6 +4206,19 @@
     "discrepancy": true
    },
    {
+    "id": 59623,
+    "name": "Jon Martín",
+    "prob": 50,
+    "status": "titular",
+    "prob_ff": 50,
+    "prob_af": 50,
+    "starter_ff": false,
+    "starter_af": true,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": true
+   },
+   {
     "id": 28776,
     "name": "Beñat Turrientes",
     "prob": 50,
@@ -4239,10 +4226,10 @@
     "prob_ff": 50,
     "prob_af": 50,
     "starter_ff": true,
-    "starter_af": false,
+    "starter_af": true,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 59371,
@@ -4540,10 +4527,10 @@
     "prob_ff": 70,
     "prob_af": 50,
     "starter_ff": true,
-    "starter_af": false,
+    "starter_af": true,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 56632,
@@ -4553,10 +4540,10 @@
     "prob_ff": 30,
     "prob_af": 50,
     "starter_ff": false,
-    "starter_af": true,
+    "starter_af": false,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 22495,
@@ -4795,19 +4782,6 @@
     "discrepancy": false
    },
    {
-    "id": 31226,
-    "name": "Arnaut Danjuma",
-    "prob": 70,
-    "status": "titular",
-    "prob_ff": 70,
-    "prob_af": 70,
-    "starter_ff": true,
-    "starter_af": true,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
     "id": 48486,
     "name": "José Manuel Copete",
     "prob": 70,
@@ -4847,12 +4821,12 @@
     "discrepancy": false
    },
    {
-    "id": 48205,
-    "name": "Arnau Martínez",
-    "prob": 55,
+    "id": 31226,
+    "name": "Arnaut Danjuma",
+    "prob": 60,
     "status": "titular",
-    "prob_ff": 50,
-    "prob_af": 60,
+    "prob_ff": 70,
+    "prob_af": 50,
     "starter_ff": true,
     "starter_af": true,
     "af_info": null,
@@ -4886,6 +4860,19 @@
     "discrepancy": false
    },
    {
+    "id": 48205,
+    "name": "Arnau Martínez",
+    "prob": 50,
+    "status": "titular",
+    "prob_ff": 50,
+    "prob_af": 50,
+    "starter_ff": true,
+    "starter_af": false,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": true
+   },
+   {
     "id": 11866,
     "name": "Hugo Duro",
     "prob": 50,
@@ -4901,10 +4888,23 @@
    {
     "id": 8953,
     "name": "Pablo Maffeo",
-    "prob": 45,
-    "status": "suplente",
+    "prob": 50,
+    "status": "titular",
     "prob_ff": 50,
-    "prob_af": 40,
+    "prob_af": 50,
+    "starter_ff": false,
+    "starter_af": true,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": true
+   },
+   {
+    "id": 65090,
+    "name": "Filip Ugrinic",
+    "prob": 40,
+    "status": "suplente",
+    "prob_ff": 30,
+    "prob_af": 50,
     "starter_ff": false,
     "starter_af": false,
     "af_info": null,
@@ -4923,19 +4923,6 @@
     "af_info": null,
     "sanctioned": false,
     "discrepancy": true
-   },
-   {
-    "id": 65090,
-    "name": "Filip Ugrinic",
-    "prob": 20,
-    "status": "suplente",
-    "prob_ff": 30,
-    "prob_af": 10,
-    "starter_ff": false,
-    "starter_af": null,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
    },
    {
     "id": 71038,
@@ -5566,19 +5553,6 @@
     "discrepancy": false
    },
    {
-    "id": 65669,
-    "name": "Grady Diangana",
-    "prob": 40,
-    "status": "suplente",
-    "prob_ff": 30,
-    "prob_af": 50,
-    "starter_ff": false,
-    "starter_af": false,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
     "id": 12949,
     "name": "Thomas Lemar",
     "prob": 35,
@@ -5588,6 +5562,32 @@
     "starter_ff": false,
     "starter_af": false,
     "af_info": "Pinchazo en el isquiotibial.",
+    "sanctioned": false,
+    "discrepancy": false
+   },
+   {
+    "id": 68465,
+    "name": "Abiel Osorio",
+    "prob": 35,
+    "status": "suplente",
+    "prob_ff": 30,
+    "prob_af": 40,
+    "starter_ff": false,
+    "starter_af": false,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": false
+   },
+   {
+    "id": 65669,
+    "name": "Grady Diangana",
+    "prob": 20,
+    "status": "suplente",
+    "prob_ff": 30,
+    "prob_af": 10,
+    "starter_ff": false,
+    "starter_af": null,
+    "af_info": null,
     "sanctioned": false,
     "discrepancy": false
    },
@@ -5607,19 +5607,6 @@
    {
     "id": 239,
     "name": "Pedro Bigas",
-    "prob": 20,
-    "status": "suplente",
-    "prob_ff": 30,
-    "prob_af": 10,
-    "starter_ff": false,
-    "starter_af": null,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
-    "id": 68465,
-    "name": "Abiel Osorio",
     "prob": 20,
     "status": "suplente",
     "prob_ff": 30,
@@ -5908,51 +5895,38 @@
    {
     "id": 392,
     "name": "Denis Suárez",
-    "prob": 60,
+    "prob": 50,
     "status": "titular",
     "prob_ff": 50,
-    "prob_af": 70,
+    "prob_af": 50,
     "starter_ff": true,
-    "starter_af": true,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
-    "id": 68652,
-    "name": "Ville Koski",
-    "prob": 60,
-    "status": "titular",
-    "prob_ff": 50,
-    "prob_af": 70,
-    "starter_ff": true,
-    "starter_af": true,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
-    "id": 5920,
-    "name": "Carles Aleñá",
-    "prob": 30,
-    "status": "suplente",
-    "prob_ff": 50,
-    "prob_af": 10,
-    "starter_ff": false,
-    "starter_af": null,
+    "starter_af": false,
     "af_info": null,
     "sanctioned": false,
     "discrepancy": true
    },
    {
-    "id": 3060,
-    "name": "Mariano Díaz",
-    "prob": 30,
-    "status": "suplente",
+    "id": 5920,
+    "name": "Carles Aleñá",
+    "prob": 50,
+    "status": "titular",
     "prob_ff": 50,
-    "prob_af": 10,
+    "prob_af": 50,
     "starter_ff": false,
-    "starter_af": null,
+    "starter_af": true,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": true
+   },
+   {
+    "id": 68652,
+    "name": "Ville Koski",
+    "prob": 50,
+    "status": "titular",
+    "prob_ff": 50,
+    "prob_af": 50,
+    "starter_ff": true,
+    "starter_af": false,
     "af_info": null,
     "sanctioned": false,
     "discrepancy": true
@@ -5960,6 +5934,19 @@
    {
     "id": 78394,
     "name": "Nicolás Valentini",
+    "prob": 50,
+    "status": "titular",
+    "prob_ff": 50,
+    "prob_af": 50,
+    "starter_ff": false,
+    "starter_af": true,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": true
+   },
+   {
+    "id": 3060,
+    "name": "Mariano Díaz",
     "prob": 30,
     "status": "suplente",
     "prob_ff": 50,
