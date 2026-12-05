@@ -3,15 +3,15 @@
     "id": 28780,
     "name": "Luismi Cruz",
     "position": 3,
-    "points": 60,
-    "avg": 4.3,
+    "points": 62,
+    "avg": 4.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/28780.png?version=20260621103122",
     "isFavorite": 0,
-    "value": 10975000,
-    "previousValue": 11210000,
+    "value": 10604000,
+    "previousValue": 10975000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 10975000,
+      "floor": 10604000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 16462500,
+      "value": 15906000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 10975000,
+      "price": 10604000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 166,
       "weight": null
     },
-    "clausesRanking": 384
+    "clausesRanking": 382
   },
   "id": 28780,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 1,
     "cards": 2
   },
@@ -341,12 +341,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1490,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     },
@@ -722,30 +724,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 60,
-      "avg": 4.2857,
+      "points": 62,
+      "avg": 4.1333,
       "id_team": 6,
-      "last_gameweek": 14
+      "last_gameweek": 15
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 11210000,
-      "change": -235000,
-      "sign": -235
+      "value": 10975000,
+      "change": -371000,
+      "sign": -371
     },
     {
       "time": "Una semana",
-      "value": 13506000,
-      "change": -2531000,
-      "sign": "-2.531.000"
+      "value": 13040000,
+      "change": -2436000,
+      "sign": "-2.436.000"
     },
     {
       "time": "Un mes",
-      "value": 12301000,
-      "change": -1326000,
-      "sign": "-1.326.000"
+      "value": 12595000,
+      "change": -1991000,
+      "sign": "-1.991.000"
     }
   ],
   "values_chart": {
@@ -1413,6 +1415,10 @@
       {
         "value": 10975000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 10604000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
@@ -1428,28 +1434,28 @@
     "28780": {
       "id": 28780,
       "id_team": 6,
-      "id_match": 39700,
-      "id_gameweek": 4056,
-      "id_home": 1490,
-      "id_away": 6,
+      "id_match": 39704,
+      "id_gameweek": 4057,
+      "id_home": 6,
+      "id_away": 1,
       "date": {
-        "ts": 1796475600,
-        "text": "sáb 14:00",
-        "format": "EEE H:mm",
+        "ts": 1797174900,
+        "text": "13 dic 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "sáb",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "13 dic",
+          "time": "16:15",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Racing de Santander",
-      "away": "Deportivo da Coruña",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
+      "home": "Deportivo da Coruña",
+      "away": "Athletic Club",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     }
   },
   "starter": false,
@@ -1463,8 +1469,8 @@
   "away": {
     "28780": {
       "id": 28780,
-      "points": 34,
-      "avg": 4.8571
+      "points": 36,
+      "avg": 4.5
     }
   },
   "owners": [],

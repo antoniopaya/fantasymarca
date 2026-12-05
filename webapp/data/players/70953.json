@@ -3,15 +3,15 @@
     "id": 70953,
     "name": "Miguel Loureiro",
     "position": 2,
-    "points": 43,
-    "avg": 4.3,
+    "points": 48,
+    "avg": 4.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70953.png?version=20260621102344",
     "isFavorite": 0,
-    "value": 5501000,
-    "previousValue": 5433000,
+    "value": 5533000,
+    "previousValue": 5501000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 5501000,
+      "floor": 5533000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 8251500,
+      "value": 8299500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 5501000,
+      "price": 5533000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 180,
       "weight": null
     },
-    "clausesRanking": 183
+    "clausesRanking": 182
   },
   "id": 70953,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 0,
     "cards": 1
   },
@@ -318,12 +318,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 5,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1490,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     },
@@ -699,30 +699,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 43,
-      "avg": 4.3,
+      "points": 48,
+      "avg": 4.3636,
       "id_team": 6,
-      "last_gameweek": 14
+      "last_gameweek": 15
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 5433000,
-      "change": 68000,
-      "sign": 68
+      "value": 5501000,
+      "change": 32000,
+      "sign": 32
     },
     {
       "time": "Una semana",
-      "value": 5579000,
-      "change": -78000,
-      "sign": -78
+      "value": 5576000,
+      "change": -43000,
+      "sign": -43
     },
     {
       "time": "Un mes",
-      "value": 1740000,
-      "change": 3761000,
-      "sign": "+3.761.000"
+      "value": 2015000,
+      "change": 3518000,
+      "sign": "+3.518.000"
     }
   ],
   "values_chart": {
@@ -1390,6 +1390,10 @@
       {
         "value": 5501000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 5533000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
@@ -1405,28 +1409,28 @@
     "70953": {
       "id": 70953,
       "id_team": 6,
-      "id_match": 39700,
-      "id_gameweek": 4056,
-      "id_home": 1490,
-      "id_away": 6,
+      "id_match": 39704,
+      "id_gameweek": 4057,
+      "id_home": 6,
+      "id_away": 1,
       "date": {
-        "ts": 1796475600,
-        "text": "sáb 14:00",
-        "format": "EEE H:mm",
+        "ts": 1797174900,
+        "text": "13 dic 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "sáb",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "13 dic",
+          "time": "16:15",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Racing de Santander",
-      "away": "Deportivo da Coruña",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
+      "home": "Deportivo da Coruña",
+      "away": "Athletic Club",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     }
   },
   "starter": false,
@@ -1440,8 +1444,8 @@
   "away": {
     "70953": {
       "id": 70953,
-      "points": 23,
-      "avg": 4.6
+      "points": 28,
+      "avg": 4.6667
     }
   },
   "owners": [],

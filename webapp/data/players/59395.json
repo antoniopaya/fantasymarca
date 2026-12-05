@@ -3,15 +3,15 @@
     "id": 59395,
     "name": "Pedro Díaz",
     "position": 3,
-    "points": 37,
-    "avg": 2.8,
+    "points": 41,
+    "avg": 2.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/59395.png?version=20251004225631",
     "isFavorite": 0,
-    "value": 2340000,
-    "previousValue": 2369000,
+    "value": 2229000,
+    "previousValue": 2340000,
     "videoFrame": null,
     "team": {
       "id": 14,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2340000,
+      "floor": 2229000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 3510000,
+      "value": 3343500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2340000,
+      "price": 2229000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 180,
       "weight": null
     },
-    "clausesRanking": 403
+    "clausesRanking": 350
   },
   "id": 59395,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 0,
     "cards": 0
   },
@@ -324,12 +324,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 0,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 12,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
     },
@@ -706,9 +708,9 @@
     {
       "season": "26/27",
       "points": 37,
-      "avg": 2.8462,
+      "avg": 2.6429,
       "id_team": 14,
-      "last_gameweek": 14
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -728,35 +730,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 2369000,
-      "change": -29000,
-      "sign": -29
+      "value": 2340000,
+      "change": -111000,
+      "sign": -111
     },
     {
       "time": "Una semana",
-      "value": 3499000,
-      "change": -1159000,
-      "sign": "-1.159.000"
+      "value": 3252000,
+      "change": -1023000,
+      "sign": "-1.023.000"
     },
     {
       "time": "Un mes",
-      "value": 3415000,
-      "change": -1075000,
-      "sign": "-1.075.000"
+      "value": 3652000,
+      "change": -1423000,
+      "sign": "-1.423.000"
     },
     {
       "time": "Un año",
-      "value": 365000,
-      "change": 1975000,
-      "sign": "+1.975.000"
+      "value": 329000,
+      "change": 1900000,
+      "sign": "+1.900.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 365000,
-        "date": "4 dic 2025"
-      },
       {
         "value": 329000,
         "date": "5 dic 2025"
@@ -2216,6 +2214,10 @@
       {
         "value": 2340000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 2229000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
@@ -2231,12 +2233,12 @@
     "59395": {
       "id": 59395,
       "id_team": 14,
-      "id_match": 39699,
-      "id_gameweek": 4056,
-      "id_home": 14,
-      "id_away": 12,
+      "id_match": 39712,
+      "id_gameweek": 4057,
+      "id_home": 20,
+      "id_away": 14,
       "date": {
-        "ts": 1796483700,
+        "ts": 1797088500,
         "text": "sáb 16:15",
         "format": "EEE H:mm",
         "splitted": {
@@ -2248,11 +2250,11 @@
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Rayo Vallecano",
-      "away": "Levante",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version="
     }
   },
   "starter": false,
@@ -2260,7 +2262,7 @@
     "59395": {
       "id": 59395,
       "points": 16,
-      "avg": 2.6667
+      "avg": 2.2857
     }
   },
   "away": {

@@ -3,14 +3,14 @@
     "id": 70944,
     "name": "Riki Rodríguez",
     "position": 3,
-    "points": 27,
-    "avg": 2.7,
+    "points": 28,
+    "avg": 2.5,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70944.png?version=20260621102552",
     "isFavorite": 0,
-    "value": 329000,
+    "value": 521000,
     "previousValue": 329000,
     "videoFrame": null,
     "team": {
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 329000,
+      "price": 521000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 175,
       "weight": null
     },
-    "clausesRanking": 355
+    "clausesRanking": 406
   },
   "id": 70944,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 0,
     "cards": 0
   },
@@ -329,12 +329,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1490,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     },
@@ -710,30 +712,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 27,
-      "avg": 2.7,
+      "points": 28,
+      "avg": 2.5455,
       "id_team": 6,
-      "last_gameweek": 13
+      "last_gameweek": 15
     }
   ],
   "values": [
     {
       "time": "Un día",
       "value": 329000,
-      "change": 0,
-      "sign": 0
+      "change": 192000,
+      "sign": 192
     },
     {
       "time": "Una semana",
-      "value": 454000,
-      "change": -125000,
-      "sign": -125
+      "value": 329000,
+      "change": 192000,
+      "sign": 192
     },
     {
       "time": "Un mes",
-      "value": 1812000,
-      "change": -1483000,
-      "sign": "-1.483.000"
+      "value": 1601000,
+      "change": -1080000,
+      "sign": "-1.080.000"
     }
   ],
   "values_chart": {
@@ -1401,6 +1403,10 @@
       {
         "value": 329000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 521000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
@@ -1416,28 +1422,28 @@
     "70944": {
       "id": 70944,
       "id_team": 6,
-      "id_match": 39700,
-      "id_gameweek": 4056,
-      "id_home": 1490,
-      "id_away": 6,
+      "id_match": 39704,
+      "id_gameweek": 4057,
+      "id_home": 6,
+      "id_away": 1,
       "date": {
-        "ts": 1796475600,
-        "text": "sáb 14:00",
-        "format": "EEE H:mm",
+        "ts": 1797174900,
+        "text": "13 dic 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "sáb",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "13 dic",
+          "time": "16:15",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Racing de Santander",
-      "away": "Deportivo da Coruña",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
+      "home": "Deportivo da Coruña",
+      "away": "Athletic Club",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     }
   },
   "starter": false,
@@ -1451,8 +1457,8 @@
   "away": {
     "70944": {
       "id": 70944,
-      "points": 13,
-      "avg": 2.6
+      "points": 14,
+      "avg": 2.3333
     }
   },
   "owners": [],

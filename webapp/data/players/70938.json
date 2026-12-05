@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70938.png?version=20260619115216",
     "isFavorite": 0,
-    "value": 335000,
-    "previousValue": 497000,
+    "value": 465000,
+    "previousValue": 335000,
     "videoFrame": null,
     "team": {
       "id": 1490,
@@ -51,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 335000,
+      "price": 465000,
       "loanable": null
     },
     "bid": {
@@ -357,8 +357,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 311968,
+        "id_player": 70938,
+        "category": "injury",
+        "description": "Rotura de ligamento cruzado",
+        "duration": "Baja indefinida",
+        "since": "2026-11-02 12:59:49",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 6,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     },
@@ -743,21 +752,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 497000,
-      "change": -162000,
-      "sign": -162
+      "value": 335000,
+      "change": 130000,
+      "sign": 130
     },
     {
       "time": "Una semana",
-      "value": 334000,
-      "change": 1000,
-      "sign": 1
+      "value": 457000,
+      "change": 8000,
+      "sign": 8
     },
     {
       "time": "Un mes",
-      "value": 2554000,
-      "change": -2219000,
-      "sign": "-2.219.000"
+      "value": 2299000,
+      "change": -1834000,
+      "sign": "-1.834.000"
     }
   ],
   "values_chart": {
@@ -1433,6 +1442,10 @@
       {
         "value": 335000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 465000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
@@ -1448,28 +1461,28 @@
     "70938": {
       "id": 70938,
       "id_team": 1490,
-      "id_match": 39700,
-      "id_gameweek": 4056,
-      "id_home": 1490,
-      "id_away": 6,
+      "id_match": 39709,
+      "id_gameweek": 4057,
+      "id_home": 4,
+      "id_away": 1490,
       "date": {
-        "ts": 1796475600,
-        "text": "sáb 14:00",
-        "format": "EEE H:mm",
+        "ts": 1797105600,
+        "text": "12 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "sáb",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "12 dic",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Racing de Santander",
-      "away": "Deportivo da Coruña",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
+      "home": "Betis",
+      "away": "Racing de Santander",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     }
   },
   "starter": false,

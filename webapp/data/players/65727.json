@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/65727.png?version=20250902080200",
     "isFavorite": 0,
-    "value": 452000,
-    "previousValue": 393000,
+    "value": 450000,
+    "previousValue": 452000,
     "videoFrame": null,
     "team": {
       "id": 14,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 452000,
+      "price": 450000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 182,
       "weight": null
     },
-    "clausesRanking": 222
+    "clausesRanking": 228
   },
   "id": 65727,
   "player_extra": {
@@ -333,12 +333,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": "?",
+        "isLive": true
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 12,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
     },
@@ -730,35 +730,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 393000,
-      "change": 59000,
-      "sign": 59
+      "value": 452000,
+      "change": -2000,
+      "sign": -2
     },
     {
       "time": "Una semana",
-      "value": 464000,
-      "change": -12000,
-      "sign": -12
+      "value": 429000,
+      "change": 21000,
+      "sign": 21
     },
     {
       "time": "Un mes",
-      "value": 407000,
-      "change": 45000,
-      "sign": 45
+      "value": 402000,
+      "change": 48000,
+      "sign": 48
     },
     {
       "time": "Un año",
-      "value": 4861000,
-      "change": -4409000,
-      "sign": "-4.409.000"
+      "value": 4692000,
+      "change": -4242000,
+      "sign": "-4.242.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 4861000,
-        "date": "4 dic 2025"
-      },
       {
         "value": 4692000,
         "date": "5 dic 2025"
@@ -2218,6 +2214,10 @@
       {
         "value": 452000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 450000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
@@ -2233,12 +2233,12 @@
     "65727": {
       "id": 65727,
       "id_team": 14,
-      "id_match": 39699,
-      "id_gameweek": 4056,
-      "id_home": 14,
-      "id_away": 12,
+      "id_match": 39712,
+      "id_gameweek": 4057,
+      "id_home": 20,
+      "id_away": 14,
       "date": {
-        "ts": 1796483700,
+        "ts": 1797088500,
         "text": "sáb 16:15",
         "format": "EEE H:mm",
         "splitted": {
@@ -2248,13 +2248,13 @@
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Rayo Vallecano",
-      "away": "Levante",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version="
     }
   },
   "starter": false,

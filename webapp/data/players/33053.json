@@ -4,14 +4,14 @@
     "name": "Adrián de la Fuente",
     "position": 2,
     "points": 52,
-    "avg": 4.3,
+    "avg": 4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/33053.png?version=20250613151439",
     "isFavorite": 0,
-    "value": 19641000,
-    "previousValue": 19613000,
+    "value": 19743000,
+    "previousValue": 19641000,
     "videoFrame": null,
     "team": {
       "id": 12,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 19641000,
+      "floor": 19743000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 29461500,
+      "value": 29614500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 19641000,
+      "price": 19743000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 178,
       "weight": null
     },
-    "clausesRanking": 223
+    "clausesRanking": 244
   },
   "id": 33053,
   "player_extra": {
-    "matches": 12,
+    "matches": 13,
     "goals": 2,
     "cards": 4
   },
@@ -333,12 +333,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 0,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 14,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version="
     },
@@ -715,9 +715,9 @@
     {
       "season": "26/27",
       "points": 52,
-      "avg": 4.3333,
+      "avg": 4,
       "id_team": 12,
-      "last_gameweek": 14
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -730,35 +730,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 19613000,
-      "change": 28000,
-      "sign": 28
+      "value": 19641000,
+      "change": 102000,
+      "sign": 102
     },
     {
       "time": "Una semana",
-      "value": 20132000,
-      "change": -491000,
-      "sign": -491
+      "value": 20320000,
+      "change": -577000,
+      "sign": -577
     },
     {
       "time": "Un mes",
-      "value": 20374000,
-      "change": -733000,
-      "sign": -733
+      "value": 20625000,
+      "change": -882000,
+      "sign": -882
     },
     {
       "time": "Un año",
-      "value": 961000,
-      "change": 18680000,
-      "sign": "+18.680.000"
+      "value": 706000,
+      "change": 19037000,
+      "sign": "+19.037.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 961000,
-        "date": "4 dic 2025"
-      },
       {
         "value": 706000,
         "date": "5 dic 2025"
@@ -2218,6 +2214,10 @@
       {
         "value": 19641000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 19743000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
@@ -2233,28 +2233,28 @@
     "33053": {
       "id": 33053,
       "id_team": 12,
-      "id_match": 39699,
-      "id_gameweek": 4056,
-      "id_home": 14,
-      "id_away": 12,
+      "id_match": 39707,
+      "id_gameweek": 4057,
+      "id_home": 12,
+      "id_away": 48,
       "date": {
-        "ts": 1796483700,
-        "text": "sáb 16:15",
+        "ts": 1797080400,
+        "text": "sáb 14:00",
         "format": "EEE H:mm",
         "splitted": {
           "date": "sáb",
-          "time": "16:15",
+          "time": "14:00",
           "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Rayo Vallecano",
-      "away": "Levante",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
+      "home": "Levante",
+      "away": "Alavés",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     }
   },
   "starter": false,
@@ -2269,7 +2269,7 @@
     "33053": {
       "id": 33053,
       "points": 26,
-      "avg": 4.3333
+      "avg": 3.7143
     }
   },
   "owners": [],

@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/5920.png?version=20251006024230",
     "isFavorite": 0,
-    "value": 334000,
-    "previousValue": 329000,
+    "value": 329000,
+    "previousValue": 334000,
     "videoFrame": null,
     "team": {
       "id": 48,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 334000,
+      "price": 329000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 180,
       "weight": 73
     },
-    "clausesRanking": 311
+    "clausesRanking": 286
   },
   "id": 5920,
   "player_extra": {
@@ -330,7 +330,7 @@
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 8,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     },
@@ -743,35 +743,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 329000,
-      "change": 5000,
-      "sign": 5
+      "value": 334000,
+      "change": -5000,
+      "sign": -5
     },
     {
       "time": "Una semana",
-      "value": 361000,
-      "change": -27000,
-      "sign": -27
+      "value": 401000,
+      "change": -72000,
+      "sign": -72
     },
     {
       "time": "Un mes",
-      "value": 348000,
-      "change": -14000,
-      "sign": -14
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Un año",
-      "value": 12050000,
-      "change": -11716000,
-      "sign": "-11.716.000"
+      "value": 11699000,
+      "change": -11370000,
+      "sign": "-11.370.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 12050000,
-        "date": "4 dic 2025"
-      },
       {
         "value": 11699000,
         "date": "5 dic 2025"
@@ -2231,11 +2227,15 @@
       {
         "value": 334000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
-      "value": 12050000,
-      "date": "4 dic 2025"
+      "value": 11699000,
+      "date": "5 dic 2025"
     },
     "min": {
       "value": 329000,
@@ -2252,12 +2252,12 @@
       "id_away": 48,
       "date": {
         "ts": 1797080400,
-        "text": "12 dic 14:00",
-        "format": "d MMM H:mm",
+        "text": "sáb 14:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "12 dic",
+          "date": "sáb",
           "time": "14:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",

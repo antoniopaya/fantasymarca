@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/1684.png?version=20251003195620",
     "isFavorite": 0,
-    "value": 425000,
-    "previousValue": 329000,
+    "value": 349000,
+    "previousValue": 425000,
     "videoFrame": null,
     "team": {
       "id": 8,
@@ -51,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 425000,
+      "price": 349000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
       "height": 186,
       "weight": 79
     },
-    "clausesRanking": 343
+    "clausesRanking": 303
   },
   "id": 1684,
   "player_extra": {
@@ -433,8 +433,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 314835,
+        "id_player": 1684,
+        "category": "injury",
+        "description": "Rotura del tendón bíceps femoral",
+        "duration": "Baja esta jornada",
+        "since": "2026-12-04 09:32:51",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 48,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     },
@@ -833,35 +842,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 329000,
-      "change": 96000,
-      "sign": 96
-    },
-    {
-      "time": "Una semana",
-      "value": 501000,
+      "value": 425000,
       "change": -76000,
       "sign": -76
     },
     {
+      "time": "Una semana",
+      "value": 444000,
+      "change": -95000,
+      "sign": -95
+    },
+    {
       "time": "Un mes",
-      "value": 361000,
-      "change": 64000,
-      "sign": 64
+      "value": 329000,
+      "change": 20000,
+      "sign": 20
     },
     {
       "time": "Un año",
-      "value": 5570000,
-      "change": -5145000,
-      "sign": "-5.145.000"
+      "value": 5742000,
+      "change": -5393000,
+      "sign": "-5.393.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 5570000,
-        "date": "4 dic 2025"
-      },
       {
         "value": 5742000,
         "date": "5 dic 2025"
@@ -2321,6 +2326,10 @@
       {
         "value": 425000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 349000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {

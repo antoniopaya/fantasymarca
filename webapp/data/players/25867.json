@@ -3,15 +3,15 @@
     "id": 25867,
     "name": "Antonio Blanco",
     "position": 3,
-    "points": 59,
-    "avg": 4.2,
+    "points": 60,
+    "avg": 4.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/25867.png?version=20251006023841",
     "isFavorite": 0,
-    "value": 34548000,
-    "previousValue": 35043000,
+    "value": 34006000,
+    "previousValue": 34548000,
     "videoFrame": null,
     "team": {
       "id": 48,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 34548000,
+      "floor": 34006000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 51822000,
+      "value": 51009000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 34548000,
+      "price": 34006000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 365
+    "clausesRanking": 361
   },
   "id": 25867,
   "player_extra": {
@@ -327,14 +327,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
       "events": [
         "sub_out"
       ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 8,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     },
@@ -710,8 +710,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 59,
-      "avg": 4.5385,
+      "points": 60,
+      "avg": 4.2857,
       "id_team": 48,
       "last_gameweek": 15
     },
@@ -740,35 +740,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 35043000,
-      "change": -495000,
-      "sign": -495
+      "value": 34548000,
+      "change": -542000,
+      "sign": -542
     },
     {
       "time": "Una semana",
-      "value": 37852000,
-      "change": -3304000,
-      "sign": "-3.304.000"
+      "value": 37086000,
+      "change": -3080000,
+      "sign": "-3.080.000"
     },
     {
       "time": "Un mes",
-      "value": 24362000,
-      "change": 10186000,
-      "sign": "+10.186.000"
+      "value": 24858000,
+      "change": 9148000,
+      "sign": "+9.148.000"
     },
     {
       "time": "Un año",
-      "value": 18092000,
-      "change": 16456000,
-      "sign": "+16.456.000"
+      "value": 17538000,
+      "change": 16468000,
+      "sign": "+16.468.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 18092000,
-        "date": "4 dic 2025"
-      },
       {
         "value": 17538000,
         "date": "5 dic 2025"
@@ -2228,6 +2224,10 @@
       {
         "value": 34548000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 34006000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
@@ -2249,12 +2249,12 @@
       "id_away": 48,
       "date": {
         "ts": 1797080400,
-        "text": "12 dic 14:00",
-        "format": "d MMM H:mm",
+        "text": "sáb 14:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "12 dic",
+          "date": "sáb",
           "time": "14:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",
@@ -2271,8 +2271,8 @@
   "home": {
     "25867": {
       "id": 25867,
-      "points": 33,
-      "avg": 4.7143
+      "points": 34,
+      "avg": 4.25
     }
   },
   "away": {

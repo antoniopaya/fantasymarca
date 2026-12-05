@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/23172.png?version=20251003195730",
     "isFavorite": 0,
-    "value": 427000,
-    "previousValue": 445000,
+    "value": 517000,
+    "previousValue": 427000,
     "videoFrame": null,
     "team": {
       "id": 8,
@@ -51,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 427000,
+      "price": 517000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
       "height": 189,
       "weight": null
     },
-    "clausesRanking": 336
+    "clausesRanking": 300
   },
   "id": 23172,
   "player_extra": {
@@ -362,8 +362,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 314834,
+        "id_player": 23172,
+        "category": "injury",
+        "description": "Molestias",
+        "duration": "Baja esta jornada",
+        "since": "2026-12-04 09:32:43",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 48,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     },
@@ -783,35 +792,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 445000,
-      "change": -18000,
-      "sign": -18
+      "value": 427000,
+      "change": 90000,
+      "sign": 90
     },
     {
       "time": "Una semana",
-      "value": 397000,
-      "change": 30000,
-      "sign": 30
+      "value": 497000,
+      "change": 20000,
+      "sign": 20
     },
     {
       "time": "Un mes",
-      "value": 897000,
-      "change": -470000,
-      "sign": -470
+      "value": 797000,
+      "change": -280000,
+      "sign": -280
     },
     {
       "time": "Un año",
-      "value": 2255000,
-      "change": -1828000,
-      "sign": "-1.828.000"
+      "value": 2391000,
+      "change": -1874000,
+      "sign": "-1.874.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 2255000,
-        "date": "4 dic 2025"
-      },
       {
         "value": 2391000,
         "date": "5 dic 2025"
@@ -2271,6 +2276,10 @@
       {
         "value": 427000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 517000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {

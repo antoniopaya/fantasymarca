@@ -3,15 +3,15 @@
     "id": 364,
     "name": "Sergio Canales",
     "position": 3,
-    "points": 61,
-    "avg": 4.4,
+    "points": 70,
+    "avg": 4.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/364.png?version=20260622183248",
     "isFavorite": 0,
-    "value": 44945000,
-    "previousValue": 44571000,
+    "value": 45322000,
+    "previousValue": 44945000,
     "videoFrame": null,
     "team": {
       "id": 1490,
@@ -34,26 +34,26 @@
       "price": null
     },
     "clause": {
-      "floor": 44945000,
+      "floor": 45322000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 67417500,
+      "value": 67983000,
       "percentage": 50
     },
     "market": {
-      "id": 2026388708,
-      "isPublic": 1,
-      "price": 44945000,
-      "loanable": 0
+      "id": null,
+      "isPublic": null,
+      "price": 45322000,
+      "loanable": null
     },
     "bid": {
       "isActive": 0,
       "amount": null,
-      "input": 44945000,
+      "input": null,
       "barter": [],
       "type": null,
       "days": null
@@ -72,8 +72,8 @@
   },
   "id": 364,
   "player_extra": {
-    "matches": 14,
-    "goals": 2,
+    "matches": 15,
+    "goals": 3,
     "cards": 1
   },
   "points": [
@@ -335,12 +335,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 9,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "goal"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 6,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     },
@@ -716,30 +718,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 61,
-      "avg": 4.3571,
+      "points": 70,
+      "avg": 4.6667,
       "id_team": 1490,
-      "last_gameweek": 14
+      "last_gameweek": 15
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 44571000,
-      "change": 374000,
-      "sign": 374
+      "value": 44945000,
+      "change": 377000,
+      "sign": 377
     },
     {
       "time": "Una semana",
-      "value": 42977000,
-      "change": 1968000,
-      "sign": "+1.968.000"
+      "value": 43333000,
+      "change": 1989000,
+      "sign": "+1.989.000"
     },
     {
       "time": "Un mes",
-      "value": 29297000,
-      "change": 15648000,
-      "sign": "+15.648.000"
+      "value": 29910000,
+      "change": 15412000,
+      "sign": "+15.412.000"
     }
   ],
   "values_chart": {
@@ -1407,11 +1409,15 @@
       {
         "value": 44945000,
         "date": "4 dic 2026"
+      },
+      {
+        "value": 45322000,
+        "date": "5 dic 2026"
       }
     ],
     "max": {
-      "value": 44945000,
-      "date": "4 dic 2026"
+      "value": 45322000,
+      "date": "5 dic 2026"
     },
     "min": {
       "value": 4000000,
@@ -1422,36 +1428,36 @@
     "364": {
       "id": 364,
       "id_team": 1490,
-      "id_match": 39700,
-      "id_gameweek": 4056,
-      "id_home": 1490,
-      "id_away": 6,
+      "id_match": 39709,
+      "id_gameweek": 4057,
+      "id_home": 4,
+      "id_away": 1490,
       "date": {
-        "ts": 1796475600,
-        "text": "sáb 14:00",
-        "format": "EEE H:mm",
+        "ts": 1797105600,
+        "text": "12 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "sáb",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "12 dic",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Racing de Santander",
-      "away": "Deportivo da Coruña",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
+      "home": "Betis",
+      "away": "Racing de Santander",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     }
   },
   "starter": false,
   "home": {
     "364": {
       "id": 364,
-      "points": 37,
-      "avg": 5.2857
+      "points": 46,
+      "avg": 5.75
     }
   },
   "away": {
