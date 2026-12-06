@@ -433,8 +433,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 314679,
+        "id_player": 64496,
+        "category": "injury",
+        "description": "Rotura de ligamento cruzado",
+        "duration": "Baja hasta Mayo",
+        "since": "2026-12-01 08:54:23",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 5,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     },
@@ -474,8 +483,8 @@
       "id": 4059,
       "number": 18,
       "shortName": "J18",
-      "startDate": "2027-01-03 20:00:00",
-      "endDate": "2027-01-03 20:00:00",
+      "startDate": "2027-01-02 14:00:00",
+      "endDate": "2027-01-04 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -840,23 +849,19 @@
     },
     {
       "time": "Un mes",
-      "value": 349000,
-      "change": -20000,
-      "sign": -20
+      "value": 357000,
+      "change": -28000,
+      "sign": -28
     },
     {
       "time": "Un año",
-      "value": 386000,
-      "change": -57000,
-      "sign": -57
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 386000,
-        "date": "5 dic 2025"
-      },
       {
         "value": 329000,
         "date": "6 dic 2025"
@@ -2316,6 +2321,10 @@
       {
         "value": 329000,
         "date": "5 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "6 dic 2026"
       }
     ],
     "max": {
@@ -2331,28 +2340,28 @@
     "64496": {
       "id": 64496,
       "id_team": 3,
-      "id_match": 39696,
-      "id_gameweek": 4056,
-      "id_home": 3,
-      "id_away": 5,
+      "id_match": 39708,
+      "id_gameweek": 4057,
+      "id_home": 13,
+      "id_away": 3,
       "date": {
-        "ts": 1796500800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797096600,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "18:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Barcelona",
-      "away": "Celta",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
+      "home": "Málaga",
+      "away": "Barcelona",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     }
   },
   "starter": false,

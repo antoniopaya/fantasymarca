@@ -3,15 +3,15 @@
     "id": 64031,
     "name": "Hugo Rincón",
     "position": 2,
-    "points": 49,
+    "points": 54,
     "avg": 5.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/64031.png?version=20250623150347",
     "isFavorite": 0,
-    "value": 15112000,
-    "previousValue": 14582000,
+    "value": 15677000,
+    "previousValue": 15112000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 15112000,
+      "floor": 15677000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 22668000,
+      "value": 23515500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 15112000,
+      "price": 15677000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 183,
       "weight": null
     },
-    "clausesRanking": 19
+    "clausesRanking": 27
   },
   "id": 64031,
   "player_extra": {
-    "matches": 9,
+    "matches": 10,
     "goals": 1,
-    "cards": 1
+    "cards": 2
   },
   "points": [
     {
@@ -318,10 +318,13 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": 5,
+        "isLive": true
       },
-      "events": null,
+      "events": [
+        "yellow",
+        "sub_out"
+      ],
       "injury": null,
       "teamPlayed": false,
       "rivalId": 15,
@@ -363,8 +366,8 @@
       "id": 4059,
       "number": 18,
       "shortName": "J18",
-      "startDate": "2027-01-03 20:00:00",
-      "endDate": "2027-01-03 20:00:00",
+      "startDate": "2027-01-02 14:00:00",
+      "endDate": "2027-01-04 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -715,35 +718,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 14582000,
-      "change": 530000,
-      "sign": 530
+      "value": 15112000,
+      "change": 565000,
+      "sign": 565
     },
     {
       "time": "Una semana",
-      "value": 11327000,
-      "change": 3785000,
-      "sign": "+3.785.000"
+      "value": 11839000,
+      "change": 3838000,
+      "sign": "+3.838.000"
     },
     {
       "time": "Un mes",
-      "value": 4434000,
-      "change": 10678000,
-      "sign": "+10.678.000"
+      "value": 4631000,
+      "change": 11046000,
+      "sign": "+11.046.000"
     },
     {
       "time": "Un año",
-      "value": 1288000,
-      "change": 13824000,
-      "sign": "+13.824.000"
+      "value": 1352000,
+      "change": 14325000,
+      "sign": "+14.325.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 1288000,
-        "date": "5 dic 2025"
-      },
       {
         "value": 1352000,
         "date": "6 dic 2025"
@@ -2203,11 +2202,15 @@
       {
         "value": 15112000,
         "date": "5 dic 2026"
+      },
+      {
+        "value": 15677000,
+        "date": "6 dic 2026"
       }
     ],
     "max": {
-      "value": 15112000,
-      "date": "5 dic 2026"
+      "value": 15677000,
+      "date": "6 dic 2026"
     },
     "min": {
       "value": 329000,
@@ -2218,12 +2221,12 @@
     "64031": {
       "id": 64031,
       "id_team": 1,
-      "id_match": 39693,
-      "id_gameweek": 4056,
-      "id_home": 1,
-      "id_away": 15,
+      "id_match": 39704,
+      "id_gameweek": 4057,
+      "id_home": 6,
+      "id_away": 1,
       "date": {
-        "ts": 1796570100,
+        "ts": 1797174900,
         "text": "dom 16:15",
         "format": "EEE H:mm",
         "splitted": {
@@ -2233,13 +2236,13 @@
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Athletic Club",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Deportivo da Coruña",
+      "away": "Athletic Club",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     }
   },
   "starter": false,

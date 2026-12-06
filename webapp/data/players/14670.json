@@ -3,15 +3,15 @@
     "id": 14670,
     "name": "Thibaut Courtois",
     "position": 1,
-    "points": 81,
-    "avg": 5.8,
+    "points": 84,
+    "avg": 5.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/14670.png?version=20251003184139",
     "isFavorite": 0,
-    "value": 41238000,
-    "previousValue": 41222000,
+    "value": 41281000,
+    "previousValue": 41238000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,26 +34,26 @@
       "price": null
     },
     "clause": {
-      "floor": 41238000,
+      "floor": 41281000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 61857000,
+      "value": 61921500,
       "percentage": 50
     },
     "market": {
-      "id": null,
-      "isPublic": null,
-      "price": 41238000,
-      "loanable": null
+      "id": 2032619117,
+      "isPublic": 1,
+      "price": 41281000,
+      "loanable": 0
     },
     "bid": {
       "isActive": 0,
       "amount": null,
-      "input": null,
+      "input": 41281000,
       "barter": [],
       "type": null,
       "days": null
@@ -68,11 +68,11 @@
       "height": 200,
       "weight": 94
     },
-    "clausesRanking": 88
+    "clausesRanking": 91
   },
   "id": 14670,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 0,
     "cards": 0
   },
@@ -308,8 +308,8 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": 3,
+        "isLive": true
       },
       "events": null,
       "injury": null,
@@ -353,8 +353,8 @@
       "id": 4059,
       "number": 18,
       "shortName": "J18",
-      "startDate": "2027-01-03 20:00:00",
-      "endDate": "2027-01-03 20:00:00",
+      "startDate": "2027-01-02 14:00:00",
+      "endDate": "2027-01-04 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -719,35 +719,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 41222000,
-      "change": 16000,
-      "sign": 16
+      "value": 41238000,
+      "change": 43000,
+      "sign": 43
     },
     {
       "time": "Una semana",
       "value": 41850000,
-      "change": -612000,
-      "sign": -612
+      "change": -569000,
+      "sign": -569
     },
     {
       "time": "Un mes",
-      "value": 40513000,
-      "change": 725000,
-      "sign": 725
+      "value": 40598000,
+      "change": 683000,
+      "sign": 683
     },
     {
       "time": "Un año",
-      "value": 40584000,
-      "change": 654000,
-      "sign": 654
+      "value": 40630000,
+      "change": 651000,
+      "sign": 651
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 40584000,
-        "date": "5 dic 2025"
-      },
       {
         "value": 40630000,
         "date": "6 dic 2025"
@@ -2207,6 +2203,10 @@
       {
         "value": 41238000,
         "date": "5 dic 2026"
+      },
+      {
+        "value": 41281000,
+        "date": "6 dic 2026"
       }
     ],
     "max": {
@@ -2222,28 +2222,28 @@
     "14670": {
       "id": 14670,
       "id_team": 15,
-      "id_match": 39693,
-      "id_gameweek": 4056,
-      "id_home": 1,
-      "id_away": 15,
+      "id_match": 39710,
+      "id_gameweek": 4057,
+      "id_home": 15,
+      "id_away": 50,
       "date": {
-        "ts": 1796570100,
-        "text": "dom 16:15",
-        "format": "EEE H:mm",
+        "ts": 1797192000,
+        "text": "13 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "dom",
-          "time": "16:15",
-          "format": "EEE"
+          "date": "13 dic",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Athletic Club",
-      "away": "Real Madrid",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     }
   },
   "starter": false,

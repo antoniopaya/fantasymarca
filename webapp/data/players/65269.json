@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/65269.png?version=20250818204307",
     "isFavorite": 0,
-    "value": 453000,
-    "previousValue": 329000,
+    "value": 357000,
+    "previousValue": 453000,
     "videoFrame": null,
     "team": {
       "id": 23,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 453000,
+      "price": 357000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 178,
       "weight": null
     },
-    "clausesRanking": null
+    "clausesRanking": 405
   },
   "id": 65269,
   "player_extra": {
@@ -342,7 +342,7 @@
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 50,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     },
@@ -382,8 +382,8 @@
       "id": 4059,
       "number": 18,
       "shortName": "J18",
-      "startDate": "2027-01-03 20:00:00",
-      "endDate": "2027-01-03 20:00:00",
+      "startDate": "2027-01-02 14:00:00",
+      "endDate": "2027-01-04 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -734,35 +734,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 329000,
-      "change": 124000,
-      "sign": 124
+      "value": 453000,
+      "change": -96000,
+      "sign": -96
     },
     {
       "time": "Una semana",
       "value": 329000,
-      "change": 124000,
-      "sign": 124
+      "change": 28000,
+      "sign": 28
     },
     {
       "time": "Un mes",
-      "value": 529000,
-      "change": -76000,
-      "sign": -76
+      "value": 389000,
+      "change": -32000,
+      "sign": -32
     },
     {
       "time": "Un año",
       "value": 329000,
-      "change": 124000,
-      "sign": 124
+      "change": 28000,
+      "sign": 28
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 329000,
-        "date": "5 dic 2025"
-      },
       {
         "value": 329000,
         "date": "6 dic 2025"
@@ -1582,6 +1578,10 @@
       {
         "value": 453000,
         "date": "5 dic 2026"
+      },
+      {
+        "value": 357000,
+        "date": "6 dic 2026"
       }
     ],
     "max": {
@@ -1597,28 +1597,28 @@
     "65269": {
       "id": 65269,
       "id_team": 23,
-      "id_match": 39698,
-      "id_gameweek": 4056,
-      "id_home": 50,
-      "id_away": 23,
+      "id_match": 39705,
+      "id_gameweek": 4057,
+      "id_home": 23,
+      "id_away": 17,
       "date": {
-        "ts": 1796562000,
-        "text": "dom 14:00",
+        "ts": 1797019200,
+        "text": "vie 21:00",
         "format": "EEE H:mm",
         "splitted": {
-          "date": "dom",
-          "time": "14:00",
+          "date": "vie",
+          "time": "21:00",
           "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Osasuna",
-      "away": "Elche",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
+      "home": "Elche",
+      "away": "Sevilla",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version="
     }
   },
   "starter": false,

@@ -3,15 +3,15 @@
     "id": 1762,
     "name": "Álex Berenguer",
     "position": 3,
-    "points": 87,
-    "avg": 6.2,
+    "points": 94,
+    "avg": 6.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/1762.png?version=20251003185228",
     "isFavorite": 0,
-    "value": 40711000,
-    "previousValue": 40645000,
+    "value": 40770000,
+    "previousValue": 40711000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 40711000,
+      "floor": 40770000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 61066500,
+      "value": 61155000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 40711000,
+      "price": 40770000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 175,
       "weight": 70
     },
-    "clausesRanking": 149
+    "clausesRanking": 147
   },
   "id": 1762,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 5,
     "cards": 1
   },
@@ -334,10 +334,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": 7,
+        "isLive": true
       },
-      "events": null,
+      "events": [
+        "assist"
+      ],
       "injury": null,
       "teamPlayed": false,
       "rivalId": 15,
@@ -379,8 +381,8 @@
       "id": 4059,
       "number": 18,
       "shortName": "J18",
-      "startDate": "2027-01-03 20:00:00",
-      "endDate": "2027-01-03 20:00:00",
+      "startDate": "2027-01-02 14:00:00",
+      "endDate": "2027-01-04 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -745,35 +747,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 40645000,
-      "change": 66000,
-      "sign": 66
+      "value": 40711000,
+      "change": 59000,
+      "sign": 59
     },
     {
       "time": "Una semana",
-      "value": 40564000,
-      "change": 147000,
-      "sign": 147
+      "value": 40553000,
+      "change": 217000,
+      "sign": 217
     },
     {
       "time": "Un mes",
-      "value": 29931000,
-      "change": 10780000,
-      "sign": "+10.780.000"
+      "value": 30602000,
+      "change": 10168000,
+      "sign": "+10.168.000"
     },
     {
       "time": "Un año",
-      "value": 18997000,
-      "change": 21714000,
-      "sign": "+21.714.000"
+      "value": 19543000,
+      "change": 21227000,
+      "sign": "+21.227.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 18997000,
-        "date": "5 dic 2025"
-      },
       {
         "value": 19543000,
         "date": "6 dic 2025"
@@ -2233,11 +2231,15 @@
       {
         "value": 40711000,
         "date": "5 dic 2026"
+      },
+      {
+        "value": 40770000,
+        "date": "6 dic 2026"
       }
     ],
     "max": {
-      "value": 40711000,
-      "date": "5 dic 2026"
+      "value": 40770000,
+      "date": "6 dic 2026"
     },
     "min": {
       "value": 2418000,
@@ -2248,12 +2250,12 @@
     "1762": {
       "id": 1762,
       "id_team": 1,
-      "id_match": 39693,
-      "id_gameweek": 4056,
-      "id_home": 1,
-      "id_away": 15,
+      "id_match": 39704,
+      "id_gameweek": 4057,
+      "id_home": 6,
+      "id_away": 1,
       "date": {
-        "ts": 1796570100,
+        "ts": 1797174900,
         "text": "dom 16:15",
         "format": "EEE H:mm",
         "splitted": {
@@ -2263,13 +2265,13 @@
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Athletic Club",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Deportivo da Coruña",
+      "away": "Athletic Club",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     }
   },
   "starter": false,

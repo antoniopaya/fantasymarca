@@ -3,15 +3,15 @@
     "id": 28395,
     "name": "Matías Dituro",
     "position": 1,
-    "points": 52,
+    "points": 55,
     "avg": 3.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/28395.png?version=20250617224159",
     "isFavorite": 0,
-    "value": 19692000,
-    "previousValue": 20033000,
+    "value": 19460000,
+    "previousValue": 19692000,
     "videoFrame": null,
     "team": {
       "id": 23,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 19692000,
+      "floor": 19460000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 29538000,
+      "value": 29190000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 19692000,
+      "price": 19460000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 191,
       "weight": 82
     },
-    "clausesRanking": 328
+    "clausesRanking": 274
   },
   "id": 28395,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 0,
     "cards": 0
   },
@@ -310,12 +310,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 50,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     },
@@ -355,8 +355,8 @@
       "id": 4059,
       "number": 18,
       "shortName": "J18",
-      "startDate": "2027-01-03 20:00:00",
-      "endDate": "2027-01-03 20:00:00",
+      "startDate": "2027-01-02 14:00:00",
+      "endDate": "2027-01-04 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -691,10 +691,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 52,
-      "avg": 3.7143,
+      "points": 55,
+      "avg": 3.6667,
       "id_team": 23,
-      "last_gameweek": 14
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -707,35 +707,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 20033000,
-      "change": -341000,
-      "sign": -341
+      "value": 19692000,
+      "change": -232000,
+      "sign": -232
     },
     {
       "time": "Una semana",
-      "value": 22253000,
-      "change": -2561000,
-      "sign": "-2.561.000"
+      "value": 21823000,
+      "change": -2363000,
+      "sign": "-2.363.000"
     },
     {
       "time": "Un mes",
-      "value": 21475000,
-      "change": -1783000,
-      "sign": "-1.783.000"
+      "value": 21620000,
+      "change": -2160000,
+      "sign": "-2.160.000"
     },
     {
       "time": "Un año",
-      "value": 2844000,
-      "change": 16848000,
-      "sign": "+16.848.000"
+      "value": 2643000,
+      "change": 16817000,
+      "sign": "+16.817.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 2844000,
-        "date": "5 dic 2025"
-      },
       {
         "value": 2643000,
         "date": "6 dic 2025"
@@ -2195,6 +2191,10 @@
       {
         "value": 19692000,
         "date": "5 dic 2026"
+      },
+      {
+        "value": 19460000,
+        "date": "6 dic 2026"
       }
     ],
     "max": {
@@ -2210,28 +2210,28 @@
     "28395": {
       "id": 28395,
       "id_team": 23,
-      "id_match": 39698,
-      "id_gameweek": 4056,
-      "id_home": 50,
-      "id_away": 23,
+      "id_match": 39705,
+      "id_gameweek": 4057,
+      "id_home": 23,
+      "id_away": 17,
       "date": {
-        "ts": 1796562000,
-        "text": "dom 14:00",
+        "ts": 1797019200,
+        "text": "vie 21:00",
         "format": "EEE H:mm",
         "splitted": {
-          "date": "dom",
-          "time": "14:00",
+          "date": "vie",
+          "time": "21:00",
           "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Osasuna",
-      "away": "Elche",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
+      "home": "Elche",
+      "away": "Sevilla",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version="
     }
   },
   "starter": false,
@@ -2245,8 +2245,8 @@
   "away": {
     "28395": {
       "id": 28395,
-      "points": 34,
-      "avg": 4.8571
+      "points": 37,
+      "avg": 4.625
     }
   },
   "owners": [],

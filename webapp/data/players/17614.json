@@ -3,15 +3,15 @@
     "id": 17614,
     "name": "Kike Barja",
     "position": 3,
-    "points": 26,
-    "avg": 2.6,
+    "points": 28,
+    "avg": 2.5,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/17614.png?version=20231222184953",
     "isFavorite": 0,
-    "value": 2034000,
-    "previousValue": 1970000,
+    "value": 2016000,
+    "previousValue": 2034000,
     "videoFrame": null,
     "team": {
       "id": 50,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2034000,
+      "floor": 2016000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 3051000,
+      "value": 3024000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2034000,
+      "price": 2016000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 178,
       "weight": 69
     },
-    "clausesRanking": 137
+    "clausesRanking": 168
   },
   "id": 17614,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 1,
     "cards": 4
   },
@@ -333,12 +333,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 23,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     },
@@ -378,8 +380,8 @@
       "id": 4059,
       "number": 18,
       "shortName": "J18",
-      "startDate": "2027-01-03 20:00:00",
-      "endDate": "2027-01-03 20:00:00",
+      "startDate": "2027-01-02 14:00:00",
+      "endDate": "2027-01-04 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -714,10 +716,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 26,
-      "avg": 2.6,
+      "points": 28,
+      "avg": 2.5455,
       "id_team": 50,
-      "last_gameweek": 13
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -744,35 +746,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 1970000,
-      "change": 64000,
-      "sign": 64
+      "value": 2034000,
+      "change": -18000,
+      "sign": -18
     },
     {
       "time": "Una semana",
-      "value": 1294000,
-      "change": 740000,
-      "sign": 740
+      "value": 1432000,
+      "change": 584000,
+      "sign": 584
     },
     {
       "time": "Un mes",
-      "value": 569000,
-      "change": 1465000,
-      "sign": "+1.465.000"
+      "value": 596000,
+      "change": 1420000,
+      "sign": "+1.420.000"
     },
     {
       "time": "Un año",
-      "value": 329000,
-      "change": 1705000,
-      "sign": "+1.705.000"
+      "value": 413000,
+      "change": 1603000,
+      "sign": "+1.603.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 329000,
-        "date": "5 dic 2025"
-      },
       {
         "value": 413000,
         "date": "6 dic 2025"
@@ -2232,6 +2230,10 @@
       {
         "value": 2034000,
         "date": "5 dic 2026"
+      },
+      {
+        "value": 2016000,
+        "date": "6 dic 2026"
       }
     ],
     "max": {
@@ -2247,36 +2249,36 @@
     "17614": {
       "id": 17614,
       "id_team": 50,
-      "id_match": 39698,
-      "id_gameweek": 4056,
-      "id_home": 50,
-      "id_away": 23,
+      "id_match": 39710,
+      "id_gameweek": 4057,
+      "id_home": 15,
+      "id_away": 50,
       "date": {
-        "ts": 1796562000,
-        "text": "dom 14:00",
-        "format": "EEE H:mm",
+        "ts": 1797192000,
+        "text": "13 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "dom",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "13 dic",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Osasuna",
-      "away": "Elche",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     }
   },
   "starter": false,
   "home": {
     "17614": {
       "id": 17614,
-      "points": 13,
-      "avg": 2.1667
+      "points": 15,
+      "avg": 2.1429
     }
   },
   "away": {

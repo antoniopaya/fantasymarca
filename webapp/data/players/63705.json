@@ -3,15 +3,15 @@
     "id": 63705,
     "name": "Ionuț Radu",
     "position": 1,
-    "points": 80,
-    "avg": 5.7,
+    "points": 79,
+    "avg": 5.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/63705.png?version=20250610102418",
     "isFavorite": 0,
-    "value": 48959000,
-    "previousValue": 48622000,
+    "value": 48642000,
+    "previousValue": 48959000,
     "videoFrame": null,
     "team": {
       "id": 5,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 48959000,
+      "floor": 48642000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 73438500,
+      "value": 72963000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 48959000,
+      "price": 48642000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 188,
       "weight": null
     },
-    "clausesRanking": 12
+    "clausesRanking": 13
   },
   "id": 63705,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 0,
     "cards": 1
   },
@@ -310,12 +310,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": -1,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 3,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     },
@@ -355,8 +355,8 @@
       "id": 4059,
       "number": 18,
       "shortName": "J18",
-      "startDate": "2027-01-03 20:00:00",
-      "endDate": "2027-01-03 20:00:00",
+      "startDate": "2027-01-02 14:00:00",
+      "endDate": "2027-01-04 21:00:00",
       "points": {
         "points": null,
         "isLive": false
@@ -691,10 +691,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 80,
-      "avg": 5.7143,
+      "points": 79,
+      "avg": 5.2667,
       "id_team": 5,
-      "last_gameweek": 14
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -707,35 +707,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 48622000,
-      "change": 337000,
-      "sign": 337
+      "value": 48959000,
+      "change": -317000,
+      "sign": -317
     },
     {
       "time": "Una semana",
-      "value": 49223000,
-      "change": -264000,
-      "sign": -264
+      "value": 49410000,
+      "change": -768000,
+      "sign": -768
     },
     {
       "time": "Un mes",
-      "value": 42346000,
-      "change": 6613000,
-      "sign": "+6.613.000"
+      "value": 42723000,
+      "change": 5919000,
+      "sign": "+5.919.000"
     },
     {
       "time": "Un año",
-      "value": 36230000,
-      "change": 12729000,
-      "sign": "+12.729.000"
+      "value": 35805000,
+      "change": 12837000,
+      "sign": "+12.837.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 36230000,
-        "date": "5 dic 2025"
-      },
       {
         "value": 35805000,
         "date": "6 dic 2025"
@@ -2195,6 +2191,10 @@
       {
         "value": 48959000,
         "date": "5 dic 2026"
+      },
+      {
+        "value": 48642000,
+        "date": "6 dic 2026"
       }
     ],
     "max": {
@@ -2210,27 +2210,27 @@
     "63705": {
       "id": 63705,
       "id_team": 5,
-      "id_match": 39696,
-      "id_gameweek": 4056,
-      "id_home": 3,
+      "id_match": 39706,
+      "id_gameweek": 4057,
+      "id_home": 8,
       "id_away": 5,
       "date": {
-        "ts": 1796500800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797278400,
+        "text": "14 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "14 dic",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Barcelona",
+      "home": "Espanyol",
       "away": "Celta",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     }
   },
@@ -2245,8 +2245,8 @@
   "away": {
     "63705": {
       "id": 63705,
-      "points": 38,
-      "avg": 6.3333
+      "points": 37,
+      "avg": 5.2857
     }
   },
   "owners": [],
