@@ -3,15 +3,15 @@
     "id": 14670,
     "name": "Thibaut Courtois",
     "position": 1,
-    "points": 84,
-    "avg": 5.6,
+    "points": 85,
+    "avg": 5.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/14670.png?version=20251003184139",
     "isFavorite": 0,
-    "value": 41281000,
-    "previousValue": 41238000,
+    "value": 41272000,
+    "previousValue": 41281000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,26 +34,26 @@
       "price": null
     },
     "clause": {
-      "floor": 41281000,
+      "floor": 41272000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 61921500,
+      "value": 61908000,
       "percentage": 50
     },
     "market": {
-      "id": 2032619117,
-      "isPublic": 1,
-      "price": 41281000,
-      "loanable": 0
+      "id": null,
+      "isPublic": null,
+      "price": 41272000,
+      "loanable": null
     },
     "bid": {
       "isActive": 0,
       "amount": null,
-      "input": 41281000,
+      "input": null,
       "barter": [],
       "type": null,
       "days": null
@@ -68,7 +68,7 @@
       "height": 200,
       "weight": 94
     },
-    "clausesRanking": 91
+    "clausesRanking": 87
   },
   "id": 14670,
   "player_extra": {
@@ -308,12 +308,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": 3,
-        "isLive": true
+        "points": 4,
+        "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     },
@@ -689,8 +689,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 81,
-      "avg": 5.7857,
+      "points": 85,
+      "avg": 5.6667,
       "id_team": 15,
       "last_gameweek": 23
     },
@@ -719,35 +719,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 41238000,
-      "change": 43000,
-      "sign": 43
+      "value": 41281000,
+      "change": -9000,
+      "sign": -9
     },
     {
       "time": "Una semana",
-      "value": 41850000,
-      "change": -569000,
-      "sign": -569
+      "value": 41661000,
+      "change": -389000,
+      "sign": -389
     },
     {
       "time": "Un mes",
-      "value": 40598000,
-      "change": 683000,
-      "sign": 683
+      "value": 40605000,
+      "change": 667000,
+      "sign": 667
     },
     {
       "time": "Un año",
-      "value": 40630000,
-      "change": 651000,
-      "sign": 651
+      "value": 40680000,
+      "change": 592000,
+      "sign": 592
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 40630000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 40680000,
         "date": "7 dic 2025"
@@ -2207,6 +2203,10 @@
       {
         "value": 41281000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 41272000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2228,12 +2228,12 @@
       "id_away": 50,
       "date": {
         "ts": 1797192000,
-        "text": "13 dic 21:00",
-        "format": "d MMM H:mm",
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "13 dic",
+          "date": "dom",
           "time": "21:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",
@@ -2257,8 +2257,8 @@
   "away": {
     "14670": {
       "id": 14670,
-      "points": 40,
-      "avg": 5.7143
+      "points": 44,
+      "avg": 5.5
     }
   },
   "owners": [],

@@ -4,14 +4,14 @@
     "name": "Álvaro Valles",
     "position": 1,
     "points": 100,
-    "avg": 7.1,
+    "avg": 6.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/53111.png?version=20251003194305",
     "isFavorite": 0,
-    "value": 46513000,
-    "previousValue": 46607000,
+    "value": 46333000,
+    "previousValue": 46513000,
     "videoFrame": null,
     "team": {
       "id": 4,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 46513000,
+      "floor": 46333000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 69769500,
+      "value": 69499500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 46513000,
+      "price": 46333000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 192,
       "weight": null
     },
-    "clausesRanking": 151
+    "clausesRanking": 157
   },
   "id": 53111,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 0,
     "cards": 0
   },
@@ -310,12 +310,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 0,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -692,9 +692,9 @@
     {
       "season": "26/27",
       "points": 100,
-      "avg": 7.1429,
+      "avg": 6.6667,
       "id_team": 4,
-      "last_gameweek": 14
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -714,35 +714,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 46607000,
-      "change": -94000,
-      "sign": -94
+      "value": 46513000,
+      "change": -180000,
+      "sign": -180
     },
     {
       "time": "Una semana",
-      "value": 47568000,
-      "change": -1055000,
-      "sign": "-1.055.000"
+      "value": 47354000,
+      "change": -1021000,
+      "sign": "-1.021.000"
     },
     {
       "time": "Un mes",
-      "value": 46147000,
-      "change": 366000,
-      "sign": 366
+      "value": 46304000,
+      "change": 29000,
+      "sign": 29
     },
     {
       "time": "Un año",
-      "value": 12326000,
-      "change": 34187000,
-      "sign": "+34.187.000"
+      "value": 12561000,
+      "change": 33772000,
+      "sign": "+33.772.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 12326000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 12561000,
         "date": "7 dic 2025"
@@ -2202,6 +2198,10 @@
       {
         "value": 46513000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 46333000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2209,36 +2209,36 @@
       "date": "18 nov 2026"
     },
     "min": {
-      "value": 12326000,
-      "date": "6 dic 2025"
+      "value": 12561000,
+      "date": "7 dic 2025"
     }
   },
   "next_match": {
     "53111": {
       "id": 53111,
       "id_team": 4,
-      "id_match": 39694,
-      "id_gameweek": 4056,
-      "id_home": 2,
-      "id_away": 4,
+      "id_match": 39709,
+      "id_gameweek": 4057,
+      "id_home": 4,
+      "id_away": 1490,
       "date": {
-        "ts": 1796587200,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797105600,
+        "text": "sáb 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "sáb",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Atlético",
-      "away": "Betis",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
+      "home": "Betis",
+      "away": "Racing de Santander",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     }
   },
   "starter": false,
@@ -2253,7 +2253,7 @@
     "53111": {
       "id": 53111,
       "points": 50,
-      "avg": 7.1429
+      "avg": 6.25
     }
   },
   "owners": [],

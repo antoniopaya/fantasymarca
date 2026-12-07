@@ -3,15 +3,15 @@
     "id": 58954,
     "name": "Kylian Mbappé",
     "position": 4,
-    "points": 162,
-    "avg": 10.1,
+    "points": 163,
+    "avg": 10.2,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/58954.png?version=20251228213833",
     "isFavorite": 0,
-    "value": 81950000,
-    "previousValue": 81894000,
+    "value": 81973000,
+    "previousValue": 81950000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 81950000,
+      "floor": 81973000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 122925000,
+      "value": 122959500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 81950000,
+      "price": 81973000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 180,
       "weight": 73
     },
-    "clausesRanking": 22
+    "clausesRanking": 26
   },
   "id": 58954,
   "player_extra": {
@@ -344,14 +344,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": 1,
-        "isLive": true
+        "points": 2,
+        "isLive": false
       },
       "events": [
         "sub_in"
       ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     },
@@ -729,8 +729,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 161,
-      "avg": 10.7333,
+      "points": 163,
+      "avg": 10.1875,
       "id_team": 15,
       "last_gameweek": 23
     },
@@ -752,35 +752,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 81894000,
-      "change": 56000,
-      "sign": 56
+      "value": 81950000,
+      "change": 23000,
+      "sign": 23
     },
     {
       "time": "Una semana",
-      "value": 81605000,
-      "change": 345000,
-      "sign": 345
+      "value": 81678000,
+      "change": 295000,
+      "sign": 295
     },
     {
       "time": "Un mes",
-      "value": 80876000,
-      "change": 1074000,
-      "sign": "+1.074.000"
+      "value": 80865000,
+      "change": 1108000,
+      "sign": "+1.108.000"
     },
     {
       "time": "Un año",
-      "value": 85643000,
-      "change": -3693000,
-      "sign": "-3.693.000"
+      "value": 85710000,
+      "change": -3737000,
+      "sign": "-3.737.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 85643000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 85710000,
         "date": "7 dic 2025"
@@ -2240,6 +2236,10 @@
       {
         "value": 81950000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 81973000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2261,12 +2261,12 @@
       "id_away": 50,
       "date": {
         "ts": 1797192000,
-        "text": "13 dic 21:00",
-        "format": "d MMM H:mm",
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "13 dic",
+          "date": "dom",
           "time": "21:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",
@@ -2290,8 +2290,8 @@
   "away": {
     "58954": {
       "id": 58954,
-      "points": 64,
-      "avg": 8
+      "points": 66,
+      "avg": 7.3333
     }
   },
   "owners": [],

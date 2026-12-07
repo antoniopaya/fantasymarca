@@ -3,15 +3,15 @@
     "id": 63788,
     "name": "Dean Huijsen",
     "position": 2,
-    "points": 79,
-    "avg": 5.6,
+    "points": 81,
+    "avg": 5.8,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/63788.png?version=20251003183640",
     "isFavorite": 0,
-    "value": 41704000,
-    "previousValue": 41634000,
+    "value": 41946000,
+    "previousValue": 41704000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 41704000,
+      "floor": 41946000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 62556000,
+      "value": 62919000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 41704000,
+      "price": 41946000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 195,
       "weight": null
     },
-    "clausesRanking": 72
+    "clausesRanking": 54
   },
   "id": 63788,
   "player_extra": {
@@ -314,14 +314,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": 8,
-        "isLive": true
+        "points": 10,
+        "isLive": false
       },
       "events": [
         "goal"
       ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     },
@@ -699,8 +699,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 71,
-      "avg": 5.4615,
+      "points": 81,
+      "avg": 5.7857,
       "id_team": 15,
       "last_gameweek": 23
     },
@@ -715,35 +715,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 41634000,
-      "change": 70000,
-      "sign": 70
+      "value": 41704000,
+      "change": 242000,
+      "sign": 242
     },
     {
       "time": "Una semana",
-      "value": 41398000,
-      "change": 306000,
-      "sign": 306
+      "value": 41368000,
+      "change": 578000,
+      "sign": 578
     },
     {
       "time": "Un mes",
-      "value": 30587000,
-      "change": 11117000,
-      "sign": "+11.117.000"
+      "value": 31092000,
+      "change": 10854000,
+      "sign": "+10.854.000"
     },
     {
       "time": "Un año",
-      "value": 36558000,
-      "change": 5146000,
-      "sign": "+5.146.000"
+      "value": 36463000,
+      "change": 5483000,
+      "sign": "+5.483.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 36558000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 36463000,
         "date": "7 dic 2025"
@@ -2203,11 +2199,15 @@
       {
         "value": 41704000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 41946000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
-      "value": 41704000,
-      "date": "6 dic 2026"
+      "value": 41946000,
+      "date": "7 dic 2026"
     },
     "min": {
       "value": 24498000,
@@ -2224,12 +2224,12 @@
       "id_away": 50,
       "date": {
         "ts": 1797192000,
-        "text": "13 dic 21:00",
-        "format": "d MMM H:mm",
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "13 dic",
+          "date": "dom",
           "time": "21:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",
@@ -2253,8 +2253,8 @@
   "away": {
     "63788": {
       "id": 63788,
-      "points": 42,
-      "avg": 5.25
+      "points": 52,
+      "avg": 5.7778
     }
   },
   "owners": [],

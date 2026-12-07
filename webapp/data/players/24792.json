@@ -3,15 +3,15 @@
     "id": 24792,
     "name": "Juan Iglesias",
     "position": 2,
-    "points": 76,
-    "avg": 5.4,
+    "points": 79,
+    "avg": 5.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/24792.png?version=20251003200157",
     "isFavorite": 0,
-    "value": 36999000,
-    "previousValue": 36369000,
+    "value": 37688000,
+    "previousValue": 36999000,
     "videoFrame": null,
     "team": {
       "id": 17,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 36999000,
+      "floor": 37688000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 55498500,
+      "value": 56532000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 36999000,
+      "price": 37688000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 185,
       "weight": null
     },
-    "clausesRanking": 55
+    "clausesRanking": 58
   },
   "id": 24792,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 1,
     "cards": 4
   },
@@ -321,10 +321,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": 3,
+        "isLive": true
       },
-      "events": null,
+      "events": [
+        "assist"
+      ],
       "injury": null,
       "teamPlayed": false,
       "rivalId": 13,
@@ -732,35 +734,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 36369000,
-      "change": 630000,
-      "sign": 630
+      "value": 36999000,
+      "change": 689000,
+      "sign": 689
     },
     {
       "time": "Una semana",
-      "value": 33160000,
-      "change": 3839000,
-      "sign": "+3.839.000"
+      "value": 33517000,
+      "change": 4171000,
+      "sign": "+4.171.000"
     },
     {
       "time": "Un mes",
-      "value": 29784000,
-      "change": 7215000,
-      "sign": "+7.215.000"
+      "value": 29976000,
+      "change": 7712000,
+      "sign": "+7.712.000"
     },
     {
       "time": "Un año",
-      "value": 19633000,
-      "change": 17366000,
-      "sign": "+17.366.000"
+      "value": 20019000,
+      "change": 17669000,
+      "sign": "+17.669.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 19633000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 20019000,
         "date": "7 dic 2025"
@@ -2220,6 +2218,10 @@
       {
         "value": 36999000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 37688000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2235,28 +2237,28 @@
     "24792": {
       "id": 24792,
       "id_team": 17,
-      "id_match": 39701,
-      "id_gameweek": 4056,
-      "id_home": 17,
-      "id_away": 13,
+      "id_match": 39705,
+      "id_gameweek": 4057,
+      "id_home": 23,
+      "id_away": 17,
       "date": {
-        "ts": 1796673600,
-        "text": "lun 21:00",
+        "ts": 1797019200,
+        "text": "vie 21:00",
         "format": "EEE H:mm",
         "splitted": {
-          "date": "lun",
+          "date": "vie",
           "time": "21:00",
           "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Sevilla",
-      "away": "Málaga",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version="
+      "home": "Elche",
+      "away": "Sevilla",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version="
     }
   },
   "starter": false,

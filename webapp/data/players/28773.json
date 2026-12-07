@@ -3,15 +3,15 @@
     "id": 28773,
     "name": "Aitor Paredes",
     "position": 2,
-    "points": 55,
-    "avg": 5.5,
+    "points": 56,
+    "avg": 5.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/28773.png?version=20251003185210",
     "isFavorite": 0,
-    "value": 18780000,
-    "previousValue": 19089000,
+    "value": 18534000,
+    "previousValue": 18780000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 18780000,
+      "floor": 18534000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 28170000,
+      "value": 27801000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 18780000,
+      "price": 18534000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 186,
       "weight": null
     },
-    "clausesRanking": 271
+    "clausesRanking": 306
   },
   "id": 28773,
   "player_extra": {
     "matches": 10,
     "goals": 2,
-    "cards": 0
+    "cards": 1
   },
   "points": [
     {
@@ -326,12 +326,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": 2,
-        "isLive": true
+        "points": 3,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -707,10 +709,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 53,
-      "avg": 5.8889,
+      "points": 56,
+      "avg": 5.6,
       "id_team": 1,
-      "last_gameweek": 14
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -737,35 +739,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 19089000,
-      "change": -309000,
-      "sign": -309
+      "value": 18780000,
+      "change": -246000,
+      "sign": -246
     },
     {
       "time": "Una semana",
-      "value": 18241000,
-      "change": 539000,
-      "sign": 539
+      "value": 18545000,
+      "change": -11000,
+      "sign": -11
     },
     {
       "time": "Un mes",
-      "value": 25609000,
-      "change": -6829000,
-      "sign": "-6.829.000"
+      "value": 25335000,
+      "change": -6801000,
+      "sign": "-6.801.000"
     },
     {
       "time": "Un año",
-      "value": 4247000,
-      "change": 14533000,
-      "sign": "+14.533.000"
+      "value": 4308000,
+      "change": 14226000,
+      "sign": "+14.226.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 4247000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 4308000,
         "date": "7 dic 2025"
@@ -2225,6 +2223,10 @@
       {
         "value": 18780000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 18534000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2268,8 +2270,8 @@
   "home": {
     "28773": {
       "id": 28773,
-      "points": 34,
-      "avg": 8.5
+      "points": 37,
+      "avg": 7.4
     }
   },
   "away": {

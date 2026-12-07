@@ -3,7 +3,7 @@
     "id": 64151,
     "name": "Davinchi",
     "position": 2,
-    "points": 7,
+    "points": 8,
     "avg": 0.9,
     "status": null,
     "id_competition": 1,
@@ -68,11 +68,11 @@
       "height": 182,
       "weight": null
     },
-    "clausesRanking": 319
+    "clausesRanking": null
   },
   "id": 64151,
   "player_extra": {
-    "matches": 8,
+    "matches": 9,
     "goals": 0,
     "cards": 3
   },
@@ -327,12 +327,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 19,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     },
@@ -708,10 +710,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 7,
-      "avg": 0.875,
+      "points": 8,
+      "avg": 0.8889,
       "id_team": 9,
-      "last_gameweek": 13
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -730,9 +732,9 @@
     },
     {
       "time": "Una semana",
-      "value": 477000,
-      "change": -148000,
-      "sign": -148
+      "value": 448000,
+      "change": -119000,
+      "sign": -119
     },
     {
       "time": "Un mes",
@@ -742,17 +744,13 @@
     },
     {
       "time": "Un año",
-      "value": 437000,
-      "change": -108000,
-      "sign": -108
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 437000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 329000,
         "date": "7 dic 2025"
@@ -2212,6 +2210,10 @@
       {
         "value": 329000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2227,35 +2229,35 @@
     "64151": {
       "id": 64151,
       "id_team": 9,
-      "id_match": 39697,
-      "id_gameweek": 4056,
-      "id_home": 9,
-      "id_away": 19,
+      "id_match": 39711,
+      "id_gameweek": 4057,
+      "id_home": 16,
+      "id_away": 9,
       "date": {
-        "ts": 1796578200,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1797183000,
+        "text": "dom 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "dom",
           "time": "18:30",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Getafe",
-      "away": "Valencia",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     }
   },
   "starter": false,
   "home": {
     "64151": {
       "id": 64151,
-      "points": 4,
+      "points": 5,
       "avg": 1
     }
   },

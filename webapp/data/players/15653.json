@@ -3,15 +3,15 @@
     "id": 15653,
     "name": "Kang-In Lee",
     "position": 3,
-    "points": 85,
-    "avg": 5.7,
+    "points": 88,
+    "avg": 5.5,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/15653.png?version=20261202042502",
     "isFavorite": 0,
     "value": 39875000,
-    "previousValue": 40100000,
+    "previousValue": 39875000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -68,11 +68,11 @@
       "height": 173,
       "weight": 68
     },
-    "clausesRanking": 124
+    "clausesRanking": 134
   },
   "id": 15653,
   "player_extra": {
-    "matches": 15,
+    "matches": 16,
     "goals": 3,
     "cards": 2
   },
@@ -341,12 +341,15 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out",
+        "assist"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 4,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     },
@@ -724,8 +727,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 85,
-      "avg": 5.6667,
+      "points": 88,
+      "avg": 5.5,
       "id_team": 2,
       "last_gameweek": 23
     }
@@ -733,21 +736,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 40100000,
-      "change": -225000,
-      "sign": -225
+      "value": 39875000,
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Una semana",
-      "value": 38945000,
-      "change": 930000,
-      "sign": 930
+      "value": 39542000,
+      "change": 333000,
+      "sign": 333
     },
     {
       "time": "Un mes",
-      "value": 41489000,
-      "change": -1614000,
-      "sign": "-1.614.000"
+      "value": 41335000,
+      "change": -1460000,
+      "sign": "-1.460.000"
     }
   ],
   "values_chart": {
@@ -1291,6 +1294,10 @@
       {
         "value": 39875000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 39875000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -1306,36 +1313,36 @@
     "15653": {
       "id": 15653,
       "id_team": 2,
-      "id_match": 39694,
-      "id_gameweek": 4056,
+      "id_match": 39703,
+      "id_gameweek": 4057,
       "id_home": 2,
-      "id_away": 4,
+      "id_away": 19,
       "date": {
-        "ts": 1796587200,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797166800,
+        "text": "dom 14:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "dom",
+          "time": "14:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
       "home": "Atlético",
-      "away": "Betis",
+      "away": "Valencia",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
   "starter": false,
   "home": {
     "15653": {
       "id": 15653,
-      "points": 47,
-      "avg": 7.8333
+      "points": 50,
+      "avg": 7.1429
     }
   },
   "away": {

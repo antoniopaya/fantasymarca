@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/40166.png?version=20251003183451",
     "isFavorite": 0,
-    "value": 28967000,
-    "previousValue": 29182000,
+    "value": 28522000,
+    "previousValue": 28967000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 28967000,
+      "floor": 28522000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 43450500,
+      "value": 42783000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 28967000,
+      "price": 28522000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 188,
       "weight": null
     },
-    "clausesRanking": 216
+    "clausesRanking": 209
   },
   "id": 40166,
   "player_extra": {
@@ -341,13 +341,13 @@
       "endDate": "2026-12-07 21:00:00",
       "points": {
         "points": -2,
-        "isLive": true
+        "isLive": false
       },
       "events": [
         "red"
       ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     },
@@ -725,8 +725,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 44,
-      "avg": 4.4,
+      "points": 42,
+      "avg": 3.8182,
       "id_team": 15,
       "last_gameweek": 23
     },
@@ -755,35 +755,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 29182000,
-      "change": -215000,
-      "sign": -215
+      "value": 28967000,
+      "change": -445000,
+      "sign": -445
     },
     {
       "time": "Una semana",
-      "value": 30302000,
-      "change": -1335000,
-      "sign": "-1.335.000"
+      "value": 30171000,
+      "change": -1649000,
+      "sign": "-1.649.000"
     },
     {
       "time": "Un mes",
-      "value": 25901000,
-      "change": 3066000,
-      "sign": "+3.066.000"
+      "value": 26256000,
+      "change": 2266000,
+      "sign": "+2.266.000"
     },
     {
       "time": "Un año",
-      "value": 41067000,
-      "change": -12100000,
-      "sign": "-12.100.000"
+      "value": 41232000,
+      "change": -12710000,
+      "sign": "-12.710.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 41067000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 41232000,
         "date": "7 dic 2025"
@@ -2243,6 +2239,10 @@
       {
         "value": 28967000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 28522000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2264,12 +2264,12 @@
       "id_away": 50,
       "date": {
         "ts": 1797192000,
-        "text": "13 dic 21:00",
-        "format": "d MMM H:mm",
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "13 dic",
+          "date": "dom",
           "time": "21:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",
@@ -2293,8 +2293,8 @@
   "away": {
     "40166": {
       "id": 40166,
-      "points": 27,
-      "avg": 4.5
+      "points": 25,
+      "avg": 3.5714
     }
   },
   "owners": [],

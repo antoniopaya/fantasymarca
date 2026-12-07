@@ -3,15 +3,15 @@
     "id": 54817,
     "name": "Arda Güler",
     "position": 3,
-    "points": 156,
-    "avg": 9.8,
+    "points": 158,
+    "avg": 9.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/54817.png?version=20260823083059",
     "isFavorite": 0,
-    "value": 68039000,
-    "previousValue": 67857000,
+    "value": 68280000,
+    "previousValue": 68039000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 68039000,
+      "floor": 68280000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 102058500,
+      "value": 102420000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 68039000,
+      "price": 68280000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 15
+    "clausesRanking": 14
   },
   "id": 54817,
   "player_extra": {
@@ -342,14 +342,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": 4,
-        "isLive": true
+        "points": 6,
+        "isLive": false
       },
       "events": [
         "sub_out"
       ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     },
@@ -730,8 +730,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 152,
-      "avg": 10.1333,
+      "points": 158,
+      "avg": 9.875,
       "id_team": 15,
       "last_gameweek": 23
     },
@@ -760,35 +760,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 67857000,
-      "change": 182000,
-      "sign": 182
+      "value": 68039000,
+      "change": 241000,
+      "sign": 241
     },
     {
       "time": "Una semana",
-      "value": 66737000,
-      "change": 1302000,
-      "sign": "+1.302.000"
+      "value": 66826000,
+      "change": 1454000,
+      "sign": "+1.454.000"
     },
     {
       "time": "Un mes",
-      "value": 62181000,
-      "change": 5858000,
-      "sign": "+5.858.000"
+      "value": 62276000,
+      "change": 6004000,
+      "sign": "+6.004.000"
     },
     {
       "time": "Un año",
-      "value": 59885000,
-      "change": 8154000,
-      "sign": "+8.154.000"
+      "value": 59866000,
+      "change": 8414000,
+      "sign": "+8.414.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 59885000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 59866000,
         "date": "7 dic 2025"
@@ -2248,11 +2244,15 @@
       {
         "value": 68039000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 68280000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
-      "value": 68039000,
-      "date": "6 dic 2026"
+      "value": 68280000,
+      "date": "7 dic 2026"
     },
     "min": {
       "value": 32987000,
@@ -2269,12 +2269,12 @@
       "id_away": 50,
       "date": {
         "ts": 1797192000,
-        "text": "13 dic 21:00",
-        "format": "d MMM H:mm",
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "13 dic",
+          "date": "dom",
           "time": "21:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",
@@ -2298,8 +2298,8 @@
   "away": {
     "54817": {
       "id": 54817,
-      "points": 96,
-      "avg": 12
+      "points": 102,
+      "avg": 11.3333
     }
   },
   "owners": [],

@@ -3,15 +3,15 @@
     "id": 18109,
     "name": "Luis Rioja",
     "position": 3,
-    "points": 34,
-    "avg": 3.4,
+    "points": 35,
+    "avg": 3.2,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/18109.png?version=20251006020204",
     "isFavorite": 0,
-    "value": 6126000,
-    "previousValue": 6138000,
+    "value": 5987000,
+    "previousValue": 6126000,
     "videoFrame": null,
     "team": {
       "id": 19,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 6126000,
+      "floor": 5987000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
-      "tier": 3,
-      "shield2WeeksSku": "shield_t3_2w",
-      "shield1MonthSku": "shield_t3_1m",
-      "value": 9189000,
+      "tier": 2,
+      "shield2WeeksSku": "shield_t2_2w",
+      "shield1MonthSku": "shield_t2_1m",
+      "value": 8980500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 6126000,
+      "price": 5987000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 173,
       "weight": null
     },
-    "clausesRanking": 165
+    "clausesRanking": 183
   },
   "id": 18109,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 1,
     "cards": 2
   },
@@ -355,12 +355,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 9,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     },
@@ -736,10 +738,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 34,
-      "avg": 3.4,
+      "points": 35,
+      "avg": 3.1818,
       "id_team": 19,
-      "last_gameweek": 14
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -773,35 +775,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 6138000,
-      "change": -12000,
-      "sign": -12
+      "value": 6126000,
+      "change": -139000,
+      "sign": -139
     },
     {
       "time": "Una semana",
-      "value": 5767000,
-      "change": 359000,
-      "sign": 359
+      "value": 5850000,
+      "change": 137000,
+      "sign": 137
     },
     {
       "time": "Un mes",
-      "value": 5437000,
-      "change": 689000,
-      "sign": 689
+      "value": 5459000,
+      "change": 528000,
+      "sign": 528
     },
     {
       "time": "Un año",
-      "value": 19008000,
-      "change": -12882000,
-      "sign": "-12.882.000"
+      "value": 19551000,
+      "change": -13564000,
+      "sign": "-13.564.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 19008000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 19551000,
         "date": "7 dic 2025"
@@ -2261,6 +2259,10 @@
       {
         "value": 6126000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 5987000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2276,27 +2278,27 @@
     "18109": {
       "id": 18109,
       "id_team": 19,
-      "id_match": 39697,
-      "id_gameweek": 4056,
-      "id_home": 9,
+      "id_match": 39703,
+      "id_gameweek": 4057,
+      "id_home": 2,
       "id_away": 19,
       "date": {
-        "ts": 1796578200,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1797166800,
+        "text": "dom 14:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "dom",
+          "time": "14:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Getafe",
+      "home": "Atlético",
       "away": "Valencia",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
@@ -2311,8 +2313,8 @@
   "away": {
     "18109": {
       "id": 18109,
-      "points": 22,
-      "avg": 5.5
+      "points": 23,
+      "avg": 4.6
     }
   },
   "owners": [],

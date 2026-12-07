@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70918.png?version=20260617112939",
     "isFavorite": 0,
-    "value": 28075000,
-    "previousValue": 28379000,
+    "value": 27642000,
+    "previousValue": 28075000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 28075000,
+      "floor": 27642000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 42112500,
+      "value": 41463000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 28075000,
+      "price": 27642000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 173,
       "weight": null
     },
-    "clausesRanking": 180
+    "clausesRanking": 193
   },
   "id": 70918,
   "player_extra": {
@@ -334,12 +334,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": null,
+        "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     },
@@ -726,21 +726,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 28379000,
-      "change": -304000,
-      "sign": -304
+      "value": 28075000,
+      "change": -433000,
+      "sign": -433
     },
     {
       "time": "Una semana",
-      "value": 27903000,
-      "change": 172000,
-      "sign": 172
+      "value": 27988000,
+      "change": -346000,
+      "sign": -346
     },
     {
       "time": "Un mes",
-      "value": 22133000,
-      "change": 5942000,
-      "sign": "+5.942.000"
+      "value": 22412000,
+      "change": 5230000,
+      "sign": "+5.230.000"
     }
   ],
   "values_chart": {
@@ -1432,6 +1432,10 @@
       {
         "value": 28075000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 27642000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -1453,12 +1457,12 @@
       "id_away": 50,
       "date": {
         "ts": 1797192000,
-        "text": "13 dic 21:00",
-        "format": "d MMM H:mm",
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "13 dic",
+          "date": "dom",
           "time": "21:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",

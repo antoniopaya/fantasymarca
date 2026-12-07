@@ -3,15 +3,15 @@
     "id": 53114,
     "name": "Jude Bellingham",
     "position": 3,
-    "points": 141,
-    "avg": 9.4,
+    "points": 144,
+    "avg": 9.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/53114.png?version=20251228213943",
     "isFavorite": 0,
-    "value": 73730000,
-    "previousValue": 73577000,
+    "value": 73864000,
+    "previousValue": 73730000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 73730000,
+      "floor": 73864000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 110595000,
+      "value": 110796000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 73730000,
+      "price": 73864000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 188,
       "weight": null
     },
-    "clausesRanking": 35
+    "clausesRanking": 28
   },
   "id": 53114,
   "player_extra": {
@@ -340,12 +340,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": 2,
-        "isLive": true
+        "points": 5,
+        "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     },
@@ -721,10 +721,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 139,
-      "avg": 9.9286,
+      "points": 144,
+      "avg": 9.6,
       "id_team": 15,
-      "last_gameweek": 14
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -751,35 +751,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 73577000,
-      "change": 153000,
-      "sign": 153
+      "value": 73730000,
+      "change": 134000,
+      "sign": 134
     },
     {
       "time": "Una semana",
-      "value": 72811000,
-      "change": 919000,
-      "sign": 919
+      "value": 72831000,
+      "change": 1033000,
+      "sign": "+1.033.000"
     },
     {
       "time": "Un mes",
-      "value": 67627000,
-      "change": 6103000,
-      "sign": "+6.103.000"
+      "value": 67760000,
+      "change": 6104000,
+      "sign": "+6.104.000"
     },
     {
       "time": "Un año",
-      "value": 62151000,
-      "change": 11579000,
-      "sign": "+11.579.000"
+      "value": 62198000,
+      "change": 11666000,
+      "sign": "+11.666.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 62151000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 62198000,
         "date": "7 dic 2025"
@@ -2239,11 +2235,15 @@
       {
         "value": 73730000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 73864000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
-      "value": 73730000,
-      "date": "6 dic 2026"
+      "value": 73864000,
+      "date": "7 dic 2026"
     },
     "min": {
       "value": 48985000,
@@ -2260,12 +2260,12 @@
       "id_away": 50,
       "date": {
         "ts": 1797192000,
-        "text": "13 dic 21:00",
-        "format": "d MMM H:mm",
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "13 dic",
+          "date": "dom",
           "time": "21:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",
@@ -2289,8 +2289,8 @@
   "away": {
     "53114": {
       "id": 53114,
-      "points": 61,
-      "avg": 8.7143
+      "points": 66,
+      "avg": 8.25
     }
   },
   "owners": [],

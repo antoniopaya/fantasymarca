@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/306.png?version=20240709193836",
     "isFavorite": 0,
-    "value": 3245000,
-    "previousValue": 3480000,
+    "value": 3046000,
+    "previousValue": 3245000,
     "videoFrame": null,
     "team": {
       "id": 4,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 3245000,
+      "floor": 3046000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 4867500,
+      "value": 4569000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 3245000,
+      "price": 3046000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 185,
       "weight": 75
     },
-    "clausesRanking": null
+    "clausesRanking": 407
   },
   "id": 306,
   "player_extra": {
@@ -331,7 +331,7 @@
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -730,35 +730,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 3480000,
-      "change": -235000,
-      "sign": -235
+      "value": 3245000,
+      "change": -199000,
+      "sign": -199
     },
     {
       "time": "Una semana",
-      "value": 4709000,
-      "change": -1464000,
-      "sign": "-1.464.000"
+      "value": 4488000,
+      "change": -1442000,
+      "sign": "-1.442.000"
     },
     {
       "time": "Un mes",
-      "value": 9664000,
-      "change": -6419000,
-      "sign": "-6.419.000"
+      "value": 9503000,
+      "change": -6457000,
+      "sign": "-6.457.000"
     },
     {
       "time": "Un año",
-      "value": 389000,
-      "change": 2856000,
-      "sign": "+2.856.000"
+      "value": 499000,
+      "change": 2547000,
+      "sign": "+2.547.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 389000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 499000,
         "date": "7 dic 2025"
@@ -2218,6 +2214,10 @@
       {
         "value": 3245000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 3046000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2225,36 +2225,36 @@
       "date": "23 may 2026"
     },
     "min": {
-      "value": 389000,
-      "date": "6 dic 2025"
+      "value": 485000,
+      "date": "7 ene 2026"
     }
   },
   "next_match": {
     "306": {
       "id": 306,
       "id_team": 4,
-      "id_match": 39694,
-      "id_gameweek": 4056,
-      "id_home": 2,
-      "id_away": 4,
+      "id_match": 39709,
+      "id_gameweek": 4057,
+      "id_home": 4,
+      "id_away": 1490,
       "date": {
-        "ts": 1796587200,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797105600,
+        "text": "sáb 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "sáb",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Atlético",
-      "away": "Betis",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
+      "home": "Betis",
+      "away": "Racing de Santander",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     }
   },
   "starter": false,

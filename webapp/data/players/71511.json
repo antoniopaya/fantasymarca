@@ -5,13 +5,17 @@
     "position": 2,
     "points": 0,
     "avg": 0,
-    "status": null,
+    "status": "other",
     "id_competition": 1,
-    "injury": [],
+    "injury": {
+      "category": "other",
+      "description": "No convocado",
+      "duration": "Baja esta jornada"
+    },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71511.png?version=20260716182159",
     "isFavorite": 0,
-    "value": 417000,
-    "previousValue": 329000,
+    "value": 356000,
+    "previousValue": 417000,
     "videoFrame": null,
     "team": {
       "id": 13,
@@ -47,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 417000,
+      "price": 356000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +72,7 @@
       "height": 186,
       "weight": null
     },
-    "clausesRanking": 380
+    "clausesRanking": 383
   },
   "id": 71511,
   "player_extra": {
@@ -362,8 +366,8 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": "?",
+        "isLive": true
       },
       "events": null,
       "injury": null,
@@ -752,21 +756,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 329000,
-      "change": 88000,
-      "sign": 88
+      "value": 417000,
+      "change": -61000,
+      "sign": -61
     },
     {
       "time": "Una semana",
-      "value": 413000,
-      "change": 4000,
-      "sign": 4
+      "value": 329000,
+      "change": 27000,
+      "sign": 27
     },
     {
       "time": "Un mes",
-      "value": 329000,
-      "change": 88000,
-      "sign": 88
+      "value": 405000,
+      "change": -49000,
+      "sign": -49
     }
   ],
   "values_chart": {
@@ -1342,6 +1346,10 @@
       {
         "value": 417000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 356000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -1357,28 +1365,28 @@
     "71511": {
       "id": 71511,
       "id_team": 13,
-      "id_match": 39701,
-      "id_gameweek": 4056,
-      "id_home": 17,
-      "id_away": 13,
+      "id_match": 39708,
+      "id_gameweek": 4057,
+      "id_home": 13,
+      "id_away": 3,
       "date": {
-        "ts": 1796673600,
-        "text": "lun 21:00",
+        "ts": 1797096600,
+        "text": "sáb 18:30",
         "format": "EEE H:mm",
         "splitted": {
-          "date": "lun",
-          "time": "21:00",
+          "date": "sáb",
+          "time": "18:30",
           "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Sevilla",
-      "away": "Málaga",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version="
+      "home": "Málaga",
+      "away": "Barcelona",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     }
   },
   "starter": false,

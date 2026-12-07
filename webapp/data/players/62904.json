@@ -3,15 +3,15 @@
     "id": 62904,
     "name": "Yan Diomande",
     "position": 4,
-    "points": 101,
-    "avg": 6.3,
+    "points": 103,
+    "avg": 6.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/62904.png?version=20260806211455",
     "isFavorite": 0,
-    "value": 64328000,
-    "previousValue": 64261000,
+    "value": 64345000,
+    "previousValue": 64328000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 64328000,
+      "floor": 64345000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 96492000,
+      "value": 96517500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 64328000,
+      "price": 64345000,
       "loanable": null
     },
     "bid": {
@@ -342,12 +342,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": 3,
-        "isLive": true
+        "points": 5,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     },
@@ -726,8 +728,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 98,
-      "avg": 6.5333,
+      "points": 103,
+      "avg": 6.4375,
       "id_team": 15,
       "last_gameweek": 23
     },
@@ -742,21 +744,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 64261000,
-      "change": 67000,
-      "sign": 67
+      "value": 64328000,
+      "change": 17000,
+      "sign": 17
     },
     {
       "time": "Una semana",
-      "value": 64081000,
-      "change": 247000,
-      "sign": 247
+      "value": 63979000,
+      "change": 366000,
+      "sign": 366
     },
     {
       "time": "Un mes",
-      "value": 62950000,
-      "change": 1378000,
-      "sign": "+1.378.000"
+      "value": 63078000,
+      "change": 1267000,
+      "sign": "+1.267.000"
     }
   ],
   "values_chart": {
@@ -1252,6 +1254,10 @@
       {
         "value": 64328000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 64345000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -1273,12 +1279,12 @@
       "id_away": 50,
       "date": {
         "ts": 1797192000,
-        "text": "13 dic 21:00",
-        "format": "d MMM H:mm",
+        "text": "dom 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "13 dic",
+          "date": "dom",
           "time": "21:00",
-          "format": "d MMM"
+          "format": "EEE"
         }
       },
       "status": "fixture",
@@ -1302,8 +1308,8 @@
   "away": {
     "62904": {
       "id": 62904,
-      "points": 53,
-      "avg": 6.625
+      "points": 58,
+      "avg": 6.4444
     }
   },
   "owners": [],

@@ -3,15 +3,15 @@
     "id": 27520,
     "name": "Fran García",
     "position": 2,
-    "points": 44,
-    "avg": 3.7,
+    "points": 45,
+    "avg": 3.5,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/27520.png?version=20251003183837",
     "isFavorite": 0,
-    "value": 17617000,
-    "previousValue": 17791000,
+    "value": 17519000,
+    "previousValue": 17617000,
     "videoFrame": null,
     "team": {
       "id": 4,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 17617000,
+      "floor": 17519000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 26425500,
+      "value": 26278500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 17617000,
+      "price": 17519000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 170,
       "weight": null
     },
-    "clausesRanking": 254
+    "clausesRanking": 212
   },
   "id": 27520,
   "player_extra": {
-    "matches": 12,
+    "matches": 13,
     "goals": 0,
     "cards": 1
   },
@@ -315,12 +315,12 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -696,10 +696,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 44,
-      "avg": 3.6667,
+      "points": 45,
+      "avg": 3.4615,
       "id_team": 4,
-      "last_gameweek": 14
+      "last_gameweek": 15
     },
     {
       "season": "25/26",
@@ -726,35 +726,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 17791000,
-      "change": -174000,
-      "sign": -174
+      "value": 17617000,
+      "change": -98000,
+      "sign": -98
     },
     {
       "time": "Una semana",
-      "value": 20180000,
-      "change": -2563000,
-      "sign": "-2.563.000"
+      "value": 19834000,
+      "change": -2315000,
+      "sign": "-2.315.000"
     },
     {
       "time": "Un mes",
-      "value": 19686000,
-      "change": -2069000,
-      "sign": "-2.069.000"
+      "value": 19459000,
+      "change": -1940000,
+      "sign": "-1.940.000"
     },
     {
       "time": "Un año",
-      "value": 1942000,
-      "change": 15675000,
-      "sign": "+15.675.000"
+      "value": 1936000,
+      "change": 15583000,
+      "sign": "+15.583.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 1942000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 1936000,
         "date": "7 dic 2025"
@@ -2214,6 +2210,10 @@
       {
         "value": 17617000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 17519000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2229,28 +2229,28 @@
     "27520": {
       "id": 27520,
       "id_team": 4,
-      "id_match": 39694,
-      "id_gameweek": 4056,
-      "id_home": 2,
-      "id_away": 4,
+      "id_match": 39709,
+      "id_gameweek": 4057,
+      "id_home": 4,
+      "id_away": 1490,
       "date": {
-        "ts": 1796587200,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797105600,
+        "text": "sáb 21:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "sáb",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Atlético",
-      "away": "Betis",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
+      "home": "Betis",
+      "away": "Racing de Santander",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     }
   },
   "starter": false,
@@ -2264,8 +2264,8 @@
   "away": {
     "27520": {
       "id": 27520,
-      "points": 24,
-      "avg": 4
+      "points": 25,
+      "avg": 3.5714
     }
   },
   "owners": [],

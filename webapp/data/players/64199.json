@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/64199.png?version=20250709145149",
     "isFavorite": 0,
-    "value": 425000,
-    "previousValue": 339000,
+    "value": 385000,
+    "previousValue": 425000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -51,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 425000,
+      "price": 385000,
       "loanable": null
     },
     "bid": {
@@ -438,12 +438,21 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": null,
+        "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 302498,
+        "id_player": 64199,
+        "category": "injury",
+        "description": "Rotura de ligamento cruzado",
+        "duration": "Baja hasta Enero",
+        "since": "2026-07-30 18:09:14",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -820,35 +829,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 339000,
-      "change": 86000,
-      "sign": 86
+      "value": 425000,
+      "change": -40000,
+      "sign": -40
     },
     {
       "time": "Una semana",
-      "value": 401000,
-      "change": 24000,
-      "sign": 24
+      "value": 461000,
+      "change": -76000,
+      "sign": -76
     },
     {
       "time": "Un mes",
-      "value": 329000,
-      "change": 96000,
-      "sign": 96
+      "value": 393000,
+      "change": -8000,
+      "sign": -8
     },
     {
       "time": "Un año",
-      "value": 405000,
-      "change": 20000,
-      "sign": 20
+      "value": 413000,
+      "change": -28000,
+      "sign": -28
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 405000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 413000,
         "date": "7 dic 2025"
@@ -2308,6 +2313,10 @@
       {
         "value": 425000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 385000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {

@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/31355.png?version=20251003193614",
     "isFavorite": 0,
-    "value": 4366000,
-    "previousValue": 4537000,
+    "value": 4186000,
+    "previousValue": 4366000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 4366000,
+      "floor": 4186000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 6549000,
+      "value": 6279000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 4366000,
+      "price": 4186000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
       "height": 195,
       "weight": 90
     },
-    "clausesRanking": 367
+    "clausesRanking": 331
   },
   "id": 31355,
   "player_extra": {
@@ -390,8 +390,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 314772,
+        "id_player": 31355,
+        "category": "injury",
+        "description": "Lesión de gemelo",
+        "duration": "Baja esta jornada",
+        "since": "2026-12-03 11:17:19",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 4,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     },
@@ -797,35 +806,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 4537000,
-      "change": -171000,
-      "sign": -171
+      "value": 4366000,
+      "change": -180000,
+      "sign": -180
     },
     {
       "time": "Una semana",
-      "value": 5763000,
-      "change": -1397000,
-      "sign": "-1.397.000"
+      "value": 5518000,
+      "change": -1332000,
+      "sign": "-1.332.000"
     },
     {
       "time": "Un mes",
-      "value": 7247000,
-      "change": -2881000,
-      "sign": "-2.881.000"
+      "value": 7296000,
+      "change": -3110000,
+      "sign": "-3.110.000"
     },
     {
       "time": "Un año",
-      "value": 19226000,
-      "change": -14860000,
-      "sign": "-14.860.000"
+      "value": 19653000,
+      "change": -15467000,
+      "sign": "-15.467.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 19226000,
-        "date": "6 dic 2025"
-      },
       {
         "value": 19653000,
         "date": "7 dic 2025"
@@ -2285,6 +2290,10 @@
       {
         "value": 4366000,
         "date": "6 dic 2026"
+      },
+      {
+        "value": 4186000,
+        "date": "7 dic 2026"
       }
     ],
     "max": {
@@ -2292,36 +2301,36 @@
       "date": "14 mar 2026"
     },
     "min": {
-      "value": 4366000,
-      "date": "6 dic 2026"
+      "value": 4186000,
+      "date": "7 dic 2026"
     }
   },
   "next_match": {
     "31355": {
       "id": 31355,
       "id_team": 2,
-      "id_match": 39694,
-      "id_gameweek": 4056,
+      "id_match": 39703,
+      "id_gameweek": 4057,
       "id_home": 2,
-      "id_away": 4,
+      "id_away": 19,
       "date": {
-        "ts": 1796587200,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797166800,
+        "text": "dom 14:00",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "dom",
+          "time": "14:00",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
       "home": "Atlético",
-      "away": "Betis",
+      "away": "Valencia",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
   "starter": false,
