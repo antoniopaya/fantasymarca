@@ -3,15 +3,15 @@
     "id": 523868,
     "name": "Robbie Ure",
     "position": 4,
-    "points": 40,
-    "avg": 3.1,
+    "points": 42,
+    "avg": 3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/523868.png?version=20260811120619",
     "isFavorite": 0,
-    "value": 3477000,
-    "previousValue": 3526000,
+    "value": 3215000,
+    "previousValue": 3477000,
     "videoFrame": null,
     "team": {
       "id": 17,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 3477000,
+      "floor": 3215000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 5215500,
+      "value": 4822500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 3477000,
+      "price": 3215000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 189,
       "weight": null
     },
-    "clausesRanking": 292
+    "clausesRanking": 255
   },
   "id": 523868,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 1,
     "cards": 2
   },
@@ -334,12 +334,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": 2,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 13,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version="
     },
@@ -715,30 +717,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 40,
-      "avg": 3.0769,
+      "points": 42,
+      "avg": 3,
       "id_team": 17,
-      "last_gameweek": 13
+      "last_gameweek": 15
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 3526000,
-      "change": -49000,
-      "sign": -49
+      "value": 3477000,
+      "change": -262000,
+      "sign": -262
     },
     {
       "time": "Una semana",
-      "value": 4489000,
-      "change": -1012000,
-      "sign": "-1.012.000"
+      "value": 4324000,
+      "change": -1109000,
+      "sign": "-1.109.000"
     },
     {
       "time": "Un mes",
-      "value": 8142000,
-      "change": -4665000,
-      "sign": "-4.665.000"
+      "value": 7827000,
+      "change": -4612000,
+      "sign": "-4.612.000"
     }
   ],
   "values_chart": {
@@ -1214,6 +1216,10 @@
       {
         "value": 3477000,
         "date": "7 dic 2026"
+      },
+      {
+        "value": 3215000,
+        "date": "8 dic 2026"
       }
     ],
     "max": {
@@ -1221,8 +1227,8 @@
       "date": "13 sept 2026"
     },
     "min": {
-      "value": 3477000,
-      "date": "7 dic 2026"
+      "value": 3215000,
+      "date": "8 dic 2026"
     }
   },
   "next_match": {
@@ -1257,8 +1263,8 @@
   "home": {
     "523868": {
       "id": 523868,
-      "points": 19,
-      "avg": 2.7143
+      "points": 21,
+      "avg": 2.625
     }
   },
   "away": {

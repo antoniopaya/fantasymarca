@@ -4,14 +4,14 @@
     "name": "Dani Lorenzo",
     "position": 3,
     "points": 44,
-    "avg": 3.4,
+    "avg": 3.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70999.png?version=20260621195504",
     "isFavorite": 0,
-    "value": 14582000,
-    "previousValue": 15065000,
+    "value": 14001000,
+    "previousValue": 14582000,
     "videoFrame": null,
     "team": {
       "id": 13,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 14582000,
+      "floor": 14001000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 21873000,
+      "value": 21001500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 14582000,
+      "price": 14001000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 411
+    "clausesRanking": 401
   },
   "id": 70999,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 0,
     "cards": 1
   },
@@ -329,12 +329,14 @@
       "startDate": "2026-12-04 21:00:00",
       "endDate": "2026-12-07 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": 0,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 17,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version="
     },
@@ -711,29 +713,29 @@
     {
       "season": "26/27",
       "points": 45,
-      "avg": 3.4615,
+      "avg": 3.2143,
       "id_team": 13,
-      "last_gameweek": 14
+      "last_gameweek": 15
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 15065000,
-      "change": -483000,
-      "sign": -483
+      "value": 14582000,
+      "change": -581000,
+      "sign": -581
     },
     {
       "time": "Una semana",
-      "value": 19634000,
-      "change": -5052000,
-      "sign": "-5.052.000"
+      "value": 18652000,
+      "change": -4651000,
+      "sign": "-4.651.000"
     },
     {
       "time": "Un mes",
-      "value": 8337000,
-      "change": 6245000,
-      "sign": "+6.245.000"
+      "value": 8697000,
+      "change": 5304000,
+      "sign": "+5.304.000"
     }
   ],
   "values_chart": {
@@ -1413,6 +1415,10 @@
       {
         "value": 14582000,
         "date": "7 dic 2026"
+      },
+      {
+        "value": 14001000,
+        "date": "8 dic 2026"
       }
     ],
     "max": {
@@ -1464,7 +1470,7 @@
     "70999": {
       "id": 70999,
       "points": 24,
-      "avg": 4
+      "avg": 3.4286
     }
   },
   "owners": [],

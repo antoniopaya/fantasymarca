@@ -5,13 +5,17 @@
     "position": 3,
     "points": 42,
     "avg": 3.8,
-    "status": null,
+    "status": "red",
     "id_competition": 1,
-    "injury": [],
+    "injury": {
+      "category": "red",
+      "description": "Roja directa",
+      "duration": "Baja esta jornada"
+    },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/40166.png?version=20251003183451",
     "isFavorite": 0,
-    "value": 28522000,
-    "previousValue": 28967000,
+    "value": 27961000,
+    "previousValue": 28522000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 28522000,
+      "floor": 27961000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 42783000,
+      "value": 41941500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 28522000,
+      "price": 27961000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +72,7 @@
       "height": 188,
       "weight": null
     },
-    "clausesRanking": 209
+    "clausesRanking": 206
   },
   "id": 40166,
   "player_extra": {
@@ -755,35 +759,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 28967000,
-      "change": -445000,
-      "sign": -445
+      "value": 28522000,
+      "change": -561000,
+      "sign": -561
     },
     {
       "time": "Una semana",
-      "value": 30171000,
-      "change": -1649000,
-      "sign": "-1.649.000"
+      "value": 29777000,
+      "change": -1816000,
+      "sign": "-1.816.000"
     },
     {
       "time": "Un mes",
-      "value": 26256000,
-      "change": 2266000,
-      "sign": "+2.266.000"
+      "value": 26638000,
+      "change": 1323000,
+      "sign": "+1.323.000"
     },
     {
       "time": "Un año",
-      "value": 41232000,
-      "change": -12710000,
-      "sign": "-12.710.000"
+      "value": 41369000,
+      "change": -13408000,
+      "sign": "-13.408.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 41232000,
-        "date": "7 dic 2025"
-      },
       {
         "value": 41369000,
         "date": "8 dic 2025"
@@ -2243,6 +2243,10 @@
       {
         "value": 28522000,
         "date": "7 dic 2026"
+      },
+      {
+        "value": 27961000,
+        "date": "8 dic 2026"
       }
     ],
     "max": {
