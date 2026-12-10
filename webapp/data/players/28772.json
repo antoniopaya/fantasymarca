@@ -3,14 +3,14 @@
     "id": 28772,
     "name": "Nico Serrano",
     "position": 3,
-    "points": 2,
-    "avg": 2,
+    "points": 8,
+    "avg": 4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/28772.png?version=20240707094206",
     "isFavorite": 0,
-    "value": 341000,
+    "value": 329000,
     "previousValue": 329000,
     "videoFrame": null,
     "team": {
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 341000,
+      "price": 329000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
   },
   "id": 28772,
   "player_extra": {
-    "matches": 1,
+    "matches": 2,
     "goals": 0,
     "cards": 0
   },
@@ -207,10 +207,13 @@
       "startDate": "2026-10-09 21:00:00",
       "endDate": "2026-12-09 20:00:00",
       "points": {
-        "points": null,
+        "points": 6,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in",
+        "assist"
+      ],
       "injury": null,
       "teamPlayed": true,
       "rivalId": 14,
@@ -709,10 +712,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 2,
-      "avg": 2,
+      "points": 8,
+      "avg": 4,
       "id_team": 1,
-      "last_gameweek": 7
+      "last_gameweek": 8
     },
     {
       "season": "25/26",
@@ -733,38 +736,30 @@
     {
       "time": "Un día",
       "value": 329000,
-      "change": 12000,
-      "sign": 12
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Una semana",
-      "value": 336000,
-      "change": 5000,
-      "sign": 5
+      "value": 401000,
+      "change": -72000,
+      "sign": -72
     },
     {
       "time": "Un mes",
-      "value": 465000,
-      "change": -124000,
-      "sign": -124
+      "value": 374000,
+      "change": -45000,
+      "sign": -45
     },
     {
       "time": "Un año",
-      "value": 401000,
-      "change": -60000,
-      "sign": -60
+      "value": 529000,
+      "change": -200000,
+      "sign": -200
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 401000,
-        "date": "8 dic 2025"
-      },
-      {
-        "value": 329000,
-        "date": "9 dic 2025"
-      },
       {
         "value": 529000,
         "date": "10 dic 2025"
@@ -2220,6 +2215,14 @@
       {
         "value": 341000,
         "date": "8 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "9 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "10 dic 2026"
       }
     ],
     "max": {
@@ -2269,8 +2272,9 @@
   },
   "away": {
     "28772": {
-      "points": 0,
-      "avg": 0
+      "id": 28772,
+      "points": 6,
+      "avg": 6
     }
   },
   "owners": [],

@@ -3,8 +3,8 @@
     "id": 65187,
     "name": "Alejandro Rego",
     "position": 3,
-    "points": 8,
-    "avg": 1.6,
+    "points": 15,
+    "avg": 2.5,
     "status": null,
     "id_competition": 1,
     "injury": [],
@@ -72,7 +72,7 @@
   },
   "id": 65187,
   "player_extra": {
-    "matches": 5,
+    "matches": 6,
     "goals": 0,
     "cards": 0
   },
@@ -198,10 +198,13 @@
       "startDate": "2026-10-09 21:00:00",
       "endDate": "2026-12-09 20:00:00",
       "points": {
-        "points": null,
+        "points": 7,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in",
+        "assist"
+      ],
       "injury": null,
       "teamPlayed": true,
       "rivalId": 14,
@@ -699,8 +702,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 8,
-      "avg": 1.6,
+      "points": 15,
+      "avg": 2.5,
       "id_team": 1,
       "last_gameweek": 14
     },
@@ -721,33 +724,25 @@
     },
     {
       "time": "Una semana",
-      "value": 364000,
-      "change": -35000,
-      "sign": -35
+      "value": 368000,
+      "change": -39000,
+      "sign": -39
     },
     {
       "time": "Un mes",
-      "value": 382000,
-      "change": -53000,
-      "sign": -53
+      "value": 405000,
+      "change": -76000,
+      "sign": -76
     },
     {
       "time": "Un año",
-      "value": 711000,
-      "change": -382000,
-      "sign": -382
+      "value": 533000,
+      "change": -204000,
+      "sign": -204
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 711000,
-        "date": "8 dic 2025"
-      },
-      {
-        "value": 597000,
-        "date": "9 dic 2025"
-      },
       {
         "value": 533000,
         "date": "10 dic 2025"
@@ -2203,6 +2198,14 @@
       {
         "value": 329000,
         "date": "8 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "9 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "10 dic 2026"
       }
     ],
     "max": {
@@ -2253,8 +2256,8 @@
   "away": {
     "65187": {
       "id": 65187,
-      "points": 5,
-      "avg": 1.6667
+      "points": 12,
+      "avg": 3
     }
   },
   "owners": [],

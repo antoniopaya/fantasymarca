@@ -3,19 +3,15 @@
     "id": 4947932,
     "name": "Mujaid Sadick",
     "position": 2,
-    "points": 36,
-    "avg": 4,
-    "status": "doubt",
+    "points": 38,
+    "avg": 4.2,
+    "status": null,
     "id_competition": 1,
-    "injury": {
-      "category": "doubt",
-      "description": "Molestias",
-      "duration": "Duda esta jornada"
-    },
+    "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/4947932.png?version=20260902085435",
     "isFavorite": 0,
-    "value": 5318000,
-    "previousValue": 5548000,
+    "value": 5023000,
+    "previousValue": 5216000,
     "videoFrame": null,
     "team": {
       "id": 14,
@@ -38,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 5318000,
+      "floor": 5023000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 7977000,
+      "value": 7534500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 5318000,
+      "price": 5023000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +68,7 @@
       "height": 185,
       "weight": null
     },
-    "clausesRanking": 269
+    "clausesRanking": 348
   },
   "id": 4947932,
   "player_extra": {
@@ -204,10 +200,12 @@
       "startDate": "2026-10-09 21:00:00",
       "endDate": "2026-12-09 20:00:00",
       "points": {
-        "points": 0,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
       "teamPlayed": true,
       "rivalId": 1,
@@ -331,7 +329,7 @@
         "description": "Molestias",
         "duration": "Duda esta jornada",
         "since": "2026-12-04 14:12:22",
-        "until": null,
+        "until": "2026-12-09 19:54:51",
         "status": "Lesionado"
       },
       "teamPlayed": true,
@@ -710,8 +708,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 36,
-      "avg": 4,
+      "points": 38,
+      "avg": 4.2222,
       "id_team": 14,
       "last_gameweek": 13
     }
@@ -719,21 +717,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 5548000,
-      "change": -230000,
-      "sign": -230
+      "value": 5216000,
+      "change": -193000,
+      "sign": -193
     },
     {
       "time": "Una semana",
-      "value": 6570000,
-      "change": -1252000,
-      "sign": "-1.252.000"
+      "value": 6394000,
+      "change": -1371000,
+      "sign": "-1.371.000"
     },
     {
       "time": "Un mes",
-      "value": 4831000,
-      "change": 487000,
-      "sign": 487
+      "value": 4931000,
+      "change": 92000,
+      "sign": 92
     }
   ],
   "values_chart": {
@@ -1125,6 +1123,14 @@
       {
         "value": 5318000,
         "date": "8 dic 2026"
+      },
+      {
+        "value": 5216000,
+        "date": "9 dic 2026"
+      },
+      {
+        "value": 5023000,
+        "date": "10 dic 2026"
       }
     ],
     "max": {
@@ -1168,8 +1174,8 @@
   "home": {
     "4947932": {
       "id": 4947932,
-      "points": 21,
-      "avg": 4.2
+      "points": 23,
+      "avg": 4.6
     }
   },
   "away": {
