@@ -3,7 +3,7 @@
     "id": 12915,
     "name": "Cucho Hernández",
     "position": 4,
-    "points": 54,
+    "points": 59,
     "avg": 4.9,
     "status": null,
     "id_competition": 1,
@@ -72,7 +72,7 @@
   },
   "id": 12915,
   "player_extra": {
-    "matches": 11,
+    "matches": 12,
     "goals": 3,
     "cards": 1
   },
@@ -380,12 +380,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 5,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1490,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     },
@@ -745,10 +747,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 54,
-      "avg": 4.9091,
+      "points": 59,
+      "avg": 4.9167,
       "id_team": 4,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "25/26",
@@ -2271,36 +2273,36 @@
     "12915": {
       "id": 12915,
       "id_team": 4,
-      "id_match": 39709,
-      "id_gameweek": 4057,
-      "id_home": 4,
-      "id_away": 1490,
+      "id_match": 39713,
+      "id_gameweek": 4058,
+      "id_home": 1,
+      "id_away": 4,
       "date": {
-        "ts": 1797105600,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797883200,
+        "text": "21 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "21 dic",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Betis",
-      "away": "Racing de Santander",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
+      "home": "Athletic Club",
+      "away": "Betis",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     }
   },
   "starter": false,
   "home": {
     "12915": {
       "id": 12915,
-      "points": 27,
-      "avg": 4.5
+      "points": 32,
+      "avg": 4.5714
     }
   },
   "away": {

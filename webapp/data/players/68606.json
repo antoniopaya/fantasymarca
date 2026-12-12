@@ -3,7 +3,7 @@
     "id": 68606,
     "name": "Ángel Pérez",
     "position": 3,
-    "points": 93,
+    "points": 99,
     "avg": 6.6,
     "status": null,
     "id_competition": 1,
@@ -68,11 +68,11 @@
       "height": 183,
       "weight": null
     },
-    "clausesRanking": 26
+    "clausesRanking": 28
   },
   "id": 68606,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 2,
     "cards": 4
   },
@@ -366,12 +366,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 6,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "assist"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 12,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
     },
@@ -731,10 +733,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 93,
-      "avg": 6.6429,
+      "points": 99,
+      "avg": 6.6,
       "id_team": 48,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "25/26",
@@ -2056,28 +2058,28 @@
     "68606": {
       "id": 68606,
       "id_team": 48,
-      "id_match": 39707,
-      "id_gameweek": 4057,
-      "id_home": 12,
-      "id_away": 48,
+      "id_match": 39715,
+      "id_gameweek": 4058,
+      "id_home": 48,
+      "id_away": 23,
       "date": {
-        "ts": 1797080400,
-        "text": "Hoy 14:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797787800,
+        "text": "20 dic 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "14:00",
-          "format": "'Hoy'"
+          "date": "20 dic",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Levante",
-      "away": "Alavés",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
+      "home": "Alavés",
+      "away": "Elche",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     }
   },
   "starter": false,
@@ -2091,8 +2093,8 @@
   "away": {
     "68606": {
       "id": 68606,
-      "points": 25,
-      "avg": 4.1667
+      "points": 31,
+      "avg": 4.4286
     }
   },
   "owners": [],
