@@ -3,15 +3,15 @@
     "id": 48210,
     "name": "Jonathan Dubasin",
     "position": 4,
-    "points": 28,
-    "avg": 2.2,
+    "points": 29,
+    "avg": 2.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/48210.png?version=20260728085311",
     "isFavorite": 0,
-    "value": 445000,
-    "previousValue": 580000,
+    "value": 350000,
+    "previousValue": 445000,
     "videoFrame": null,
     "team": {
       "id": 50,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 445000,
+      "price": 350000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 180,
       "weight": null
     },
-    "clausesRanking": 283
+    "clausesRanking": 427
   },
   "id": 48210,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 0,
     "cards": 1
   },
@@ -351,12 +351,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -716,30 +718,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 30,
-      "avg": 2.3077,
+      "points": 31,
+      "avg": 2.2143,
       "id_team": 50,
-      "last_gameweek": 14
+      "last_gameweek": 16
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 580000,
-      "change": -135000,
-      "sign": -135
+      "value": 445000,
+      "change": -95000,
+      "sign": -95
     },
     {
       "time": "Una semana",
-      "value": 1232000,
-      "change": -787000,
-      "sign": -787
+      "value": 1240000,
+      "change": -890000,
+      "sign": -890
     },
     {
       "time": "Un mes",
-      "value": 3952000,
-      "change": -3507000,
-      "sign": "-3.507.000"
+      "value": 3813000,
+      "change": -3463000,
+      "sign": "-3.463.000"
     }
   ],
   "values_chart": {
@@ -1295,6 +1297,10 @@
       {
         "value": 445000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 350000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -1302,36 +1308,36 @@
       "date": "21 ago 2026"
     },
     "min": {
-      "value": 445000,
-      "date": "12 dic 2026"
+      "value": 350000,
+      "date": "13 dic 2026"
     }
   },
   "next_match": {
     "48210": {
       "id": 48210,
       "id_team": 50,
-      "id_match": 39710,
-      "id_gameweek": 4057,
-      "id_home": 15,
-      "id_away": 50,
+      "id_match": 39719,
+      "id_gameweek": 4058,
+      "id_home": 50,
+      "id_away": 20,
       "date": {
-        "ts": 1797192000,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797701400,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "18:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Real Madrid",
-      "away": "Osasuna",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version="
     }
   },
   "starter": false,
@@ -1345,8 +1351,8 @@
   "away": {
     "48210": {
       "id": 48210,
-      "points": 17,
-      "avg": 2.4286
+      "points": 18,
+      "avg": 2.25
     }
   },
   "owners": [],

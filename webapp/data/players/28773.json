@@ -3,15 +3,15 @@
     "id": 28773,
     "name": "Aitor Paredes",
     "position": 2,
-    "points": 62,
-    "avg": 6.2,
+    "points": 63,
+    "avg": 5.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/28773.png?version=20251003185210",
     "isFavorite": 0,
-    "value": 19844000,
-    "previousValue": 19379000,
+    "value": 20340000,
+    "previousValue": 19844000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 19844000,
+      "floor": 20340000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 29766000,
+      "value": 30510000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 19844000,
+      "price": 20340000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 186,
       "weight": null
     },
-    "clausesRanking": 252
+    "clausesRanking": 248
   },
   "id": 28773,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 2,
-    "cards": 1
+    "cards": 2
   },
   "points": [
     {
@@ -344,12 +344,15 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow",
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 6,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     },
@@ -709,10 +712,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 62,
-      "avg": 6.2,
+      "points": 63,
+      "avg": 5.7273,
       "id_team": 1,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "25/26",
@@ -739,35 +742,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 19379000,
-      "change": 465000,
-      "sign": 465
+      "value": 19844000,
+      "change": 496000,
+      "sign": 496
     },
     {
       "time": "Una semana",
-      "value": 19089000,
-      "change": 755000,
-      "sign": 755
+      "value": 18780000,
+      "change": 1560000,
+      "sign": "+1.560.000"
     },
     {
       "time": "Un mes",
-      "value": 23318000,
-      "change": -3474000,
-      "sign": "-3.474.000"
+      "value": 22987000,
+      "change": -2647000,
+      "sign": "-2.647.000"
     },
     {
       "time": "Un año",
-      "value": 5208000,
-      "change": 14636000,
-      "sign": "+14.636.000"
+      "value": 5370000,
+      "change": 14970000,
+      "sign": "+14.970.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 5208000,
-        "date": "12 dic 2025"
-      },
       {
         "value": 5370000,
         "date": "13 dic 2025"
@@ -2227,6 +2226,10 @@
       {
         "value": 19844000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 20340000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -2242,28 +2245,28 @@
     "28773": {
       "id": 28773,
       "id_team": 1,
-      "id_match": 39704,
-      "id_gameweek": 4057,
-      "id_home": 6,
-      "id_away": 1,
+      "id_match": 39713,
+      "id_gameweek": 4058,
+      "id_home": 1,
+      "id_away": 4,
       "date": {
-        "ts": 1797174900,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1797883200,
+        "text": "21 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "21 dic",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Athletic Club",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
+      "home": "Athletic Club",
+      "away": "Betis",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     }
   },
   "starter": false,
@@ -2277,8 +2280,8 @@
   "away": {
     "28773": {
       "id": 28773,
-      "points": 25,
-      "avg": 5
+      "points": 26,
+      "avg": 4.3333
     }
   },
   "owners": [],

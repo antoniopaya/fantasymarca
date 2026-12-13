@@ -3,15 +3,15 @@
     "id": 561,
     "name": "Marcos Llorente",
     "position": 2,
-    "points": 74,
-    "avg": 4.6,
+    "points": 73,
+    "avg": 4.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/561.png?version=20260304114121",
     "isFavorite": 0,
-    "value": 39918000,
-    "previousValue": 39823000,
+    "value": 40061000,
+    "previousValue": 39918000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 39918000,
+      "floor": 40061000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 59877000,
+      "value": 60091500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 39918000,
+      "price": 40061000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 184,
       "weight": 71
     },
-    "clausesRanking": 133
+    "clausesRanking": 138
   },
   "id": 561,
   "player_extra": {
-    "matches": 16,
+    "matches": 17,
     "goals": 0,
     "cards": 3
   },
@@ -340,12 +340,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": -1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 19,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     },
@@ -705,8 +707,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 74,
-      "avg": 4.625,
+      "points": 73,
+      "avg": 4.2941,
       "id_team": 2,
       "last_gameweek": 23
     },
@@ -735,35 +737,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 39823000,
-      "change": 95000,
-      "sign": 95
+      "value": 39918000,
+      "change": 143000,
+      "sign": 143
     },
     {
       "time": "Una semana",
-      "value": 40224000,
-      "change": -306000,
-      "sign": -306
+      "value": 40130000,
+      "change": -69000,
+      "sign": -69
     },
     {
       "time": "Un mes",
       "value": 41222000,
-      "change": -1304000,
-      "sign": "-1.304.000"
+      "change": -1161000,
+      "sign": "-1.161.000"
     },
     {
       "time": "Un año",
-      "value": 36963000,
-      "change": 2955000,
-      "sign": "+2.955.000"
+      "value": 36425000,
+      "change": 3636000,
+      "sign": "+3.636.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 36963000,
-        "date": "12 dic 2025"
-      },
       {
         "value": 36425000,
         "date": "13 dic 2025"
@@ -2223,6 +2221,10 @@
       {
         "value": 39918000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 40061000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -2238,36 +2240,36 @@
     "561": {
       "id": 561,
       "id_team": 2,
-      "id_match": 39703,
-      "id_gameweek": 4057,
-      "id_home": 2,
-      "id_away": 19,
+      "id_match": 39714,
+      "id_gameweek": 4058,
+      "id_home": 5,
+      "id_away": 2,
       "date": {
-        "ts": 1797166800,
-        "text": "Hoy 14:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797779700,
+        "text": "dom 16:15",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "14:00",
-          "format": "'Hoy'"
+          "date": "dom",
+          "time": "16:15",
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Atlético",
-      "away": "Valencia",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
+      "home": "Celta",
+      "away": "Atlético",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     }
   },
   "starter": false,
   "home": {
     "561": {
       "id": 561,
-      "points": 26,
-      "avg": 3.7143
+      "points": 25,
+      "avg": 3.125
     }
   },
   "away": {

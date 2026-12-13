@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/58383.png?version=20260619095827",
     "isFavorite": 0,
-    "value": 477000,
-    "previousValue": 329000,
+    "value": 353000,
+    "previousValue": 477000,
     "videoFrame": null,
     "team": {
       "id": 9,
@@ -51,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 477000,
+      "price": 353000,
       "loanable": null
     },
     "bid": {
@@ -467,8 +467,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 302614,
+        "id_player": 58383,
+        "category": "injury",
+        "description": "Rotura de ligamento y menisco",
+        "duration": "Baja indefinida",
+        "since": "2026-08-07 18:35:20",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 16,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     },
@@ -844,21 +853,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 329000,
-      "change": 148000,
-      "sign": 148
+      "value": 477000,
+      "change": -124000,
+      "sign": -124
     },
     {
       "time": "Una semana",
-      "value": 329000,
-      "change": 148000,
-      "sign": 148
+      "value": 501000,
+      "change": -148000,
+      "sign": -148
     },
     {
       "time": "Un mes",
-      "value": 489000,
-      "change": -12000,
-      "sign": -12
+      "value": 366000,
+      "change": -13000,
+      "sign": -13
     }
   ],
   "values_chart": {
@@ -1566,6 +1575,10 @@
       {
         "value": 477000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 353000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -1581,28 +1594,28 @@
     "58383": {
       "id": 58383,
       "id_team": 9,
-      "id_match": 39711,
-      "id_gameweek": 4057,
-      "id_home": 16,
-      "id_away": 9,
+      "id_match": 39718,
+      "id_gameweek": 4058,
+      "id_home": 9,
+      "id_away": 12,
       "date": {
-        "ts": 1797183000,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1797787800,
+        "text": "dom 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "dom",
           "time": "18:30",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Getafe",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
+      "home": "Getafe",
+      "away": "Levante",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
     }
   },
   "starter": false,

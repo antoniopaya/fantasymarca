@@ -3,15 +3,15 @@
     "id": 60218,
     "name": "Peio Canales",
     "position": 3,
-    "points": 45,
-    "avg": 3.5,
+    "points": 48,
+    "avg": 3.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/60218.png?version=20260619120854",
     "isFavorite": 0,
-    "value": 9502000,
-    "previousValue": 9332000,
+    "value": 9674000,
+    "previousValue": 9502000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 9502000,
+      "floor": 9674000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 3,
       "shield2WeeksSku": "shield_t3_2w",
       "shield1MonthSku": "shield_t3_1m",
-      "value": 14253000,
+      "value": 14511000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 9502000,
+      "price": 9674000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 175,
       "weight": null
     },
-    "clausesRanking": 185
+    "clausesRanking": 178
   },
   "id": 60218,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 0,
     "cards": 0
   },
@@ -360,12 +360,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 6,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     },
@@ -725,10 +727,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 45,
-      "avg": 3.4615,
+      "points": 48,
+      "avg": 3.4286,
       "id_team": 1,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "24/25",
@@ -741,21 +743,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 9332000,
-      "change": 170000,
-      "sign": 170
+      "value": 9502000,
+      "change": 172000,
+      "sign": 172
     },
     {
       "time": "Una semana",
-      "value": 9423000,
-      "change": 79000,
-      "sign": 79
+      "value": 9227000,
+      "change": 447000,
+      "sign": 447
     },
     {
       "time": "Un mes",
-      "value": 8062000,
-      "change": 1440000,
-      "sign": "+1.440.000"
+      "value": 8292000,
+      "change": 1382000,
+      "sign": "+1.382.000"
     }
   ],
   "values_chart": {
@@ -1467,6 +1469,10 @@
       {
         "value": 9502000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 9674000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -1482,28 +1488,28 @@
     "60218": {
       "id": 60218,
       "id_team": 1,
-      "id_match": 39704,
-      "id_gameweek": 4057,
-      "id_home": 6,
-      "id_away": 1,
+      "id_match": 39713,
+      "id_gameweek": 4058,
+      "id_home": 1,
+      "id_away": 4,
       "date": {
-        "ts": 1797174900,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1797883200,
+        "text": "21 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "21 dic",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Athletic Club",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
+      "home": "Athletic Club",
+      "away": "Betis",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     }
   },
   "starter": false,
@@ -1517,8 +1523,8 @@
   "away": {
     "60218": {
       "id": 60218,
-      "points": 17,
-      "avg": 2.4286
+      "points": 20,
+      "avg": 2.5
     }
   },
   "owners": [],

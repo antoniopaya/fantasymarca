@@ -3,15 +3,15 @@
     "id": 1385821,
     "name": "Cristian Romero",
     "position": 2,
-    "points": 48,
-    "avg": 8,
+    "points": 49,
+    "avg": 7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/1385821.png?version=20260815091308",
     "isFavorite": 0,
-    "value": 38690000,
-    "previousValue": 38218000,
+    "value": 39184000,
+    "previousValue": 38690000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 38690000,
+      "floor": 39184000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 58035000,
+      "value": 58776000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 38690000,
+      "price": 39184000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 185,
       "weight": null
     },
-    "clausesRanking": 90
+    "clausesRanking": 91
   },
   "id": 1385821,
   "player_extra": {
-    "matches": 6,
+    "matches": 7,
     "goals": 1,
     "cards": 2
   },
@@ -390,12 +390,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 19,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     },
@@ -755,30 +757,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 48,
-      "avg": 8,
+      "points": 49,
+      "avg": 7,
       "id_team": 2,
-      "last_gameweek": 9
+      "last_gameweek": 16
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 38218000,
-      "change": 472000,
-      "sign": 472
+      "value": 38690000,
+      "change": 494000,
+      "sign": 494
     },
     {
       "time": "Una semana",
-      "value": 35621000,
-      "change": 3069000,
-      "sign": "+3.069.000"
+      "value": 36029000,
+      "change": 3155000,
+      "sign": "+3.155.000"
     },
     {
       "time": "Un mes",
-      "value": 40618000,
-      "change": -1928000,
-      "sign": "-1.928.000"
+      "value": 40535000,
+      "change": -1351000,
+      "sign": "-1.351.000"
     }
   ],
   "values_chart": {
@@ -1258,6 +1260,10 @@
       {
         "value": 38690000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 39184000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -1273,36 +1279,36 @@
     "1385821": {
       "id": 1385821,
       "id_team": 2,
-      "id_match": 39703,
-      "id_gameweek": 4057,
-      "id_home": 2,
-      "id_away": 19,
+      "id_match": 39714,
+      "id_gameweek": 4058,
+      "id_home": 5,
+      "id_away": 2,
       "date": {
-        "ts": 1797166800,
-        "text": "Hoy 14:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797779700,
+        "text": "dom 16:15",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "14:00",
-          "format": "'Hoy'"
+          "date": "dom",
+          "time": "16:15",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Atlético",
-      "away": "Valencia",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
+      "home": "Celta",
+      "away": "Atlético",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     }
   },
   "starter": false,
   "home": {
     "1385821": {
       "id": 1385821,
-      "points": 16,
-      "avg": 8
+      "points": 17,
+      "avg": 5.6667
     }
   },
   "away": {

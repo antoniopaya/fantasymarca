@@ -3,15 +3,15 @@
     "id": 18004,
     "name": "Ante Budimir",
     "position": 4,
-    "points": 106,
-    "avg": 7.1,
+    "points": 107,
+    "avg": 6.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/18004.png?version=20251006024916",
     "isFavorite": 0,
-    "value": 59782000,
-    "previousValue": 59951000,
+    "value": 59828000,
+    "previousValue": 59782000,
     "videoFrame": null,
     "team": {
       "id": 50,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 59782000,
+      "floor": 59828000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 89673000,
+      "value": 89742000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 59782000,
+      "price": 59828000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 190,
       "weight": 75
     },
-    "clausesRanking": 88
+    "clausesRanking": 85
   },
   "id": 18004,
   "player_extra": {
-    "matches": 15,
+    "matches": 16,
     "goals": 10,
     "cards": 2
   },
@@ -357,12 +357,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -722,10 +724,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 106,
-      "avg": 7.0667,
+      "points": 107,
+      "avg": 6.6875,
       "id_team": 50,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "25/26",
@@ -752,35 +754,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 59951000,
-      "change": -169000,
-      "sign": -169
+      "value": 59782000,
+      "change": 46000,
+      "sign": 46
     },
     {
       "time": "Una semana",
-      "value": 59984000,
-      "change": -202000,
-      "sign": -202
+      "value": 59934000,
+      "change": -106000,
+      "sign": -106
     },
     {
       "time": "Un mes",
-      "value": 58524000,
-      "change": 1258000,
-      "sign": "+1.258.000"
+      "value": 58768000,
+      "change": 1060000,
+      "sign": "+1.060.000"
     },
     {
       "time": "Un año",
-      "value": 28071000,
-      "change": 31711000,
-      "sign": "+31.711.000"
+      "value": 28098000,
+      "change": 31730000,
+      "sign": "+31.730.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 28071000,
-        "date": "12 dic 2025"
-      },
       {
         "value": 28098000,
         "date": "13 dic 2025"
@@ -2240,6 +2238,10 @@
       {
         "value": 59782000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 59828000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -2247,36 +2249,36 @@
       "date": "23 may 2026"
     },
     "min": {
-      "value": 28071000,
-      "date": "12 dic 2025"
+      "value": 28098000,
+      "date": "13 dic 2025"
     }
   },
   "next_match": {
     "18004": {
       "id": 18004,
       "id_team": 50,
-      "id_match": 39710,
-      "id_gameweek": 4057,
-      "id_home": 15,
-      "id_away": 50,
+      "id_match": 39719,
+      "id_gameweek": 4058,
+      "id_home": 50,
+      "id_away": 20,
       "date": {
-        "ts": 1797192000,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797701400,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "18:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Real Madrid",
-      "away": "Osasuna",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version="
     }
   },
   "starter": false,
@@ -2290,8 +2292,8 @@
   "away": {
     "18004": {
       "id": 18004,
-      "points": 46,
-      "avg": 6.5714
+      "points": 47,
+      "avg": 5.875
     }
   },
   "owners": [],

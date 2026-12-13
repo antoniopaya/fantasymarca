@@ -3,15 +3,15 @@
     "id": 6044,
     "name": "Enes Ünal",
     "position": 4,
-    "points": 49,
+    "points": 52,
     "avg": 3.5,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/6044.png?version=20260813165621",
     "isFavorite": 0,
-    "value": 16925000,
-    "previousValue": 17218000,
+    "value": 16502000,
+    "previousValue": 16925000,
     "videoFrame": null,
     "team": {
       "id": 9,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 16925000,
+      "floor": 16502000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 25387500,
+      "value": 24753000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 16925000,
+      "price": 16502000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 185,
       "weight": 75
     },
-    "clausesRanking": 332
+    "clausesRanking": 367
   },
   "id": 6044,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 2,
     "cards": 4
   },
@@ -349,12 +349,12 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 16,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     },
@@ -714,10 +714,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 49,
-      "avg": 3.5,
+      "points": 52,
+      "avg": 3.4667,
       "id_team": 9,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "23/24",
@@ -730,21 +730,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 17218000,
-      "change": -293000,
-      "sign": -293
+      "value": 16925000,
+      "change": -423000,
+      "sign": -423
     },
     {
       "time": "Una semana",
-      "value": 18392000,
-      "change": -1467000,
-      "sign": "-1.467.000"
+      "value": 18765000,
+      "change": -2263000,
+      "sign": "-2.263.000"
     },
     {
       "time": "Un mes",
-      "value": 20696000,
-      "change": -3771000,
-      "sign": "-3.771.000"
+      "value": 20481000,
+      "change": -3979000,
+      "sign": "-3.979.000"
     }
   ],
   "values_chart": {
@@ -1236,6 +1236,10 @@
       {
         "value": 16925000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 16502000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -1251,28 +1255,28 @@
     "6044": {
       "id": 6044,
       "id_team": 9,
-      "id_match": 39711,
-      "id_gameweek": 4057,
-      "id_home": 16,
-      "id_away": 9,
+      "id_match": 39718,
+      "id_gameweek": 4058,
+      "id_home": 9,
+      "id_away": 12,
       "date": {
-        "ts": 1797183000,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1797787800,
+        "text": "dom 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "dom",
           "time": "18:30",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Getafe",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
+      "home": "Getafe",
+      "away": "Levante",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
     }
   },
   "starter": false,
@@ -1286,8 +1290,8 @@
   "away": {
     "6044": {
       "id": 6044,
-      "points": 13,
-      "avg": 2.1667
+      "points": 16,
+      "avg": 2.2857
     }
   },
   "owners": [],

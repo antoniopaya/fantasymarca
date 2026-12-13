@@ -3,15 +3,15 @@
     "id": 361,
     "name": "Yuri Berchiche",
     "position": 2,
-    "points": 64,
+    "points": 68,
     "avg": 4.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/361.png?version=20251003193357",
     "isFavorite": 0,
-    "value": 20877000,
-    "previousValue": 20832000,
+    "value": 20828000,
+    "previousValue": 20877000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 20877000,
+      "floor": 20828000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 31315500,
+      "value": 31242000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 20877000,
+      "price": 20828000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 181,
       "weight": 77
     },
-    "clausesRanking": 184
+    "clausesRanking": 189
   },
   "id": 361,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 1,
     "cards": 4
   },
@@ -342,12 +342,12 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 4,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 6,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     },
@@ -707,10 +707,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 64,
-      "avg": 4.9231,
+      "points": 68,
+      "avg": 4.8571,
       "id_team": 1,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "25/26",
@@ -737,35 +737,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 20832000,
-      "change": 45000,
-      "sign": 45
+      "value": 20877000,
+      "change": -49000,
+      "sign": -49
     },
     {
       "time": "Una semana",
-      "value": 20262000,
-      "change": 615000,
-      "sign": 615
+      "value": 20361000,
+      "change": 467000,
+      "sign": 467
     },
     {
       "time": "Un mes",
-      "value": 20239000,
-      "change": 638000,
-      "sign": 638
+      "value": 20104000,
+      "change": 724000,
+      "sign": 724
     },
     {
       "time": "Un año",
-      "value": 21081000,
-      "change": -204000,
-      "sign": -204
+      "value": 21154000,
+      "change": -326000,
+      "sign": -326
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 21081000,
-        "date": "12 dic 2025"
-      },
       {
         "value": 21154000,
         "date": "13 dic 2025"
@@ -2225,6 +2221,10 @@
       {
         "value": 20877000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 20828000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -2240,28 +2240,28 @@
     "361": {
       "id": 361,
       "id_team": 1,
-      "id_match": 39704,
-      "id_gameweek": 4057,
-      "id_home": 6,
-      "id_away": 1,
+      "id_match": 39713,
+      "id_gameweek": 4058,
+      "id_home": 1,
+      "id_away": 4,
       "date": {
-        "ts": 1797174900,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1797883200,
+        "text": "21 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "21 dic",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Athletic Club",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
+      "home": "Athletic Club",
+      "away": "Betis",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     }
   },
   "starter": false,
@@ -2275,8 +2275,8 @@
   "away": {
     "361": {
       "id": 361,
-      "points": 24,
-      "avg": 4.8
+      "points": 28,
+      "avg": 4.6667
     }
   },
   "owners": [],

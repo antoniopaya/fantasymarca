@@ -4,14 +4,14 @@
     "name": "Zaid Romero",
     "position": 2,
     "points": 45,
-    "avg": 4.5,
+    "avg": 4.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/68498.png?version=20260117124556",
     "isFavorite": 0,
-    "value": 9952000,
-    "previousValue": 9903000,
+    "value": 9946000,
+    "previousValue": 9952000,
     "videoFrame": null,
     "team": {
       "id": 9,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 9952000,
+      "floor": 9946000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 3,
       "shield2WeeksSku": "shield_t3_2w",
       "shield1MonthSku": "shield_t3_1m",
-      "value": 14928000,
+      "value": 14919000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 9952000,
+      "price": 9946000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 192,
       "weight": null
     },
-    "clausesRanking": 164
+    "clausesRanking": 181
   },
   "id": 68498,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 0,
-    "cards": 2
+    "cards": 3
   },
   "points": [
     {
@@ -374,12 +374,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 0,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 16,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     },
@@ -740,9 +742,9 @@
     {
       "season": "26/27",
       "points": 45,
-      "avg": 4.5,
+      "avg": 4.0909,
       "id_team": 9,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "25/26",
@@ -755,21 +757,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 9903000,
-      "change": 49000,
-      "sign": 49
+      "value": 9952000,
+      "change": -6000,
+      "sign": -6
     },
     {
       "time": "Una semana",
-      "value": 9131000,
-      "change": 821000,
-      "sign": 821
+      "value": 9422000,
+      "change": 524000,
+      "sign": 524
     },
     {
       "time": "Un mes",
-      "value": 7848000,
-      "change": 2104000,
-      "sign": "+2.104.000"
+      "value": 7586000,
+      "change": 2360000,
+      "sign": "+2.360.000"
     }
   ],
   "values_chart": {
@@ -2025,6 +2027,10 @@
       {
         "value": 9952000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 9946000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -2040,28 +2046,28 @@
     "68498": {
       "id": 68498,
       "id_team": 9,
-      "id_match": 39711,
-      "id_gameweek": 4057,
-      "id_home": 16,
-      "id_away": 9,
+      "id_match": 39718,
+      "id_gameweek": 4058,
+      "id_home": 9,
+      "id_away": 12,
       "date": {
-        "ts": 1797183000,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1797787800,
+        "text": "dom 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "dom",
           "time": "18:30",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Getafe",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
+      "home": "Getafe",
+      "away": "Levante",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
     }
   },
   "starter": false,
@@ -2076,7 +2082,7 @@
     "68498": {
       "id": 68498,
       "points": 24,
-      "avg": 4.8
+      "avg": 4
     }
   },
   "owners": [],

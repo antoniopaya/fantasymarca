@@ -3,15 +3,15 @@
     "id": 1762,
     "name": "Álex Berenguer",
     "position": 3,
-    "points": 110,
-    "avg": 7.3,
+    "points": 113,
+    "avg": 7.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/1762.png?version=20251003185228",
     "isFavorite": 0,
-    "value": 41849000,
-    "previousValue": 41768000,
+    "value": 41932000,
+    "previousValue": 41849000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 41849000,
+      "floor": 41932000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 62773500,
+      "value": 62898000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 41849000,
+      "price": 41932000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 175,
       "weight": 70
     },
-    "clausesRanking": 50
+    "clausesRanking": 45
   },
   "id": 1762,
   "player_extra": {
-    "matches": 15,
+    "matches": 16,
     "goals": 6,
     "cards": 1
   },
@@ -356,12 +356,12 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 6,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     },
@@ -721,10 +721,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 110,
-      "avg": 7.3333,
+      "points": 113,
+      "avg": 7.0625,
       "id_team": 1,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "25/26",
@@ -751,35 +751,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 41768000,
-      "change": 81000,
-      "sign": 81
+      "value": 41849000,
+      "change": 83000,
+      "sign": 83
     },
     {
       "time": "Una semana",
-      "value": 40711000,
-      "change": 1138000,
-      "sign": "+1.138.000"
+      "value": 40770000,
+      "change": 1162000,
+      "sign": "+1.162.000"
     },
     {
       "time": "Un mes",
-      "value": 34528000,
-      "change": 7321000,
-      "sign": "+7.321.000"
+      "value": 35194000,
+      "change": 6738000,
+      "sign": "+6.738.000"
     },
     {
       "time": "Un año",
-      "value": 22048000,
-      "change": 19801000,
-      "sign": "+19.801.000"
+      "value": 22291000,
+      "change": 19641000,
+      "sign": "+19.641.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 22048000,
-        "date": "12 dic 2025"
-      },
       {
         "value": 22291000,
         "date": "13 dic 2025"
@@ -2239,11 +2235,15 @@
       {
         "value": 41849000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 41932000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
-      "value": 41849000,
-      "date": "12 dic 2026"
+      "value": 41932000,
+      "date": "13 dic 2026"
     },
     "min": {
       "value": 2418000,
@@ -2254,28 +2254,28 @@
     "1762": {
       "id": 1762,
       "id_team": 1,
-      "id_match": 39704,
-      "id_gameweek": 4057,
-      "id_home": 6,
-      "id_away": 1,
+      "id_match": 39713,
+      "id_gameweek": 4058,
+      "id_home": 1,
+      "id_away": 4,
       "date": {
-        "ts": 1797174900,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1797883200,
+        "text": "21 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "21 dic",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Athletic Club",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
+      "home": "Athletic Club",
+      "away": "Betis",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     }
   },
   "starter": false,
@@ -2289,8 +2289,8 @@
   "away": {
     "1762": {
       "id": 1762,
-      "points": 58,
-      "avg": 8.2857
+      "points": 61,
+      "avg": 7.625
     }
   },
   "owners": [],

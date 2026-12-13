@@ -3,15 +3,15 @@
     "id": 71502,
     "name": "Andrés García",
     "position": 2,
-    "points": 64,
-    "avg": 4.6,
+    "points": 65,
+    "avg": 4.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71502.png?version=20260716123021",
     "isFavorite": 0,
-    "value": 19930000,
-    "previousValue": 20055000,
+    "value": 19777000,
+    "previousValue": 19930000,
     "videoFrame": null,
     "team": {
       "id": 9,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 19930000,
+      "floor": 19777000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 29895000,
+      "value": 29665500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 19930000,
+      "price": 19777000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
   },
   "id": 71502,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 0,
     "cards": 1
   },
@@ -348,12 +348,12 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 16,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     },
@@ -713,30 +713,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 64,
-      "avg": 4.5714,
+      "points": 65,
+      "avg": 4.3333,
       "id_team": 9,
-      "last_gameweek": 15
+      "last_gameweek": 16
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 20055000,
-      "change": -125000,
-      "sign": -125
+      "value": 19930000,
+      "change": -153000,
+      "sign": -153
     },
     {
       "time": "Una semana",
-      "value": 20808000,
-      "change": -878000,
-      "sign": -878
+      "value": 20815000,
+      "change": -1038000,
+      "sign": "-1.038.000"
     },
     {
       "time": "Un mes",
-      "value": 12493000,
-      "change": 7437000,
-      "sign": "+7.437.000"
+      "value": 12943000,
+      "change": 6834000,
+      "sign": "+6.834.000"
     }
   ],
   "values_chart": {
@@ -1336,6 +1336,10 @@
       {
         "value": 19930000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 19777000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -1351,28 +1355,28 @@
     "71502": {
       "id": 71502,
       "id_team": 9,
-      "id_match": 39711,
-      "id_gameweek": 4057,
-      "id_home": 16,
-      "id_away": 9,
+      "id_match": 39718,
+      "id_gameweek": 4058,
+      "id_home": 9,
+      "id_away": 12,
       "date": {
-        "ts": 1797183000,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1797787800,
+        "text": "dom 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "dom",
           "time": "18:30",
-          "format": "'Hoy'"
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Real Sociedad",
-      "away": "Getafe",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
+      "home": "Getafe",
+      "away": "Levante",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
     }
   },
   "starter": false,
@@ -1386,8 +1390,8 @@
   "away": {
     "71502": {
       "id": 71502,
-      "points": 22,
-      "avg": 3.1429
+      "points": 23,
+      "avg": 2.875
     }
   },
   "owners": [],

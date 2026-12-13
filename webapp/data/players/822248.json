@@ -4,14 +4,14 @@
     "name": "Rockson Yeboah",
     "position": 2,
     "points": 2,
-    "avg": 0.7,
+    "avg": 0.5,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/822248.png?version=20260813000707",
     "isFavorite": 0,
-    "value": 493000,
-    "previousValue": 405000,
+    "value": 329000,
+    "previousValue": 493000,
     "videoFrame": null,
     "team": {
       "id": 50,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 493000,
+      "price": 329000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
   },
   "id": 822248,
   "player_extra": {
-    "matches": 3,
+    "matches": 4,
     "goals": 0,
     "cards": 1
   },
@@ -345,12 +345,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 0,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -711,29 +713,29 @@
     {
       "season": "26/27",
       "points": 1,
-      "avg": 0.3333,
+      "avg": 0.25,
       "id_team": 50,
-      "last_gameweek": 6
+      "last_gameweek": 16
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 405000,
-      "change": 88000,
-      "sign": 88
+      "value": 493000,
+      "change": -164000,
+      "sign": -164
     },
     {
       "time": "Una semana",
-      "value": 345000,
-      "change": 148000,
-      "sign": 148
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Un mes",
-      "value": 413000,
-      "change": 80000,
-      "sign": 80
+      "value": 421000,
+      "change": -92000,
+      "sign": -92
     }
   ],
   "values_chart": {
@@ -1225,6 +1227,10 @@
       {
         "value": 493000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -1240,28 +1246,28 @@
     "822248": {
       "id": 822248,
       "id_team": 50,
-      "id_match": 39710,
-      "id_gameweek": 4057,
-      "id_home": 15,
-      "id_away": 50,
+      "id_match": 39719,
+      "id_gameweek": 4058,
+      "id_home": 50,
+      "id_away": 20,
       "date": {
-        "ts": 1797192000,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797701400,
+        "text": "sáb 18:30",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "18:30",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Real Madrid",
-      "away": "Osasuna",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version="
     }
   },
   "starter": false,
@@ -1276,7 +1282,7 @@
     "822248": {
       "id": 822248,
       "points": -1,
-      "avg": -0.5
+      "avg": -0.3333
     }
   },
   "owners": [],

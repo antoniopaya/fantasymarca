@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/59089.png?version=20240716201319",
     "isFavorite": 0,
-    "value": 389000,
-    "previousValue": 369000,
+    "value": 375000,
+    "previousValue": 389000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 389000,
+      "price": 375000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 190,
       "weight": null
     },
-    "clausesRanking": 364
+    "clausesRanking": 268
   },
   "id": 59089,
   "player_extra": {
@@ -329,7 +329,7 @@
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 6,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     },
@@ -705,35 +705,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 369000,
-      "change": 20000,
-      "sign": 20
+      "value": 389000,
+      "change": -14000,
+      "sign": -14
     },
     {
       "time": "Una semana",
-      "value": 377000,
-      "change": 12000,
-      "sign": 12
+      "value": 393000,
+      "change": -18000,
+      "sign": -18
     },
     {
       "time": "Un mes",
       "value": 329000,
-      "change": 60000,
-      "sign": 60
+      "change": 46000,
+      "sign": 46
     },
     {
       "time": "Un año",
-      "value": 381000,
-      "change": 8000,
-      "sign": 8
+      "value": 329000,
+      "change": 46000,
+      "sign": 46
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 381000,
-        "date": "12 dic 2025"
-      },
       {
         "value": 329000,
         "date": "13 dic 2025"
@@ -2193,6 +2189,10 @@
       {
         "value": 389000,
         "date": "12 dic 2026"
+      },
+      {
+        "value": 375000,
+        "date": "13 dic 2026"
       }
     ],
     "max": {
@@ -2208,28 +2208,28 @@
     "59089": {
       "id": 59089,
       "id_team": 1,
-      "id_match": 39704,
-      "id_gameweek": 4057,
-      "id_home": 6,
-      "id_away": 1,
+      "id_match": 39713,
+      "id_gameweek": 4058,
+      "id_home": 1,
+      "id_away": 4,
       "date": {
-        "ts": 1797174900,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1797883200,
+        "text": "21 dic 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "21 dic",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Athletic Club",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
+      "home": "Athletic Club",
+      "away": "Betis",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     }
   },
   "starter": false,
