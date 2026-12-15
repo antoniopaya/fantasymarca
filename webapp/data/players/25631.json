@@ -3,15 +3,15 @@
     "id": 25631,
     "name": "Ilaix Moriba",
     "position": 3,
-    "points": 66,
-    "avg": 4.4,
+    "points": 74,
+    "avg": 4.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/25631.png?version=20251003195109",
     "isFavorite": 0,
-    "value": 18304000,
-    "previousValue": 18179000,
+    "value": 18641000,
+    "previousValue": 18304000,
     "videoFrame": null,
     "team": {
       "id": 5,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 18304000,
+      "floor": 18641000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 27456000,
+      "value": 27961500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 18304000,
+      "price": 18641000,
       "loanable": null
     },
     "bid": {
@@ -68,12 +68,12 @@
       "height": 183,
       "weight": null
     },
-    "clausesRanking": 321
+    "clausesRanking": 322
   },
   "id": 25631,
   "player_extra": {
-    "matches": 15,
-    "goals": 1,
+    "matches": 16,
+    "goals": 2,
     "cards": 2
   },
   "points": [
@@ -338,12 +338,15 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 8,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in",
+        "goal"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 8,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     },
@@ -703,10 +706,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 66,
-      "avg": 4.4,
+      "points": 74,
+      "avg": 4.625,
       "id_team": 5,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "25/26",
@@ -733,35 +736,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 18179000,
-      "change": 125000,
-      "sign": 125
+      "value": 18304000,
+      "change": 337000,
+      "sign": 337
     },
     {
       "time": "Una semana",
-      "value": 19731000,
-      "change": -1427000,
-      "sign": "-1.427.000"
+      "value": 19352000,
+      "change": -711000,
+      "sign": -711
     },
     {
       "time": "Un mes",
-      "value": 21064000,
-      "change": -2760000,
-      "sign": "-2.760.000"
+      "value": 20688000,
+      "change": -2047000,
+      "sign": "-2.047.000"
     },
     {
       "time": "Un año",
-      "value": 21587000,
-      "change": -3283000,
-      "sign": "-3.283.000"
+      "value": 21776000,
+      "change": -3135000,
+      "sign": "-3.135.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 21587000,
-        "date": "13 dic 2025"
-      },
       {
         "value": 21776000,
         "date": "14 dic 2025"
@@ -2221,6 +2220,10 @@
       {
         "value": 18304000,
         "date": "13 dic 2026"
+      },
+      {
+        "value": 18641000,
+        "date": "14 dic 2026"
       }
     ],
     "max": {
@@ -2236,28 +2239,28 @@
     "25631": {
       "id": 25631,
       "id_team": 5,
-      "id_match": 39706,
-      "id_gameweek": 4057,
-      "id_home": 8,
-      "id_away": 5,
+      "id_match": 39714,
+      "id_gameweek": 4058,
+      "id_home": 5,
+      "id_away": 2,
       "date": {
-        "ts": 1797278400,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797779700,
+        "text": "dom 16:15",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "dom",
+          "time": "16:15",
+          "format": "EEE"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Espanyol",
-      "away": "Celta",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
+      "home": "Celta",
+      "away": "Atlético",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     }
   },
   "starter": false,
@@ -2271,8 +2274,8 @@
   "away": {
     "25631": {
       "id": 25631,
-      "points": 26,
-      "avg": 3.7143
+      "points": 34,
+      "avg": 4.25
     }
   },
   "owners": [],

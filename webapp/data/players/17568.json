@@ -3,15 +3,15 @@
     "id": 17568,
     "name": "Pol Lozano",
     "position": 3,
-    "points": 29,
+    "points": 31,
     "avg": 2.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/17568.png?version=20250218133011",
     "isFavorite": 0,
-    "value": 2892000,
-    "previousValue": 2887000,
+    "value": 3002000,
+    "previousValue": 2892000,
     "videoFrame": null,
     "team": {
       "id": 8,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2892000,
+      "floor": 3002000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 4338000,
+      "value": 4503000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2892000,
+      "price": 3002000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 258
+    "clausesRanking": 215
   },
   "id": 17568,
   "player_extra": {
-    "matches": 11,
+    "matches": 12,
     "goals": 0,
     "cards": 2
   },
@@ -338,12 +338,14 @@
       "startDate": "2026-12-11 21:00:00",
       "endDate": "2026-12-14 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 5,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     },
@@ -703,10 +705,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 29,
-      "avg": 2.6364,
+      "points": 31,
+      "avg": 2.5833,
       "id_team": 8,
-      "last_gameweek": 15
+      "last_gameweek": 16
     },
     {
       "season": "25/26",
@@ -726,35 +728,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 2887000,
-      "change": 5000,
-      "sign": 5
+      "value": 2892000,
+      "change": 110000,
+      "sign": 110
     },
     {
       "time": "Una semana",
-      "value": 3637000,
-      "change": -745000,
-      "sign": -745
+      "value": 3484000,
+      "change": -482000,
+      "sign": -482
     },
     {
       "time": "Un mes",
-      "value": 598000,
-      "change": 2294000,
-      "sign": "+2.294.000"
+      "value": 743000,
+      "change": 2259000,
+      "sign": "+2.259.000"
     },
     {
       "time": "Un año",
-      "value": 9186000,
-      "change": -6294000,
-      "sign": "-6.294.000"
+      "value": 8779000,
+      "change": -5777000,
+      "sign": "-5.777.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 9186000,
-        "date": "13 dic 2025"
-      },
       {
         "value": 8779000,
         "date": "14 dic 2025"
@@ -2214,11 +2212,15 @@
       {
         "value": 2892000,
         "date": "13 dic 2026"
+      },
+      {
+        "value": 3002000,
+        "date": "14 dic 2026"
       }
     ],
     "max": {
-      "value": 9186000,
-      "date": "13 dic 2025"
+      "value": 8779000,
+      "date": "14 dic 2025"
     },
     "min": {
       "value": 329000,
@@ -2229,36 +2231,36 @@
     "17568": {
       "id": 17568,
       "id_team": 8,
-      "id_match": 39706,
-      "id_gameweek": 4057,
-      "id_home": 8,
-      "id_away": 5,
+      "id_match": 39722,
+      "id_gameweek": 4058,
+      "id_home": 19,
+      "id_away": 8,
       "date": {
-        "ts": 1797278400,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797693300,
+        "text": "sáb 16:15",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "16:15",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Espanyol",
-      "away": "Celta",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
+      "home": "Valencia",
+      "away": "Espanyol",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     }
   },
   "starter": false,
   "home": {
     "17568": {
       "id": 17568,
-      "points": 14,
-      "avg": 2.8
+      "points": 16,
+      "avg": 2.6667
     }
   },
   "away": {

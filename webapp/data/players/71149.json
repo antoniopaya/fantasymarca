@@ -352,8 +352,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 315101,
+        "id_player": 71149,
+        "category": "injury",
+        "description": "Rotura de ligamento cruzado",
+        "duration": "Se pierde el resto de la temporada",
+        "since": "2026-12-06 10:36:26",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 5,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     },
@@ -728,15 +737,15 @@
     },
     {
       "time": "Una semana",
-      "value": 373000,
-      "change": -44000,
-      "sign": -44
+      "value": 365000,
+      "change": -36000,
+      "sign": -36
     },
     {
       "time": "Un mes",
-      "value": 351000,
-      "change": -22000,
-      "sign": -22
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     }
   ],
   "values_chart": {
@@ -1372,6 +1381,10 @@
       {
         "value": 329000,
         "date": "13 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "14 dic 2026"
       }
     ],
     "max": {
@@ -1387,28 +1400,28 @@
     "71149": {
       "id": 71149,
       "id_team": 8,
-      "id_match": 39706,
-      "id_gameweek": 4057,
-      "id_home": 8,
-      "id_away": 5,
+      "id_match": 39722,
+      "id_gameweek": 4058,
+      "id_home": 19,
+      "id_away": 8,
       "date": {
-        "ts": 1797278400,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1797693300,
+        "text": "sáb 16:15",
+        "format": "EEE H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "sáb",
+          "time": "16:15",
+          "format": "EEE"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Espanyol",
-      "away": "Celta",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
+      "home": "Valencia",
+      "away": "Espanyol",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     }
   },
   "starter": false,
