@@ -3,15 +3,15 @@
     "id": 523868,
     "name": "Robbie Ure",
     "position": 4,
-    "points": 42,
-    "avg": 3,
+    "points": 46,
+    "avg": 3.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/523868.png?version=20260811120619",
     "isFavorite": 0,
-    "value": 1936000,
-    "previousValue": 1993000,
+    "value": 1813000,
+    "previousValue": 1936000,
     "videoFrame": null,
     "team": {
       "id": 17,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 1936000,
+      "floor": 1813000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 1,
       "shield2WeeksSku": "shield_t1_2w",
       "shield1MonthSku": "shield_t1_1m",
-      "value": 2904000,
+      "value": 2719500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 1936000,
+      "price": 1813000,
       "loanable": null
     },
     "bid": {
@@ -68,12 +68,12 @@
       "height": 189,
       "weight": null
     },
-    "clausesRanking": 297
+    "clausesRanking": 293
   },
   "id": 523868,
   "player_extra": {
-    "matches": 14,
-    "goals": 1,
+    "matches": 15,
+    "goals": 2,
     "cards": 2
   },
   "points": [
@@ -368,10 +368,12 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": 4,
+        "isLive": true
       },
-      "events": null,
+      "events": [
+        "goal"
+      ],
       "injury": null,
       "teamPlayed": false,
       "rivalId": 1490,
@@ -726,21 +728,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 1993000,
-      "change": -57000,
-      "sign": -57
+      "value": 1936000,
+      "change": -123000,
+      "sign": -123
     },
     {
       "time": "Una semana",
-      "value": 3026000,
-      "change": -1090000,
-      "sign": "-1.090.000"
+      "value": 2777000,
+      "change": -964000,
+      "sign": -964
     },
     {
       "time": "Un mes",
-      "value": 6249000,
-      "change": -4313000,
-      "sign": "-4.313.000"
+      "value": 6145000,
+      "change": -4332000,
+      "sign": "-4.332.000"
     }
   ],
   "values_chart": {
@@ -1260,6 +1262,10 @@
       {
         "value": 1936000,
         "date": "18 dic 2026"
+      },
+      {
+        "value": 1813000,
+        "date": "19 dic 2026"
       }
     ],
     "max": {
@@ -1267,36 +1273,36 @@
       "date": "13 sept 2026"
     },
     "min": {
-      "value": 1936000,
-      "date": "18 dic 2026"
+      "value": 1813000,
+      "date": "19 dic 2026"
     }
   },
   "next_match": {
     "523868": {
       "id": 523868,
       "id_team": 17,
-      "id_match": 39721,
-      "id_gameweek": 4058,
-      "id_home": 17,
-      "id_away": 1490,
+      "id_match": 39732,
+      "id_gameweek": 4059,
+      "id_home": 20,
+      "id_away": 17,
       "date": {
-        "ts": 1797685200,
-        "text": "sáb 14:00",
-        "format": "EEE H:mm",
+        "ts": 1798981200,
+        "text": "3 ene 14:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "sáb",
+          "date": "3 ene",
           "time": "14:00",
-          "format": "EEE"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Sevilla",
-      "away": "Racing de Santander",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version="
     }
   },
   "starter": false,

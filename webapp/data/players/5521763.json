@@ -5,12 +5,16 @@
     "position": 4,
     "points": 2,
     "avg": 2,
-    "status": null,
+    "status": "other",
     "id_competition": 1,
-    "injury": [],
+    "injury": {
+      "category": "other",
+      "description": "No convocado",
+      "duration": "Baja esta jornada"
+    },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/5521763.png?version=20261030235745",
     "isFavorite": 0,
-    "value": 329000,
+    "value": 357000,
     "previousValue": 329000,
     "videoFrame": null,
     "team": {
@@ -47,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 329000,
+      "price": 357000,
       "loanable": null
     },
     "bid": {
@@ -701,20 +705,20 @@
     {
       "time": "Un día",
       "value": 329000,
-      "change": 0,
-      "sign": 0
+      "change": 28000,
+      "sign": 28
     },
     {
       "time": "Una semana",
-      "value": 421000,
-      "change": -92000,
-      "sign": -92
+      "value": 329000,
+      "change": 28000,
+      "sign": 28
     },
     {
       "time": "Un mes",
-      "value": 401000,
-      "change": -72000,
-      "sign": -72
+      "value": 425000,
+      "change": -68000,
+      "sign": -68
     }
   ],
   "values_chart": {
@@ -918,6 +922,10 @@
       {
         "value": 329000,
         "date": "18 dic 2026"
+      },
+      {
+        "value": 357000,
+        "date": "19 dic 2026"
       }
     ],
     "max": {
@@ -939,12 +947,12 @@
       "id_away": 8,
       "date": {
         "ts": 1797693300,
-        "text": "sáb 16:15",
-        "format": "EEE H:mm",
+        "text": "Hoy 16:15",
+        "format": "'Hoy' H:mm",
         "splitted": {
-          "date": "sáb",
+          "date": "Hoy",
           "time": "16:15",
-          "format": "EEE"
+          "format": "'Hoy'"
         }
       },
       "status": "fixture",

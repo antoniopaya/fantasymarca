@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/4886.png?version=20260619115232",
     "isFavorite": 0,
-    "value": 385000,
-    "previousValue": 365000,
+    "value": 349000,
+    "previousValue": 385000,
     "videoFrame": null,
     "team": {
       "id": 1490,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 385000,
+      "price": 349000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 183,
       "weight": 80
     },
-    "clausesRanking": 313
+    "clausesRanking": 305
   },
   "id": 4886,
   "player_extra": {
@@ -364,8 +364,8 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": "?",
+        "isLive": true
       },
       "events": null,
       "injury": null,
@@ -736,21 +736,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 365000,
-      "change": 20000,
-      "sign": 20
+      "value": 385000,
+      "change": -36000,
+      "sign": -36
     },
     {
       "time": "Una semana",
       "value": 329000,
-      "change": 56000,
-      "sign": 56
+      "change": 20000,
+      "sign": 20
     },
     {
       "time": "Un mes",
-      "value": 513000,
-      "change": -128000,
-      "sign": -128
+      "value": 429000,
+      "change": -80000,
+      "sign": -80
     }
   ],
   "values_chart": {
@@ -1486,6 +1486,10 @@
       {
         "value": 385000,
         "date": "18 dic 2026"
+      },
+      {
+        "value": 349000,
+        "date": "19 dic 2026"
       }
     ],
     "max": {
@@ -1501,28 +1505,28 @@
     "4886": {
       "id": 4886,
       "id_team": 1490,
-      "id_match": 39721,
-      "id_gameweek": 4058,
-      "id_home": 17,
-      "id_away": 1490,
+      "id_match": 39730,
+      "id_gameweek": 4059,
+      "id_home": 1490,
+      "id_away": 1,
       "date": {
-        "ts": 1797685200,
-        "text": "sáb 14:00",
-        "format": "EEE H:mm",
+        "ts": 1798997400,
+        "text": "3 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "sáb",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "3 ene",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Sevilla",
-      "away": "Racing de Santander",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
+      "home": "Racing de Santander",
+      "away": "Athletic Club",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     }
   },
   "starter": false,
