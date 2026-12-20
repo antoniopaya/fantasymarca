@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71640.png?version=20260803092954",
     "isFavorite": 0,
-    "value": 5834000,
-    "previousValue": 5706000,
+    "value": 5967000,
+    "previousValue": 5834000,
     "videoFrame": null,
     "team": {
       "id": 17,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 5834000,
+      "floor": 5967000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 8751000,
+      "value": 8950500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 5834000,
+      "price": 5967000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
       "height": 181,
       "weight": null
     },
-    "clausesRanking": 209
+    "clausesRanking": 201
   },
   "id": 71640,
   "player_extra": {
@@ -436,12 +436,21 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": null,
+        "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 316405,
+        "id_player": 71640,
+        "category": "injury",
+        "description": "Luxación de clavícula",
+        "duration": "Baja esta jornada",
+        "since": "2026-12-17 11:56:23",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 1490,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     },
@@ -794,21 +803,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 5706000,
-      "change": 128000,
-      "sign": 128
+      "value": 5834000,
+      "change": 133000,
+      "sign": 133
     },
     {
       "time": "Una semana",
-      "value": 5856000,
-      "change": -22000,
-      "sign": -22
+      "value": 5807000,
+      "change": 160000,
+      "sign": 160
     },
     {
       "time": "Un mes",
-      "value": 9386000,
-      "change": -3552000,
-      "sign": "-3.552.000"
+      "value": 9069000,
+      "change": -3102000,
+      "sign": "-3.102.000"
     }
   ],
   "values_chart": {
@@ -1364,6 +1373,10 @@
       {
         "value": 5834000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 5967000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {

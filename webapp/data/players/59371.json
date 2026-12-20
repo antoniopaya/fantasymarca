@@ -3,15 +3,15 @@
     "id": 59371,
     "name": "Luka Sučić",
     "position": 3,
-    "points": 81,
-    "avg": 5.1,
+    "points": 85,
+    "avg": 5,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/59371.png?version=20240802114718",
     "isFavorite": 0,
-    "value": 42479000,
-    "previousValue": 42875000,
+    "value": 42173000,
+    "previousValue": 42479000,
     "videoFrame": null,
     "team": {
       "id": 16,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 42479000,
+      "floor": 42173000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 63718500,
+      "value": 63259500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 42479000,
+      "price": 42173000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 185,
       "weight": null
     },
-    "clausesRanking": 221
+    "clausesRanking": 257
   },
   "id": 59371,
   "player_extra": {
-    "matches": 16,
+    "matches": 17,
     "goals": 6,
     "cards": 4
   },
@@ -368,12 +368,12 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 4,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 3,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     },
@@ -717,8 +717,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 81,
-      "avg": 5.0625,
+      "points": 85,
+      "avg": 5,
       "id_team": 16,
       "last_gameweek": 23
     },
@@ -740,35 +740,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 42875000,
-      "change": -396000,
-      "sign": -396
+      "value": 42479000,
+      "change": -306000,
+      "sign": -306
     },
     {
       "time": "Una semana",
-      "value": 43888000,
-      "change": -1409000,
-      "sign": "-1.409.000"
+      "value": 44002000,
+      "change": -1829000,
+      "sign": "-1.829.000"
     },
     {
       "time": "Un mes",
-      "value": 41208000,
-      "change": 1271000,
-      "sign": "+1.271.000"
+      "value": 41282000,
+      "change": 891000,
+      "sign": 891
     },
     {
       "time": "Un año",
-      "value": 472000,
-      "change": 42007000,
-      "sign": "+42.007.000"
+      "value": 329000,
+      "change": 41844000,
+      "sign": "+41.844.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 472000,
-        "date": "19 dic 2025"
-      },
       {
         "value": 329000,
         "date": "20 dic 2025"
@@ -2228,6 +2224,10 @@
       {
         "value": 42479000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 42173000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -2243,28 +2243,28 @@
     "59371": {
       "id": 59371,
       "id_team": 16,
-      "id_match": 39717,
-      "id_gameweek": 4058,
-      "id_home": 3,
-      "id_away": 16,
+      "id_match": 39731,
+      "id_gameweek": 4059,
+      "id_home": 16,
+      "id_away": 50,
       "date": {
-        "ts": 1797710400,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1798911000,
+        "text": "2 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "2 ene",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     }
   },
   "starter": false,
@@ -2278,8 +2278,8 @@
   "away": {
     "59371": {
       "id": 59371,
-      "points": 47,
-      "avg": 6.7143
+      "points": 51,
+      "avg": 6.375
     }
   },
   "owners": [],

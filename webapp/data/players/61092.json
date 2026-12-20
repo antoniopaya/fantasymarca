@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/61092.png?version=20250201122704",
     "isFavorite": 0,
-    "value": 21525000,
-    "previousValue": 22077000,
+    "value": 20987000,
+    "previousValue": 21525000,
     "videoFrame": null,
     "team": {
       "id": 20,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 21525000,
+      "floor": 20987000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 32287500,
+      "value": 31480500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 21525000,
+      "price": 20987000,
       "loanable": null
     },
     "bid": {
@@ -394,8 +394,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 316408,
+        "id_player": 61092,
+        "category": "injury",
+        "description": "Lesión en el bíceps femoral",
+        "duration": "Baja hasta Enero",
+        "since": "2026-12-17 11:57:55",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 50,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     },
@@ -762,35 +771,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 22077000,
-      "change": -552000,
-      "sign": -552
+      "value": 21525000,
+      "change": -538000,
+      "sign": -538
     },
     {
       "time": "Una semana",
-      "value": 25174000,
-      "change": -3649000,
-      "sign": "-3.649.000"
+      "value": 24754000,
+      "change": -3767000,
+      "sign": "-3.767.000"
     },
     {
       "time": "Un mes",
-      "value": 18275000,
-      "change": 3250000,
-      "sign": "+3.250.000"
+      "value": 18587000,
+      "change": 2400000,
+      "sign": "+2.400.000"
     },
     {
       "time": "Un año",
-      "value": 30459000,
-      "change": -8934000,
-      "sign": "-8.934.000"
+      "value": 30850000,
+      "change": -9863000,
+      "sign": "-9.863.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 30459000,
-        "date": "19 dic 2025"
-      },
       {
         "value": 30850000,
         "date": "20 dic 2025"
@@ -2250,6 +2255,10 @@
       {
         "value": 21525000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 20987000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -2265,28 +2274,28 @@
     "61092": {
       "id": 61092,
       "id_team": 20,
-      "id_match": 39719,
-      "id_gameweek": 4058,
-      "id_home": 50,
-      "id_away": 20,
+      "id_match": 39732,
+      "id_gameweek": 4059,
+      "id_home": 20,
+      "id_away": 17,
       "date": {
-        "ts": 1797701400,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1798981200,
+        "text": "3 ene 14:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "14:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Osasuna",
-      "away": "Villarreal",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version="
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version="
     }
   },
   "starter": false,

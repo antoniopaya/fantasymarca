@@ -3,19 +3,15 @@
     "id": 71003,
     "name": "Diego Murillo",
     "position": 2,
-    "points": 3,
+    "points": 4,
     "avg": 1,
-    "status": "doubt",
+    "status": null,
     "id_competition": 1,
-    "injury": {
-      "category": "doubt",
-      "description": "Molestias",
-      "duration": "Duda esta jornada"
-    },
+    "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71003.png?version=20260621201411",
     "isFavorite": 0,
     "value": 329000,
-    "previousValue": 331000,
+    "previousValue": 329000,
     "videoFrame": null,
     "team": {
       "id": 13,
@@ -72,11 +68,11 @@
       "height": 182,
       "weight": null
     },
-    "clausesRanking": null
+    "clausesRanking": 400
   },
   "id": 71003,
   "player_extra": {
-    "matches": 3,
+    "matches": 4,
     "goals": 0,
     "cards": 2
   },
@@ -420,8 +416,8 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": -1,
+        "isLive": true
       },
       "events": null,
       "injury": null,
@@ -778,21 +774,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 331000,
-      "change": -2000,
-      "sign": -2
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Una semana",
-      "value": 1887000,
-      "change": -1558000,
-      "sign": "-1.558.000"
+      "value": 1510000,
+      "change": -1181000,
+      "sign": "-1.181.000"
     },
     {
       "time": "Un mes",
-      "value": 447000,
-      "change": -118000,
-      "sign": -118
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     }
   ],
   "values_chart": {
@@ -1520,6 +1516,10 @@
       {
         "value": 329000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -1535,28 +1535,28 @@
     "71003": {
       "id": 71003,
       "id_team": 13,
-      "id_match": 39720,
-      "id_gameweek": 4058,
-      "id_home": 14,
-      "id_away": 13,
+      "id_match": 39726,
+      "id_gameweek": 4059,
+      "id_home": 13,
+      "id_away": 23,
       "date": {
-        "ts": 1797771600,
-        "text": "dom 14:00",
-        "format": "EEE H:mm",
+        "ts": 1798997400,
+        "text": "3 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "dom",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "3 ene",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Rayo Vallecano",
-      "away": "Málaga",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version="
+      "home": "Málaga",
+      "away": "Elche",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     }
   },
   "starter": false,

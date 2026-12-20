@@ -3,15 +3,15 @@
     "id": 4836173,
     "name": "Félix Correia",
     "position": 3,
-    "points": 79,
-    "avg": 6.1,
+    "points": 86,
+    "avg": 6.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/4836173.png?version=20260901214140",
     "isFavorite": 0,
-    "value": 40518000,
-    "previousValue": 40631000,
+    "value": 40373000,
+    "previousValue": 40518000,
     "videoFrame": null,
     "team": {
       "id": 17,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 40518000,
+      "floor": 40373000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 60777000,
+      "value": 60559500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 40518000,
+      "price": 40373000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 178,
       "weight": null
     },
-    "clausesRanking": 181
+    "clausesRanking": 194
   },
   "id": 4836173,
   "player_extra": {
@@ -372,12 +372,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": 1,
-        "isLive": true
+        "points": 8,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1490,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     },
@@ -721,30 +723,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 78,
-      "avg": 6.5,
+      "points": 86,
+      "avg": 6.6154,
       "id_team": 17,
-      "last_gameweek": 16
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 40631000,
-      "change": -113000,
-      "sign": -113
+      "value": 40518000,
+      "change": -145000,
+      "sign": -145
     },
     {
       "time": "Una semana",
-      "value": 40939000,
-      "change": -421000,
-      "sign": -421
+      "value": 40951000,
+      "change": -578000,
+      "sign": -578
     },
     {
       "time": "Un mes",
-      "value": 28848000,
-      "change": 11670000,
-      "sign": "+11.670.000"
+      "value": 29264000,
+      "change": 11109000,
+      "sign": "+11.109.000"
     }
   ],
   "values_chart": {
@@ -1184,6 +1186,10 @@
       {
         "value": 40518000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 40373000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -1227,8 +1233,8 @@
   "home": {
     "4836173": {
       "id": 4836173,
-      "points": 41,
-      "avg": 6.8333
+      "points": 49,
+      "avg": 7
     }
   },
   "away": {

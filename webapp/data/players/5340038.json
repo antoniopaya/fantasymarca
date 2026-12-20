@@ -10,8 +10,8 @@
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/5340038.png?version=20260915191932",
     "isFavorite": 0,
-    "value": 1101000,
-    "previousValue": 1196000,
+    "value": 946000,
+    "previousValue": 1101000,
     "videoFrame": null,
     "team": {
       "id": 19,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 1101000,
+      "floor": 946000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 1,
       "shield2WeeksSku": "shield_t1_2w",
       "shield1MonthSku": "shield_t1_1m",
-      "value": 1651500,
+      "value": 1419000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 1101000,
+      "price": 946000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 183,
       "weight": null
     },
-    "clausesRanking": 294
+    "clausesRanking": 318
   },
   "id": 5340038,
   "player_extra": {
@@ -357,7 +357,7 @@
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 8,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     },
@@ -710,21 +710,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 1196000,
-      "change": -95000,
-      "sign": -95
+      "value": 1101000,
+      "change": -155000,
+      "sign": -155
     },
     {
       "time": "Una semana",
-      "value": 2057000,
-      "change": -956000,
-      "sign": -956
+      "value": 1947000,
+      "change": -1001000,
+      "sign": "-1.001.000"
     },
     {
       "time": "Un mes",
-      "value": 5457000,
-      "change": -4356000,
-      "sign": "-4.356.000"
+      "value": 5561000,
+      "change": -4615000,
+      "sign": "-4.615.000"
     }
   ],
   "values_chart": {
@@ -1108,6 +1108,10 @@
       {
         "value": 1101000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 946000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -1123,28 +1127,28 @@
     "5340038": {
       "id": 5340038,
       "id_team": 19,
-      "id_match": 39722,
-      "id_gameweek": 4058,
-      "id_home": 19,
-      "id_away": 8,
+      "id_match": 39725,
+      "id_gameweek": 4059,
+      "id_home": 12,
+      "id_away": 19,
       "date": {
-        "ts": 1797693300,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1798902900,
+        "text": "2 ene 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "2 ene",
           "time": "16:15",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Valencia",
-      "away": "Espanyol",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
+      "home": "Levante",
+      "away": "Valencia",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
   "starter": false,

@@ -4,14 +4,14 @@
     "name": "Alfonso Herrero",
     "position": 1,
     "points": 34,
-    "avg": 2.1,
+    "avg": 2,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71011.png?version=20260621195254",
     "isFavorite": 0,
-    "value": 11543000,
-    "previousValue": 11626000,
+    "value": 11340000,
+    "previousValue": 11543000,
     "videoFrame": null,
     "team": {
       "id": 13,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 11543000,
+      "floor": 11340000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 17314500,
+      "value": 17010000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 11543000,
+      "price": 11340000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 180,
       "weight": null
     },
-    "clausesRanking": 253
+    "clausesRanking": 255
   },
   "id": 71011,
   "player_extra": {
-    "matches": 16,
+    "matches": 17,
     "goals": 0,
     "cards": 2
   },
@@ -346,10 +346,12 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
-        "isLive": false
+        "points": -2,
+        "isLive": true
       },
-      "events": null,
+      "events": [
+        "own_goal"
+      ],
       "injury": null,
       "teamPlayed": false,
       "rivalId": 14,
@@ -704,21 +706,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 11626000,
-      "change": -83000,
-      "sign": -83
+      "value": 11543000,
+      "change": -203000,
+      "sign": -203
     },
     {
       "time": "Una semana",
-      "value": 13012000,
-      "change": -1469000,
-      "sign": "-1.469.000"
+      "value": 12706000,
+      "change": -1366000,
+      "sign": "-1.366.000"
     },
     {
       "time": "Un mes",
-      "value": 20944000,
-      "change": -9401000,
-      "sign": "-9.401.000"
+      "value": 20695000,
+      "change": -9355000,
+      "sign": "-9.355.000"
     }
   ],
   "values_chart": {
@@ -1446,6 +1448,10 @@
       {
         "value": 11543000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 11340000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -1461,28 +1467,28 @@
     "71011": {
       "id": 71011,
       "id_team": 13,
-      "id_match": 39720,
-      "id_gameweek": 4058,
-      "id_home": 14,
-      "id_away": 13,
+      "id_match": 39726,
+      "id_gameweek": 4059,
+      "id_home": 13,
+      "id_away": 23,
       "date": {
-        "ts": 1797771600,
-        "text": "dom 14:00",
-        "format": "EEE H:mm",
+        "ts": 1798997400,
+        "text": "3 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "dom",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "3 ene",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Rayo Vallecano",
-      "away": "Málaga",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version="
+      "home": "Málaga",
+      "away": "Elche",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     }
   },
   "starter": false,

@@ -3,15 +3,15 @@
     "id": 476,
     "name": "Gerard Moreno",
     "position": 4,
-    "points": 47,
+    "points": 50,
     "avg": 3.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/476.png?version=20251031185411",
     "isFavorite": 0,
-    "value": 18057000,
-    "previousValue": 18039000,
+    "value": 17994000,
+    "previousValue": 18057000,
     "videoFrame": null,
     "team": {
       "id": 20,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 18057000,
+      "floor": 17994000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 27085500,
+      "value": 26991000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 18057000,
+      "price": 17994000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 180,
       "weight": 75
     },
-    "clausesRanking": 314
+    "clausesRanking": 281
   },
   "id": 476,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 2,
     "cards": 0
   },
@@ -386,12 +386,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 50,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     },
@@ -735,10 +737,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 47,
-      "avg": 3.6154,
+      "points": 50,
+      "avg": 3.5714,
       "id_team": 20,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -765,35 +767,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 18039000,
-      "change": 18000,
-      "sign": 18
+      "value": 18057000,
+      "change": -63000,
+      "sign": -63
     },
     {
       "time": "Una semana",
-      "value": 17058000,
-      "change": 999000,
-      "sign": 999
+      "value": 17321000,
+      "change": 673000,
+      "sign": 673
     },
     {
       "time": "Un mes",
-      "value": 19964000,
-      "change": -1907000,
-      "sign": "-1.907.000"
+      "value": 19370000,
+      "change": -1376000,
+      "sign": "-1.376.000"
     },
     {
       "time": "Un año",
-      "value": 37900000,
-      "change": -19843000,
-      "sign": "-19.843.000"
+      "value": 38331000,
+      "change": -20337000,
+      "sign": "-20.337.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 37900000,
-        "date": "19 dic 2025"
-      },
       {
         "value": 38331000,
         "date": "20 dic 2025"
@@ -2253,6 +2251,10 @@
       {
         "value": 18057000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 17994000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -2268,28 +2270,28 @@
     "476": {
       "id": 476,
       "id_team": 20,
-      "id_match": 39719,
-      "id_gameweek": 4058,
-      "id_home": 50,
-      "id_away": 20,
+      "id_match": 39732,
+      "id_gameweek": 4059,
+      "id_home": 20,
+      "id_away": 17,
       "date": {
-        "ts": 1797701400,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1798981200,
+        "text": "3 ene 14:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "14:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Osasuna",
-      "away": "Villarreal",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version="
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/20.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/17.png?version="
     }
   },
   "starter": false,
@@ -2303,8 +2305,8 @@
   "away": {
     "476": {
       "id": 476,
-      "points": 25,
-      "avg": 4.1667
+      "points": 28,
+      "avg": 4
     }
   },
   "owners": [],

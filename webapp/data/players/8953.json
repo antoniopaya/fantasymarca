@@ -3,15 +3,15 @@
     "id": 8953,
     "name": "Pablo Maffeo",
     "position": 2,
-    "points": 48,
-    "avg": 3.4,
+    "points": 47,
+    "avg": 3.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/8953.png?version=20251006031549",
     "isFavorite": 0,
-    "value": 3667000,
-    "previousValue": 3752000,
+    "value": 3421000,
+    "previousValue": 3667000,
     "videoFrame": null,
     "team": {
       "id": 19,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 3667000,
+      "floor": 3421000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 5500500,
+      "value": 5131500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 3667000,
+      "price": 3421000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 173,
       "weight": 68
     },
-    "clausesRanking": 277
+    "clausesRanking": 343
   },
   "id": 8953,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 0,
     "cards": 4
   },
@@ -375,12 +375,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": -1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 8,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     },
@@ -724,10 +726,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 49,
-      "avg": 3.5,
+      "points": 48,
+      "avg": 3.2,
       "id_team": 19,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -754,35 +756,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 3752000,
-      "change": -85000,
-      "sign": -85
+      "value": 3667000,
+      "change": -246000,
+      "sign": -246
     },
     {
       "time": "Una semana",
-      "value": 4154000,
-      "change": -487000,
-      "sign": -487
+      "value": 4188000,
+      "change": -767000,
+      "sign": -767
     },
     {
       "time": "Un mes",
-      "value": 4142000,
-      "change": -475000,
-      "sign": -475
+      "value": 4036000,
+      "change": -615000,
+      "sign": -615
     },
     {
       "time": "Un año",
-      "value": 15546000,
-      "change": -11879000,
-      "sign": "-11.879.000"
+      "value": 15121000,
+      "change": -11700000,
+      "sign": "-11.700.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 15546000,
-        "date": "19 dic 2025"
-      },
       {
         "value": 15121000,
         "date": "20 dic 2025"
@@ -2050,51 +2048,55 @@
       {
         "value": 3667000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 3421000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
-      "value": 15546000,
-      "date": "19 dic 2025"
+      "value": 15121000,
+      "date": "20 dic 2025"
     },
     "min": {
-      "value": 3667000,
-      "date": "19 dic 2026"
+      "value": 3421000,
+      "date": "20 dic 2026"
     }
   },
   "next_match": {
     "8953": {
       "id": 8953,
       "id_team": 19,
-      "id_match": 39722,
-      "id_gameweek": 4058,
-      "id_home": 19,
-      "id_away": 8,
+      "id_match": 39725,
+      "id_gameweek": 4059,
+      "id_home": 12,
+      "id_away": 19,
       "date": {
-        "ts": 1797693300,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1798902900,
+        "text": "2 ene 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "2 ene",
           "time": "16:15",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Valencia",
-      "away": "Espanyol",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
+      "home": "Levante",
+      "away": "Valencia",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
   "starter": false,
   "home": {
     "8953": {
       "id": 8953,
-      "points": 19,
-      "avg": 2.7143
+      "points": 18,
+      "avg": 2.25
     }
   },
   "away": {

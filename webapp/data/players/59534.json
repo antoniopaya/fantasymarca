@@ -3,15 +3,15 @@
     "id": 59534,
     "name": "David Otorbi",
     "position": 4,
-    "points": 35,
-    "avg": 3.5,
+    "points": 37,
+    "avg": 3.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/59534.png?version=20240817233448",
     "isFavorite": 0,
-    "value": 2511000,
-    "previousValue": 2616000,
+    "value": 2391000,
+    "previousValue": 2511000,
     "videoFrame": null,
     "team": {
       "id": 19,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2511000,
+      "floor": 2391000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 3766500,
+      "value": 3586500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2511000,
+      "price": 2391000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 180,
       "weight": null
     },
-    "clausesRanking": 281
+    "clausesRanking": 321
   },
   "id": 59534,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 1,
     "cards": 0
   },
@@ -378,12 +378,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 8,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
     },
@@ -727,10 +729,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 32,
-      "avg": 3.2,
+      "points": 34,
+      "avg": 3.0909,
       "id_team": 19,
-      "last_gameweek": 14
+      "last_gameweek": 17
     },
     {
       "season": "24/25",
@@ -743,21 +745,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 2616000,
-      "change": -105000,
-      "sign": -105
+      "value": 2511000,
+      "change": -120000,
+      "sign": -120
     },
     {
       "time": "Una semana",
-      "value": 3459000,
-      "change": -948000,
-      "sign": -948
+      "value": 3304000,
+      "change": -913000,
+      "sign": -913
     },
     {
       "time": "Un mes",
-      "value": 1647000,
-      "change": 864000,
-      "sign": 864
+      "value": 1401000,
+      "change": 990000,
+      "sign": 990
     }
   ],
   "values_chart": {
@@ -1177,6 +1179,10 @@
       {
         "value": 2511000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 2391000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -1192,36 +1198,36 @@
     "59534": {
       "id": 59534,
       "id_team": 19,
-      "id_match": 39722,
-      "id_gameweek": 4058,
-      "id_home": 19,
-      "id_away": 8,
+      "id_match": 39725,
+      "id_gameweek": 4059,
+      "id_home": 12,
+      "id_away": 19,
       "date": {
-        "ts": 1797693300,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1798902900,
+        "text": "2 ene 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "2 ene",
           "time": "16:15",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Valencia",
-      "away": "Espanyol",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
+      "home": "Levante",
+      "away": "Valencia",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
   "starter": false,
   "home": {
     "59534": {
       "id": 59534,
-      "points": 17,
-      "avg": 2.8333
+      "points": 19,
+      "avg": 2.7143
     }
   },
   "away": {

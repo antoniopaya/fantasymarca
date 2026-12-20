@@ -4,14 +4,14 @@
     "name": "Marcos Fernández",
     "position": 4,
     "points": 41,
-    "avg": 3.2,
+    "avg": 2.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/63727.png?version=20250610230715",
     "isFavorite": 0,
-    "value": 2123000,
-    "previousValue": 2117000,
+    "value": 2066000,
+    "previousValue": 2123000,
     "videoFrame": null,
     "team": {
       "id": 8,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2123000,
+      "floor": 2066000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 3184500,
+      "value": 3099000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2123000,
+      "price": 2066000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 150
+    "clausesRanking": 153
   },
   "id": 63727,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 1,
-    "cards": 2
+    "cards": 3
   },
   "points": [
     {
@@ -370,12 +370,15 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 0,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow",
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 19,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     },
@@ -720,29 +723,29 @@
     {
       "season": "26/27",
       "points": 41,
-      "avg": 3.1538,
+      "avg": 2.9286,
       "id_team": 8,
-      "last_gameweek": 16
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 2117000,
-      "change": 6000,
-      "sign": 6
+      "value": 2123000,
+      "change": -57000,
+      "sign": -57
     },
     {
       "time": "Una semana",
-      "value": 1554000,
-      "change": 569000,
-      "sign": 569
+      "value": 1444000,
+      "change": 622000,
+      "sign": 622
     },
     {
       "time": "Un mes",
-      "value": 4601000,
-      "change": -2478000,
-      "sign": "-2.478.000"
+      "value": 4514000,
+      "change": -2448000,
+      "sign": "-2.448.000"
     }
   ],
   "values_chart": {
@@ -1426,6 +1429,10 @@
       {
         "value": 2123000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 2066000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -1441,28 +1448,28 @@
     "63727": {
       "id": 63727,
       "id_team": 8,
-      "id_match": 39722,
-      "id_gameweek": 4058,
-      "id_home": 19,
-      "id_away": 8,
+      "id_match": 39724,
+      "id_gameweek": 4059,
+      "id_home": 8,
+      "id_away": 3,
       "date": {
-        "ts": 1797693300,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1798920000,
+        "text": "2 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "2 ene",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Valencia",
-      "away": "Espanyol",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version="
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     }
   },
   "starter": false,
@@ -1477,7 +1484,7 @@
     "63727": {
       "id": 63727,
       "points": 17,
-      "avg": 2.8333
+      "avg": 2.4286
     }
   },
   "owners": [],

@@ -3,15 +3,15 @@
     "id": 48657,
     "name": "Raphinha",
     "position": 4,
-    "points": 200,
-    "avg": 12.5,
+    "points": 223,
+    "avg": 13.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/48657.png?version=20261104102126",
     "isFavorite": 0,
-    "value": 82137000,
-    "previousValue": 81991000,
+    "value": 82196000,
+    "previousValue": 82137000,
     "videoFrame": null,
     "team": {
       "id": 3,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 82137000,
+      "floor": 82196000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 123205500,
+      "value": 123294000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 82137000,
+      "price": 82196000,
       "loanable": null
     },
     "bid": {
@@ -68,12 +68,12 @@
       "height": 176,
       "weight": 68
     },
-    "clausesRanking": 20
+    "clausesRanking": 19
   },
   "id": 48657,
   "player_extra": {
-    "matches": 16,
-    "goals": 22,
+    "matches": 17,
+    "goals": 24,
     "cards": 1
   },
   "points": [
@@ -390,12 +390,17 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 23,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out",
+        "goal",
+        "goal",
+        "assist"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 16,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
     },
@@ -741,8 +746,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 199,
-      "avg": 12.4375,
+      "points": 222,
+      "avg": 13.0588,
       "id_team": 3,
       "last_gameweek": 23
     },
@@ -771,35 +776,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 81991000,
-      "change": 146000,
-      "sign": 146
+      "value": 82137000,
+      "change": 59000,
+      "sign": 59
     },
     {
       "time": "Una semana",
-      "value": 81203000,
-      "change": 934000,
-      "sign": 934
+      "value": 81302000,
+      "change": 894000,
+      "sign": 894
     },
     {
       "time": "Un mes",
-      "value": 78262000,
-      "change": 3875000,
-      "sign": "+3.875.000"
+      "value": 78593000,
+      "change": 3603000,
+      "sign": "+3.603.000"
     },
     {
       "time": "Un año",
-      "value": 65553000,
-      "change": 16584000,
-      "sign": "+16.584.000"
+      "value": 65663000,
+      "change": 16533000,
+      "sign": "+16.533.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 65553000,
-        "date": "19 dic 2025"
-      },
       {
         "value": 65663000,
         "date": "20 dic 2025"
@@ -2259,11 +2260,15 @@
       {
         "value": 82137000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 82196000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
-      "value": 82137000,
-      "date": "19 dic 2026"
+      "value": 82196000,
+      "date": "20 dic 2026"
     },
     "min": {
       "value": 59833000,
@@ -2274,36 +2279,36 @@
     "48657": {
       "id": 48657,
       "id_team": 3,
-      "id_match": 39717,
-      "id_gameweek": 4058,
-      "id_home": 3,
-      "id_away": 16,
+      "id_match": 39724,
+      "id_gameweek": 4059,
+      "id_home": 8,
+      "id_away": 3,
       "date": {
-        "ts": 1797710400,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1798920000,
+        "text": "2 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "2 ene",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/8.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     }
   },
   "starter": false,
   "home": {
     "48657": {
       "id": 48657,
-      "points": 96,
-      "avg": 12
+      "points": 119,
+      "avg": 13.2222
     }
   },
   "away": {

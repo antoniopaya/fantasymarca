@@ -3,15 +3,15 @@
     "id": 15566,
     "name": "Yangel Herrera",
     "position": 3,
-    "points": 32,
-    "avg": 3.2,
+    "points": 34,
+    "avg": 3.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/15566.png?version=20251004234650",
     "isFavorite": 0,
     "value": 1096000,
-    "previousValue": 950000,
+    "previousValue": 1096000,
     "videoFrame": null,
     "team": {
       "id": 16,
@@ -68,11 +68,11 @@
       "height": 184,
       "weight": 75
     },
-    "clausesRanking": 296
+    "clausesRanking": 262
   },
   "id": 15566,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 1,
     "cards": 4
   },
@@ -391,12 +391,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 3,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version="
     },
@@ -740,10 +742,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 32,
-      "avg": 3.2,
+      "points": 34,
+      "avg": 3.0909,
       "id_team": 16,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -777,35 +779,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 950000,
-      "change": 146000,
-      "sign": 146
+      "value": 1096000,
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Una semana",
-      "value": 514000,
-      "change": 582000,
-      "sign": 582
+      "value": 522000,
+      "change": 574000,
+      "sign": 574
     },
     {
       "time": "Un mes",
-      "value": 3508000,
-      "change": -2412000,
-      "sign": "-2.412.000"
+      "value": 3361000,
+      "change": -2265000,
+      "sign": "-2.265.000"
     },
     {
       "time": "Un año",
-      "value": 655000,
-      "change": 441000,
-      "sign": 441
+      "value": 603000,
+      "change": 493000,
+      "sign": 493
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 655000,
-        "date": "19 dic 2025"
-      },
       {
         "value": 603000,
         "date": "20 dic 2025"
@@ -2265,6 +2263,10 @@
       {
         "value": 1096000,
         "date": "19 dic 2026"
+      },
+      {
+        "value": 1096000,
+        "date": "20 dic 2026"
       }
     ],
     "max": {
@@ -2280,28 +2282,28 @@
     "15566": {
       "id": 15566,
       "id_team": 16,
-      "id_match": 39717,
-      "id_gameweek": 4058,
-      "id_home": 3,
-      "id_away": 16,
+      "id_match": 39731,
+      "id_gameweek": 4059,
+      "id_home": 16,
+      "id_away": 50,
       "date": {
-        "ts": 1797710400,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1798911000,
+        "text": "2 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "2 ene",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/3.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version="
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/16.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/50.png?version="
     }
   },
   "starter": false,
@@ -2315,8 +2317,8 @@
   "away": {
     "15566": {
       "id": 15566,
-      "points": 17,
-      "avg": 4.25
+      "points": 19,
+      "avg": 3.8
     }
   },
   "owners": [],
