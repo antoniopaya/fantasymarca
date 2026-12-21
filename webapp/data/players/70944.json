@@ -3,15 +3,15 @@
     "id": 70944,
     "name": "Riki Rodríguez",
     "position": 3,
-    "points": 29,
+    "points": 31,
     "avg": 2.4,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70944.png?version=20260621102552",
     "isFavorite": 0,
-    "value": 497000,
-    "previousValue": 329000,
+    "value": 423000,
+    "previousValue": 497000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 497000,
+      "price": 423000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
   },
   "id": 70944,
   "player_extra": {
-    "matches": 12,
+    "matches": 13,
     "goals": 0,
     "cards": 0
   },
@@ -365,12 +365,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -714,30 +716,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 29,
-      "avg": 2.4167,
+      "points": 31,
+      "avg": 2.3846,
       "id_team": 6,
-      "last_gameweek": 16
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 329000,
-      "change": 168000,
-      "sign": 168
+      "value": 497000,
+      "change": -74000,
+      "sign": -74
     },
     {
       "time": "Una semana",
-      "value": 329000,
-      "change": 168000,
-      "sign": 168
+      "value": 445000,
+      "change": -22000,
+      "sign": -22
     },
     {
       "time": "Un mes",
-      "value": 329000,
-      "change": 168000,
-      "sign": 168
+      "value": 381000,
+      "change": 42000,
+      "sign": 42
     }
   ],
   "values_chart": {
@@ -1469,6 +1471,10 @@
       {
         "value": 497000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 423000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1484,36 +1490,36 @@
     "70944": {
       "id": 70944,
       "id_team": 6,
-      "id_match": 39716,
-      "id_gameweek": 4058,
-      "id_home": 6,
-      "id_away": 15,
+      "id_match": 39723,
+      "id_gameweek": 4059,
+      "id_home": 5,
+      "id_away": 6,
       "date": {
-        "ts": 1797796800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "3 ene",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Celta",
+      "away": "Deportivo da Coruña",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,
   "home": {
     "70944": {
       "id": 70944,
-      "points": 15,
-      "avg": 2.5
+      "points": 17,
+      "avg": 2.4286
     }
   },
   "away": {

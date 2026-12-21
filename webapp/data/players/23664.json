@@ -4,14 +4,14 @@
     "name": "Sergio Carreira",
     "position": 2,
     "points": 47,
-    "avg": 3.1,
+    "avg": 2.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/23664.png?version=20251003195345",
     "isFavorite": 0,
-    "value": 11527000,
-    "previousValue": 11646000,
+    "value": 11324000,
+    "previousValue": 11527000,
     "videoFrame": null,
     "team": {
       "id": 5,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 11527000,
+      "floor": 11324000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 17290500,
+      "value": 16986000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 11527000,
+      "price": 11324000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 170,
       "weight": null
     },
-    "clausesRanking": 268
+    "clausesRanking": 231
   },
   "id": 23664,
   "player_extra": {
-    "matches": 15,
+    "matches": 16,
     "goals": 0,
     "cards": 2
   },
@@ -357,12 +357,12 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 0,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -707,9 +707,9 @@
     {
       "season": "26/27",
       "points": 47,
-      "avg": 3.1333,
+      "avg": 2.9375,
       "id_team": 5,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -729,35 +729,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 11646000,
-      "change": -119000,
-      "sign": -119
+      "value": 11527000,
+      "change": -203000,
+      "sign": -203
     },
     {
       "time": "Una semana",
-      "value": 12853000,
-      "change": -1326000,
-      "sign": "-1.326.000"
+      "value": 12777000,
+      "change": -1453000,
+      "sign": "-1.453.000"
     },
     {
       "time": "Un mes",
-      "value": 14272000,
-      "change": -2745000,
-      "sign": "-2.745.000"
+      "value": 13869000,
+      "change": -2545000,
+      "sign": "-2.545.000"
     },
     {
       "time": "Un año",
-      "value": 11052000,
-      "change": 475000,
-      "sign": 475
+      "value": 11127000,
+      "change": 197000,
+      "sign": 197
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 11052000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 11127000,
         "date": "21 dic 2025"
@@ -2217,6 +2213,10 @@
       {
         "value": 11527000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 11324000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2232,28 +2232,28 @@
     "23664": {
       "id": 23664,
       "id_team": 5,
-      "id_match": 39714,
-      "id_gameweek": 4058,
+      "id_match": 39723,
+      "id_gameweek": 4059,
       "id_home": 5,
-      "id_away": 2,
+      "id_away": 6,
       "date": {
-        "ts": 1797779700,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 1,
+      "confirmed": null,
       "minute": null,
       "home": "Celta",
-      "away": "Atlético",
+      "away": "Deportivo da Coruña",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,
@@ -2261,7 +2261,7 @@
     "23664": {
       "id": 23664,
       "points": 25,
-      "avg": 3.5714
+      "avg": 3.125
     }
   },
   "away": {

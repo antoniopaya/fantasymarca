@@ -3,15 +3,15 @@
     "id": 59641,
     "name": "Toni Martínez",
     "position": 4,
-    "points": 75,
-    "avg": 5,
+    "points": 84,
+    "avg": 5.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/59641.png?version=20251006024644",
     "isFavorite": 0,
-    "value": 20964000,
-    "previousValue": 20617000,
+    "value": 21393000,
+    "previousValue": 20964000,
     "videoFrame": null,
     "team": {
       "id": 48,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 20964000,
+      "floor": 21393000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 31446000,
+      "value": 32089500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 20964000,
+      "price": 21393000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 180,
       "weight": null
     },
-    "clausesRanking": 16
+    "clausesRanking": 18
   },
   "id": 59641,
   "player_extra": {
-    "matches": 15,
-    "goals": 5,
-    "cards": 2
+    "matches": 16,
+    "goals": 6,
+    "cards": 3
   },
   "points": [
     {
@@ -379,12 +379,16 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 9,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow",
+        "sub_out",
+        "goal"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 23,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     },
@@ -728,10 +732,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 75,
-      "avg": 5,
+      "points": 84,
+      "avg": 5.25,
       "id_team": 48,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -751,35 +755,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 20617000,
-      "change": 347000,
-      "sign": 347
+      "value": 20964000,
+      "change": 429000,
+      "sign": 429
     },
     {
       "time": "Una semana",
-      "value": 16227000,
-      "change": 4737000,
-      "sign": "+4.737.000"
+      "value": 16954000,
+      "change": 4439000,
+      "sign": "+4.439.000"
     },
     {
       "time": "Un mes",
-      "value": 11186000,
-      "change": 9778000,
-      "sign": "+9.778.000"
+      "value": 11278000,
+      "change": 10115000,
+      "sign": "+10.115.000"
     },
     {
       "time": "Un año",
-      "value": 12040000,
-      "change": 8924000,
-      "sign": "+8.924.000"
+      "value": 11708000,
+      "change": 9685000,
+      "sign": "+9.685.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 12040000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 11708000,
         "date": "21 dic 2025"
@@ -2239,6 +2239,10 @@
       {
         "value": 20964000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 21393000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2254,36 +2258,36 @@
     "59641": {
       "id": 59641,
       "id_team": 48,
-      "id_match": 39715,
-      "id_gameweek": 4058,
-      "id_home": 48,
-      "id_away": 23,
+      "id_match": 39728,
+      "id_gameweek": 4059,
+      "id_home": 4,
+      "id_away": 48,
       "date": {
-        "ts": 1797787800,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1799092800,
+        "text": "4 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "4 ene",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Alavés",
-      "away": "Elche",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
+      "home": "Betis",
+      "away": "Alavés",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     }
   },
   "starter": false,
   "home": {
     "59641": {
       "id": 59641,
-      "points": 34,
-      "avg": 4.8571
+      "points": 43,
+      "avg": 5.375
     }
   },
   "away": {

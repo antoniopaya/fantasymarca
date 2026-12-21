@@ -5,17 +5,17 @@
     "position": 2,
     "points": 23,
     "avg": 3.8,
-    "status": "doubt",
+    "status": "injury",
     "id_competition": 1,
     "injury": {
-      "category": "doubt",
+      "category": "injury",
       "description": "Lesión muscular",
-      "duration": "Duda esta jornada"
+      "duration": "Baja esta jornada"
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71139.png?version=20260707174927",
     "isFavorite": 0,
-    "value": 329000,
-    "previousValue": 341000,
+    "value": 369000,
+    "previousValue": 329000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -51,7 +51,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 329000,
+      "price": 369000,
       "loanable": null
     },
     "bid": {
@@ -397,7 +397,7 @@
         "id_player": 71139,
         "category": "injury",
         "description": "Lesión muscular",
-        "duration": "Duda esta jornada",
+        "duration": "Baja esta jornada",
         "since": "2026-12-10 15:22:54",
         "until": null,
         "status": "Lesionado"
@@ -417,8 +417,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 315605,
+        "id_player": 71139,
+        "category": "injury",
+        "description": "Lesión muscular",
+        "duration": "Baja esta jornada",
+        "since": "2026-12-10 15:22:54",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -771,21 +780,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 341000,
-      "change": -12000,
-      "sign": -12
+      "value": 329000,
+      "change": 40000,
+      "sign": 40
     },
     {
       "time": "Una semana",
-      "value": 329000,
-      "change": 0,
-      "sign": 0
+      "value": 361000,
+      "change": 8000,
+      "sign": 8
     },
     {
       "time": "Un mes",
       "value": 329000,
-      "change": 0,
-      "sign": 0
+      "change": 40000,
+      "sign": 40
     }
   ],
   "values_chart": {
@@ -1453,6 +1462,10 @@
       {
         "value": 329000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 369000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1468,28 +1481,28 @@
     "71139": {
       "id": 71139,
       "id_team": 6,
-      "id_match": 39716,
-      "id_gameweek": 4058,
-      "id_home": 6,
-      "id_away": 15,
+      "id_match": 39723,
+      "id_gameweek": 4059,
+      "id_home": 5,
+      "id_away": 6,
       "date": {
-        "ts": 1797796800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "3 ene",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Celta",
+      "away": "Deportivo da Coruña",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,

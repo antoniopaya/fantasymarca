@@ -3,15 +3,15 @@
     "id": 48194,
     "name": "Williot Swedberg",
     "position": 3,
-    "points": 62,
-    "avg": 4.1,
+    "points": 63,
+    "avg": 3.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/48194.png?version=20251003195414",
     "isFavorite": 0,
-    "value": 7494000,
-    "previousValue": 7280000,
+    "value": 7645000,
+    "previousValue": 7494000,
     "videoFrame": null,
     "team": {
       "id": 5,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 7494000,
+      "floor": 7645000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 3,
       "shield2WeeksSku": "shield_t3_2w",
       "shield1MonthSku": "shield_t3_1m",
-      "value": 11241000,
+      "value": 11467500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 7494000,
+      "price": 7645000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 185,
       "weight": null
     },
-    "clausesRanking": 41
+    "clausesRanking": 51
   },
   "id": 48194,
   "player_extra": {
-    "matches": 15,
+    "matches": 16,
     "goals": 1,
     "cards": 1
   },
@@ -375,12 +375,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 1,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -724,10 +726,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 62,
-      "avg": 4.1333,
+      "points": 63,
+      "avg": 3.9375,
       "id_team": 5,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -754,35 +756,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 7280000,
-      "change": 214000,
-      "sign": 214
+      "value": 7494000,
+      "change": 151000,
+      "sign": 151
     },
     {
       "time": "Una semana",
-      "value": 5873000,
-      "change": 1621000,
-      "sign": "+1.621.000"
+      "value": 6107000,
+      "change": 1538000,
+      "sign": "+1.538.000"
     },
     {
       "time": "Un mes",
-      "value": 2069000,
-      "change": 5425000,
-      "sign": "+5.425.000"
+      "value": 2076000,
+      "change": 5569000,
+      "sign": "+5.569.000"
     },
     {
       "time": "Un año",
-      "value": 3213000,
-      "change": 4281000,
-      "sign": "+4.281.000"
+      "value": 3492000,
+      "change": 4153000,
+      "sign": "+4.153.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 3213000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 3492000,
         "date": "21 dic 2025"
@@ -2242,6 +2240,10 @@
       {
         "value": 7494000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 7645000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2257,36 +2259,36 @@
     "48194": {
       "id": 48194,
       "id_team": 5,
-      "id_match": 39714,
-      "id_gameweek": 4058,
+      "id_match": 39723,
+      "id_gameweek": 4059,
       "id_home": 5,
-      "id_away": 2,
+      "id_away": 6,
       "date": {
-        "ts": 1797779700,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
       "home": "Celta",
-      "away": "Atlético",
+      "away": "Deportivo da Coruña",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,
   "home": {
     "48194": {
       "id": 48194,
-      "points": 28,
-      "avg": 3.5
+      "points": 29,
+      "avg": 3.2222
     }
   },
   "away": {

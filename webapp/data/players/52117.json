@@ -3,15 +3,15 @@
     "id": 52117,
     "name": "Jon Ander Olasagasti",
     "position": 3,
-    "points": 75,
-    "avg": 4.7,
+    "points": 78,
+    "avg": 4.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/52117.png?version=20251004223453",
     "isFavorite": 0,
-    "value": 21869000,
-    "previousValue": 22122000,
+    "value": 21568000,
+    "previousValue": 21869000,
     "videoFrame": null,
     "team": {
       "id": 12,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 21869000,
+      "floor": 21568000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 32803500,
+      "value": 32352000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 21869000,
+      "price": 21568000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 272
+    "clausesRanking": 259
   },
   "id": 52117,
   "player_extra": {
-    "matches": 16,
+    "matches": 17,
     "goals": 1,
     "cards": 2
   },
@@ -357,12 +357,12 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 9,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     },
@@ -706,10 +706,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 75,
-      "avg": 4.6875,
+      "points": 78,
+      "avg": 4.5882,
       "id_team": 12,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -736,35 +736,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 22122000,
-      "change": -253000,
-      "sign": -253
+      "value": 21869000,
+      "change": -301000,
+      "sign": -301
     },
     {
       "time": "Una semana",
-      "value": 23549000,
-      "change": -1680000,
-      "sign": "-1.680.000"
+      "value": 23361000,
+      "change": -1793000,
+      "sign": "-1.793.000"
     },
     {
       "time": "Un mes",
-      "value": 15579000,
-      "change": 6290000,
-      "sign": "+6.290.000"
+      "value": 15943000,
+      "change": 5625000,
+      "sign": "+5.625.000"
     },
     {
       "time": "Un año",
-      "value": 527000,
-      "change": 21342000,
-      "sign": "+21.342.000"
+      "value": 376000,
+      "change": 21192000,
+      "sign": "+21.192.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 527000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 376000,
         "date": "21 dic 2025"
@@ -2224,6 +2220,10 @@
       {
         "value": 21869000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 21568000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2239,28 +2239,28 @@
     "52117": {
       "id": 52117,
       "id_team": 12,
-      "id_match": 39718,
-      "id_gameweek": 4058,
-      "id_home": 9,
-      "id_away": 12,
+      "id_match": 39725,
+      "id_gameweek": 4059,
+      "id_home": 12,
+      "id_away": 19,
       "date": {
-        "ts": 1797787800,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1798902900,
+        "text": "2 ene 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "2 ene",
+          "time": "16:15",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Getafe",
-      "away": "Levante",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
+      "home": "Levante",
+      "away": "Valencia",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/19.png?version="
     }
   },
   "starter": false,
@@ -2274,8 +2274,8 @@
   "away": {
     "52117": {
       "id": 52117,
-      "points": 32,
-      "avg": 4
+      "points": 35,
+      "avg": 3.8889
     }
   },
   "owners": [],

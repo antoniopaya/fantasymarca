@@ -3,19 +3,15 @@
     "id": 328,
     "name": "Dani Carvajal",
     "position": 2,
-    "points": 8,
-    "avg": 2,
-    "status": "doubt",
+    "points": 13,
+    "avg": 2.6,
+    "status": null,
     "id_competition": 1,
-    "injury": {
-      "category": "doubt",
-      "description": "Lesión muscular",
-      "duration": "Duda esta jornada"
-    },
+    "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/328.png?version=20251003183531",
     "isFavorite": 0,
-    "value": 5391000,
-    "previousValue": 5542000,
+    "value": 5267000,
+    "previousValue": 5391000,
     "videoFrame": null,
     "team": {
       "id": 9,
@@ -38,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 5391000,
+      "floor": 5267000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 8086500,
+      "value": 7900500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 5391000,
+      "price": 5267000,
       "loanable": null
     },
     "bid": {
@@ -72,13 +68,13 @@
       "height": 173,
       "weight": 73
     },
-    "clausesRanking": 395
+    "clausesRanking": 393
   },
   "id": 328,
   "player_extra": {
-    "matches": 4,
+    "matches": 5,
     "goals": 0,
-    "cards": 2
+    "cards": 3
   },
   "points": [
     {
@@ -367,12 +363,15 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 5,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow",
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 12,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
     },
@@ -716,10 +715,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 8,
-      "avg": 2,
+      "points": 13,
+      "avg": 2.6,
       "id_team": 9,
-      "last_gameweek": 12
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -746,35 +745,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 5542000,
-      "change": -151000,
-      "sign": -151
+      "value": 5391000,
+      "change": -124000,
+      "sign": -124
     },
     {
       "time": "Una semana",
-      "value": 7060000,
-      "change": -1669000,
-      "sign": "-1.669.000"
+      "value": 6731000,
+      "change": -1464000,
+      "sign": "-1.464.000"
     },
     {
       "time": "Un mes",
-      "value": 14082000,
-      "change": -8691000,
-      "sign": "-8.691.000"
+      "value": 14325000,
+      "change": -9058000,
+      "sign": "-9.058.000"
     },
     {
       "time": "Un año",
-      "value": 4688000,
-      "change": 703000,
-      "sign": 703
+      "value": 4621000,
+      "change": 646000,
+      "sign": 646
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 4688000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 4621000,
         "date": "21 dic 2025"
@@ -1754,6 +1749,10 @@
       {
         "value": 5391000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 5267000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1769,36 +1768,36 @@
     "328": {
       "id": 328,
       "id_team": 9,
-      "id_match": 39718,
-      "id_gameweek": 4058,
-      "id_home": 9,
-      "id_away": 12,
+      "id_match": 39729,
+      "id_gameweek": 4059,
+      "id_home": 15,
+      "id_away": 9,
       "date": {
-        "ts": 1797787800,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1798989300,
+        "text": "3 ene 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "16:15",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Getafe",
-      "away": "Levante",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     }
   },
   "starter": false,
   "home": {
     "328": {
       "id": 328,
-      "points": 7,
-      "avg": 3.5
+      "points": 12,
+      "avg": 4
     }
   },
   "away": {

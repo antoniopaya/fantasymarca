@@ -3,15 +3,15 @@
     "id": 68465,
     "name": "Abiel Osorio",
     "position": 4,
-    "points": 30,
+    "points": 32,
     "avg": 2.5,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/68465.png?version=20260112092536",
     "isFavorite": 0,
-    "value": 352000,
-    "previousValue": 433000,
+    "value": 437000,
+    "previousValue": 352000,
     "videoFrame": null,
     "team": {
       "id": 23,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 352000,
+      "price": 437000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 182,
       "weight": null
     },
-    "clausesRanking": 373
+    "clausesRanking": 370
   },
   "id": 68465,
   "player_extra": {
-    "matches": 12,
+    "matches": 13,
     "goals": 1,
     "cards": 1
   },
@@ -365,12 +365,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 48,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     },
@@ -714,30 +716,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 30,
-      "avg": 2.5,
+      "points": 32,
+      "avg": 2.4615,
       "id_team": 23,
-      "last_gameweek": 16
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 433000,
-      "change": -81000,
-      "sign": -81
+      "value": 352000,
+      "change": 85000,
+      "sign": 85
     },
     {
       "time": "Una semana",
-      "value": 389000,
-      "change": -37000,
-      "sign": -37
+      "value": 445000,
+      "change": -8000,
+      "sign": -8
     },
     {
       "time": "Un mes",
-      "value": 1773000,
-      "change": -1421000,
-      "sign": "-1.421.000"
+      "value": 1848000,
+      "change": -1411000,
+      "sign": "-1.411.000"
     }
   ],
   "values_chart": {
@@ -1441,6 +1443,10 @@
       {
         "value": 352000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 437000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1456,27 +1462,27 @@
     "68465": {
       "id": 68465,
       "id_team": 23,
-      "id_match": 39715,
-      "id_gameweek": 4058,
-      "id_home": 48,
+      "id_match": 39726,
+      "id_gameweek": 4059,
+      "id_home": 13,
       "id_away": 23,
       "date": {
-        "ts": 1797787800,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1798997400,
+        "text": "3 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "3 ene",
           "time": "18:30",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Alavés",
+      "home": "Málaga",
       "away": "Elche",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     }
   },
@@ -1491,8 +1497,8 @@
   "away": {
     "68465": {
       "id": 68465,
-      "points": 11,
-      "avg": 2.2
+      "points": 13,
+      "avg": 2.1667
     }
   },
   "owners": [],

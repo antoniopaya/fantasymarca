@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/68676.png?version=20260323141155",
     "isFavorite": 0,
-    "value": 2685000,
-    "previousValue": 2810000,
+    "value": 2619000,
+    "previousValue": 2685000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 2685000,
+      "floor": 2619000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 4027500,
+      "value": 3928500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 2685000,
+      "price": 2619000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
       "height": 174,
       "weight": null
     },
-    "clausesRanking": 354
+    "clausesRanking": 340
   },
   "id": 68676,
   "player_extra": {
@@ -407,8 +407,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 316373,
+        "id_player": 68676,
+        "category": "injury",
+        "description": "Esguince de rodilla",
+        "duration": "Baja hasta Enero",
+        "since": "2026-12-17 11:36:21",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 5,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     },
@@ -768,21 +777,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 2810000,
-      "change": -125000,
-      "sign": -125
+      "value": 2685000,
+      "change": -66000,
+      "sign": -66
     },
     {
       "time": "Una semana",
-      "value": 3313000,
-      "change": -628000,
-      "sign": -628
+      "value": 3111000,
+      "change": -492000,
+      "sign": -492
     },
     {
       "time": "Un mes",
-      "value": 8853000,
-      "change": -6168000,
-      "sign": "-6.168.000"
+      "value": 8500000,
+      "change": -5881000,
+      "sign": "-5.881.000"
     }
   ],
   "values_chart": {
@@ -2074,6 +2083,10 @@
       {
         "value": 2685000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 2619000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2081,35 +2094,35 @@
       "date": "6 mar 2026"
     },
     "min": {
-      "value": 2685000,
-      "date": "20 dic 2026"
+      "value": 2619000,
+      "date": "21 dic 2026"
     }
   },
   "next_match": {
     "68676": {
       "id": 68676,
       "id_team": 2,
-      "id_match": 39714,
-      "id_gameweek": 4058,
-      "id_home": 5,
+      "id_match": 39727,
+      "id_gameweek": 4059,
+      "id_home": 14,
       "id_away": 2,
       "date": {
-        "ts": 1797779700,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1798894800,
+        "text": "2 ene 14:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "2 ene",
+          "time": "14:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Celta",
+      "home": "Rayo Vallecano",
       "away": "Atlético",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     }
   },

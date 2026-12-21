@@ -3,15 +3,15 @@
     "id": 25630,
     "name": "Victor Chust",
     "position": 2,
-    "points": 58,
+    "points": 61,
     "avg": 3.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/25630.png?version=20250808081013",
     "isFavorite": 0,
-    "value": 19993000,
-    "previousValue": 20222000,
+    "value": 19620000,
+    "previousValue": 19993000,
     "videoFrame": null,
     "team": {
       "id": 23,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 19993000,
+      "floor": 19620000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 29989500,
+      "value": 29430000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 19993000,
+      "price": 19620000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 182,
       "weight": null
     },
-    "clausesRanking": 161
+    "clausesRanking": 171
   },
   "id": 25630,
   "player_extra": {
-    "matches": 16,
+    "matches": 17,
     "goals": 0,
     "cards": 2
   },
@@ -350,12 +350,12 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 48,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     },
@@ -699,10 +699,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 56,
-      "avg": 3.5,
+      "points": 59,
+      "avg": 3.4706,
       "id_team": 23,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -722,35 +722,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 20222000,
-      "change": -229000,
-      "sign": -229
+      "value": 19993000,
+      "change": -373000,
+      "sign": -373
     },
     {
       "time": "Una semana",
-      "value": 18719000,
-      "change": 1274000,
-      "sign": "+1.274.000"
+      "value": 19177000,
+      "change": 443000,
+      "sign": 443
     },
     {
       "time": "Un mes",
-      "value": 18850000,
-      "change": 1143000,
-      "sign": "+1.143.000"
+      "value": 19228000,
+      "change": 392000,
+      "sign": 392
     },
     {
       "time": "Un año",
-      "value": 3327000,
-      "change": 16666000,
-      "sign": "+16.666.000"
+      "value": 3389000,
+      "change": 16231000,
+      "sign": "+16.231.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 3327000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 3389000,
         "date": "21 dic 2025"
@@ -2210,6 +2206,10 @@
       {
         "value": 19993000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 19620000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2225,27 +2225,27 @@
     "25630": {
       "id": 25630,
       "id_team": 23,
-      "id_match": 39715,
-      "id_gameweek": 4058,
-      "id_home": 48,
+      "id_match": 39726,
+      "id_gameweek": 4059,
+      "id_home": 13,
       "id_away": 23,
       "date": {
-        "ts": 1797787800,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1798997400,
+        "text": "3 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "3 ene",
           "time": "18:30",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Alavés",
+      "home": "Málaga",
       "away": "Elche",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     }
   },
@@ -2260,8 +2260,8 @@
   "away": {
     "25630": {
       "id": 25630,
-      "points": 33,
-      "avg": 4.125
+      "points": 36,
+      "avg": 4
     }
   },
   "owners": [],

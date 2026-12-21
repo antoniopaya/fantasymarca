@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/59476.png?version=20251228213807",
     "isFavorite": 0,
-    "value": 50034000,
-    "previousValue": 50448000,
+    "value": 49775000,
+    "previousValue": 50034000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 50034000,
+      "floor": 49775000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 75051000,
+      "value": 74662500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 50034000,
+      "price": 49775000,
       "loanable": null
     },
     "bid": {
@@ -72,7 +72,7 @@
       "height": 170,
       "weight": null
     },
-    "clausesRanking": 220
+    "clausesRanking": 215
   },
   "id": 59476,
   "player_extra": {
@@ -383,8 +383,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 315950,
+        "id_player": 59476,
+        "category": "injury",
+        "description": "Molestias",
+        "duration": "Baja esta jornada",
+        "since": "2026-12-12 20:38:33",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 5,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     },
@@ -753,35 +762,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 50448000,
-      "change": -414000,
-      "sign": -414
+      "value": 50034000,
+      "change": -259000,
+      "sign": -259
     },
     {
       "time": "Una semana",
-      "value": 52377000,
-      "change": -2343000,
-      "sign": "-2.343.000"
+      "value": 52028000,
+      "change": -2253000,
+      "sign": "-2.253.000"
     },
     {
       "time": "Un mes",
-      "value": 45754000,
-      "change": 4280000,
-      "sign": "+4.280.000"
+      "value": 45874000,
+      "change": 3901000,
+      "sign": "+3.901.000"
     },
     {
       "time": "Un año",
-      "value": 59862000,
-      "change": -9828000,
-      "sign": "-9.828.000"
+      "value": 59698000,
+      "change": -9923000,
+      "sign": "-9.923.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 59862000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 59698000,
         "date": "21 dic 2025"
@@ -2241,11 +2246,15 @@
       {
         "value": 50034000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 49775000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
-      "value": 59862000,
-      "date": "20 dic 2025"
+      "value": 59698000,
+      "date": "21 dic 2025"
     },
     "min": {
       "value": 22124000,
@@ -2256,27 +2265,27 @@
     "59476": {
       "id": 59476,
       "id_team": 2,
-      "id_match": 39714,
-      "id_gameweek": 4058,
-      "id_home": 5,
+      "id_match": 39727,
+      "id_gameweek": 4059,
+      "id_home": 14,
       "id_away": 2,
       "date": {
-        "ts": 1797779700,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1798894800,
+        "text": "2 ene 14:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "2 ene",
+          "time": "14:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Celta",
+      "home": "Rayo Vallecano",
       "away": "Atlético",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     }
   },

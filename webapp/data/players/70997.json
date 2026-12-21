@@ -15,7 +15,7 @@
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70997.png?version=20260621195207",
     "isFavorite": 0,
     "value": 329000,
-    "previousValue": 429000,
+    "previousValue": 329000,
     "videoFrame": null,
     "team": {
       "id": 13,
@@ -470,12 +470,21 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": null,
+        "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 313023,
+        "id_player": 70997,
+        "category": "injury",
+        "description": "Rotura de menisco",
+        "duration": "Baja hasta Enero",
+        "since": "2026-11-12 11:18:34",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 14,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version="
     },
@@ -820,15 +829,15 @@
   "values": [
     {
       "time": "Un día",
-      "value": 429000,
-      "change": -100000,
-      "sign": -100
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Una semana",
-      "value": 453000,
-      "change": -124000,
-      "sign": -124
+      "value": 341000,
+      "change": -12000,
+      "sign": -12
     },
     {
       "time": "Un mes",
@@ -1566,6 +1575,10 @@
       {
         "value": 329000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {

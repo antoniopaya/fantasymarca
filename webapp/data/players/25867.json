@@ -3,15 +3,15 @@
     "id": 25867,
     "name": "Antonio Blanco",
     "position": 3,
-    "points": 61,
-    "avg": 4.1,
+    "points": 68,
+    "avg": 4.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/25867.png?version=20251006023841",
     "isFavorite": 0,
-    "value": 26416000,
-    "previousValue": 26779000,
+    "value": 26044000,
+    "previousValue": 26416000,
     "videoFrame": null,
     "team": {
       "id": 48,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 26416000,
+      "floor": 26044000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 39624000,
+      "value": 39066000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 26416000,
+      "price": 26044000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 176,
       "weight": null
     },
-    "clausesRanking": 271
+    "clausesRanking": 258
   },
   "id": 25867,
   "player_extra": {
-    "matches": 15,
+    "matches": 16,
     "goals": 0,
     "cards": 3
   },
@@ -363,12 +363,12 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 7,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 23,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     },
@@ -712,10 +712,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 61,
-      "avg": 4.0667,
+      "points": 68,
+      "avg": 4.25,
       "id_team": 48,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -742,35 +742,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 26779000,
-      "change": -363000,
-      "sign": -363
+      "value": 26416000,
+      "change": -372000,
+      "sign": -372
     },
     {
       "time": "Una semana",
-      "value": 29419000,
-      "change": -3003000,
-      "sign": "-3.003.000"
+      "value": 28924000,
+      "change": -2880000,
+      "sign": "-2.880.000"
     },
     {
       "time": "Un mes",
-      "value": 33864000,
-      "change": -7448000,
-      "sign": "-7.448.000"
+      "value": 34535000,
+      "change": -8491000,
+      "sign": "-8.491.000"
     },
     {
       "time": "Un año",
-      "value": 20399000,
-      "change": 6017000,
-      "sign": "+6.017.000"
+      "value": 20526000,
+      "change": 5518000,
+      "sign": "+5.518.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 20399000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 20526000,
         "date": "21 dic 2025"
@@ -2230,6 +2226,10 @@
       {
         "value": 26416000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 26044000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2245,36 +2245,36 @@
     "25867": {
       "id": 25867,
       "id_team": 48,
-      "id_match": 39715,
-      "id_gameweek": 4058,
-      "id_home": 48,
-      "id_away": 23,
+      "id_match": 39728,
+      "id_gameweek": 4059,
+      "id_home": 4,
+      "id_away": 48,
       "date": {
-        "ts": 1797787800,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1799092800,
+        "text": "4 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "4 ene",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Alavés",
-      "away": "Elche",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
+      "home": "Betis",
+      "away": "Alavés",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     }
   },
   "starter": false,
   "home": {
     "25867": {
       "id": 25867,
-      "points": 34,
-      "avg": 4.25
+      "points": 41,
+      "avg": 4.5556
     }
   },
   "away": {

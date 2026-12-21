@@ -14,8 +14,8 @@
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/18531.png?version=20250617223016",
     "isFavorite": 0,
-    "value": 1870000,
-    "previousValue": 2055000,
+    "value": 1496000,
+    "previousValue": 1870000,
     "videoFrame": null,
     "team": {
       "id": 5,
@@ -38,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 1870000,
+      "floor": 1496000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 1,
       "shield2WeeksSku": "shield_t1_2w",
       "shield1MonthSku": "shield_t1_1m",
-      "value": 2805000,
+      "value": 2244000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 1870000,
+      "price": 1496000,
       "loanable": null
     },
     "bid": {
@@ -380,8 +380,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 316199,
+        "id_player": 18531,
+        "category": "double",
+        "description": "Doble tarjeta",
+        "duration": "Baja esta jornada",
+        "since": "2026-12-15 11:19:31",
+        "until": null,
+        "status": "Sancionado"
+      },
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -741,35 +750,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 2055000,
-      "change": -185000,
-      "sign": -185
+      "value": 1870000,
+      "change": -374000,
+      "sign": -374
     },
     {
       "time": "Una semana",
-      "value": 3429000,
-      "change": -1559000,
-      "sign": "-1.559.000"
+      "value": 3212000,
+      "change": -1716000,
+      "sign": "-1.716.000"
     },
     {
       "time": "Un mes",
-      "value": 8214000,
-      "change": -6344000,
-      "sign": "-6.344.000"
+      "value": 7889000,
+      "change": -6393000,
+      "sign": "-6.393.000"
     },
     {
       "time": "Un año",
-      "value": 43713000,
-      "change": -41843000,
-      "sign": "-41.843.000"
+      "value": 43852000,
+      "change": -42356000,
+      "sign": "-42.356.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 43713000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 43852000,
         "date": "21 dic 2025"
@@ -2229,6 +2234,10 @@
       {
         "value": 1870000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 1496000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2236,36 +2245,36 @@
       "date": "23 ene 2026"
     },
     "min": {
-      "value": 1870000,
-      "date": "20 dic 2026"
+      "value": 1496000,
+      "date": "21 dic 2026"
     }
   },
   "next_match": {
     "18531": {
       "id": 18531,
       "id_team": 5,
-      "id_match": 39714,
-      "id_gameweek": 4058,
+      "id_match": 39723,
+      "id_gameweek": 4059,
       "id_home": 5,
-      "id_away": 2,
+      "id_away": 6,
       "date": {
-        "ts": 1797779700,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
       "home": "Celta",
-      "away": "Atlético",
+      "away": "Deportivo da Coruña",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,

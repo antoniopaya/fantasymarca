@@ -3,15 +3,15 @@
     "id": 40147,
     "name": "Antonio Rüdiger",
     "position": 2,
-    "points": 54,
-    "avg": 7.7,
+    "points": 62,
+    "avg": 7.8,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/40147.png?version=20251003183330",
     "isFavorite": 0,
-    "value": 21432000,
-    "previousValue": 21113000,
+    "value": 21768000,
+    "previousValue": 21432000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 21432000,
+      "floor": 21768000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 32148000,
+      "value": 32652000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 21432000,
+      "price": 21768000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 191,
       "weight": 85
     },
-    "clausesRanking": 2
+    "clausesRanking": 1
   },
   "id": 40147,
   "player_extra": {
-    "matches": 7,
+    "matches": 8,
     "goals": 2,
     "cards": 1
   },
@@ -345,12 +345,12 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 8,
         "isLive": false
       },
       "events": null,
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 6,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     },
@@ -696,8 +696,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 54,
-      "avg": 7.7143,
+      "points": 62,
+      "avg": 7.75,
       "id_team": 15,
       "last_gameweek": 23
     },
@@ -726,35 +726,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 21113000,
-      "change": 319000,
-      "sign": 319
+      "value": 21432000,
+      "change": 336000,
+      "sign": 336
     },
     {
       "time": "Una semana",
-      "value": 17113000,
-      "change": 4319000,
-      "sign": "+4.319.000"
+      "value": 17688000,
+      "change": 4080000,
+      "sign": "+4.080.000"
     },
     {
       "time": "Un mes",
-      "value": 16860000,
-      "change": 4572000,
-      "sign": "+4.572.000"
+      "value": 16315000,
+      "change": 5453000,
+      "sign": "+5.453.000"
     },
     {
       "time": "Un año",
-      "value": 13849000,
-      "change": 7583000,
-      "sign": "+7.583.000"
+      "value": 14440000,
+      "change": 7328000,
+      "sign": "+7.328.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 13849000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 14440000,
         "date": "21 dic 2025"
@@ -2214,6 +2210,10 @@
       {
         "value": 21432000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 21768000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2229,28 +2229,28 @@
     "40147": {
       "id": 40147,
       "id_team": 15,
-      "id_match": 39716,
-      "id_gameweek": 4058,
-      "id_home": 6,
-      "id_away": 15,
+      "id_match": 39729,
+      "id_gameweek": 4059,
+      "id_home": 15,
+      "id_away": 9,
       "date": {
-        "ts": 1797796800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1798989300,
+        "text": "3 ene 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "16:15",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Real Madrid",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     }
   },
   "starter": false,
@@ -2264,8 +2264,8 @@
   "away": {
     "40147": {
       "id": 40147,
-      "points": 25,
-      "avg": 8.3333
+      "points": 33,
+      "avg": 8.25
     }
   },
   "owners": [],

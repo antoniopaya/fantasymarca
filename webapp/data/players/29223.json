@@ -3,15 +3,15 @@
     "id": 29223,
     "name": "Mario Soriano",
     "position": 3,
-    "points": 82,
+    "points": 86,
     "avg": 5.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/29223.png?version=20260621102316",
     "isFavorite": 0,
-    "value": 31217000,
-    "previousValue": 31628000,
+    "value": 30743000,
+    "previousValue": 31217000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -34,26 +34,26 @@
       "price": null
     },
     "clause": {
-      "floor": 31217000,
+      "floor": 30743000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 46825500,
+      "value": 46114500,
       "percentage": 50
     },
     "market": {
-      "id": 2072580558,
-      "isPublic": 1,
-      "price": 31217000,
-      "loanable": 0
+      "id": null,
+      "isPublic": null,
+      "price": 30743000,
+      "loanable": null
     },
     "bid": {
       "isActive": 0,
       "amount": null,
-      "input": 31217000,
+      "input": null,
       "barter": [],
       "type": null,
       "days": null
@@ -68,11 +68,11 @@
       "height": 163,
       "weight": null
     },
-    "clausesRanking": 232
+    "clausesRanking": 268
   },
   "id": 29223,
   "player_extra": {
-    "matches": 16,
+    "matches": 17,
     "goals": 2,
     "cards": 1
   },
@@ -369,12 +369,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 4,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -718,30 +720,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 82,
-      "avg": 5.125,
+      "points": 86,
+      "avg": 5.0588,
       "id_team": 6,
-      "last_gameweek": 16
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 31628000,
-      "change": -411000,
-      "sign": -411
+      "value": 31217000,
+      "change": -474000,
+      "sign": -474
     },
     {
       "time": "Una semana",
-      "value": 32564000,
-      "change": -1347000,
-      "sign": "-1.347.000"
+      "value": 32817000,
+      "change": -2074000,
+      "sign": "-2.074.000"
     },
     {
       "time": "Un mes",
-      "value": 39712000,
-      "change": -8495000,
-      "sign": "-8.495.000"
+      "value": 39695000,
+      "change": -8952000,
+      "sign": "-8.952.000"
     }
   ],
   "values_chart": {
@@ -1477,6 +1479,10 @@
       {
         "value": 31217000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 30743000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1492,36 +1498,36 @@
     "29223": {
       "id": 29223,
       "id_team": 6,
-      "id_match": 39716,
-      "id_gameweek": 4058,
-      "id_home": 6,
-      "id_away": 15,
+      "id_match": 39723,
+      "id_gameweek": 4059,
+      "id_home": 5,
+      "id_away": 6,
       "date": {
-        "ts": 1797796800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "3 ene",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Celta",
+      "away": "Deportivo da Coruña",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,
   "home": {
     "29223": {
       "id": 29223,
-      "points": 46,
-      "avg": 5.75
+      "points": 50,
+      "avg": 5.5556
     }
   },
   "away": {

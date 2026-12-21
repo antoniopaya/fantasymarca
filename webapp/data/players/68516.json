@@ -3,15 +3,15 @@
     "id": 68516,
     "name": "Hugo Burcio",
     "position": 3,
-    "points": 27,
-    "avg": 2.7,
+    "points": 31,
+    "avg": 2.8,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/68516.png?version=20260120091915",
     "isFavorite": 0,
     "value": 1256000,
-    "previousValue": 1223000,
+    "previousValue": 1256000,
     "videoFrame": null,
     "team": {
       "id": 5,
@@ -68,13 +68,13 @@
       "height": 187,
       "weight": null
     },
-    "clausesRanking": 91
+    "clausesRanking": 84
   },
   "id": 68516,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 0,
-    "cards": 1
+    "cards": 2
   },
   "points": [
     {
@@ -359,12 +359,15 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 4,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow",
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 2,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     },
@@ -708,10 +711,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 27,
-      "avg": 2.7,
+      "points": 31,
+      "avg": 2.8182,
       "id_team": 5,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -724,21 +727,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 1223000,
-      "change": 33000,
-      "sign": 33
+      "value": 1256000,
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Una semana",
-      "value": 608000,
-      "change": 648000,
-      "sign": 648
+      "value": 539000,
+      "change": 717000,
+      "sign": 717
     },
     {
       "time": "Un mes",
-      "value": 416000,
-      "change": 840000,
-      "sign": 840
+      "value": 449000,
+      "change": 807000,
+      "sign": 807
     }
   ],
   "values_chart": {
@@ -1538,6 +1541,10 @@
       {
         "value": 1256000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 1256000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1553,36 +1560,36 @@
     "68516": {
       "id": 68516,
       "id_team": 5,
-      "id_match": 39714,
-      "id_gameweek": 4058,
+      "id_match": 39723,
+      "id_gameweek": 4059,
       "id_home": 5,
-      "id_away": 2,
+      "id_away": 6,
       "date": {
-        "ts": 1797779700,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "21:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 1,
+      "confirmed": null,
       "minute": null,
       "home": "Celta",
-      "away": "Atlético",
+      "away": "Deportivo da Coruña",
       "place": "En casa",
       "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,
   "home": {
     "68516": {
       "id": 68516,
-      "points": 17,
-      "avg": 2.8333
+      "points": 21,
+      "avg": 3
     }
   },
   "away": {

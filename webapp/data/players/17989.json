@@ -3,15 +3,15 @@
     "id": 17989,
     "name": "Jorge de Frutos",
     "position": 3,
-    "points": 84,
-    "avg": 5.6,
+    "points": 93,
+    "avg": 6.2,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/17989.png?version=20251004225553",
     "isFavorite": 0,
-    "value": 41106000,
-    "previousValue": 41067000,
+    "value": 41263000,
+    "previousValue": 41106000,
     "videoFrame": null,
     "team": {
       "id": 14,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 41106000,
+      "floor": 41263000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 61659000,
+      "value": 61894500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 41106000,
+      "price": 41263000,
       "loanable": null
     },
     "bid": {
@@ -68,12 +68,12 @@
       "height": 173,
       "weight": null
     },
-    "clausesRanking": 73
+    "clausesRanking": 59
   },
   "id": 17989,
   "player_extra": {
     "matches": 15,
-    "goals": 4,
+    "goals": 5,
     "cards": 2
   },
   "points": [
@@ -377,12 +377,15 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": 1,
-        "isLive": true
+        "points": 10,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out",
+        "goal"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 13,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version="
     },
@@ -726,10 +729,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 83,
-      "avg": 5.9286,
+      "points": 93,
+      "avg": 6.2,
       "id_team": 14,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -756,35 +759,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 41067000,
-      "change": 39000,
-      "sign": 39
+      "value": 41106000,
+      "change": 157000,
+      "sign": 157
     },
     {
       "time": "Una semana",
-      "value": 38667000,
-      "change": 2439000,
-      "sign": "+2.439.000"
+      "value": 39216000,
+      "change": 2047000,
+      "sign": "+2.047.000"
     },
     {
       "time": "Un mes",
-      "value": 26386000,
-      "change": 14720000,
-      "sign": "+14.720.000"
+      "value": 26652000,
+      "change": 14611000,
+      "sign": "+14.611.000"
     },
     {
       "time": "Un año",
-      "value": 39521000,
-      "change": 1585000,
-      "sign": "+1.585.000"
+      "value": 38630000,
+      "change": 2633000,
+      "sign": "+2.633.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 39521000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 38630000,
         "date": "21 dic 2025"
@@ -2244,6 +2243,10 @@
       {
         "value": 41106000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 41263000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2287,8 +2290,8 @@
   "home": {
     "17989": {
       "id": 17989,
-      "points": 50,
-      "avg": 7.1429
+      "points": 60,
+      "avg": 7.5
     }
   },
   "away": {

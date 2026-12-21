@@ -15,7 +15,7 @@
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/33717.png?version=20251004223322",
     "isFavorite": 0,
     "value": 329000,
-    "previousValue": 413000,
+    "previousValue": 329000,
     "videoFrame": null,
     "team": {
       "id": 23,
@@ -395,8 +395,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 316389,
+        "id_player": 33717,
+        "category": "injury",
+        "description": "Lesión en el aductor",
+        "duration": "Duda esta jornada",
+        "since": "2026-12-17 11:45:11",
+        "until": null,
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 48,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     },
@@ -756,35 +765,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 413000,
-      "change": -84000,
-      "sign": -84
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Una semana",
-      "value": 413000,
-      "change": -84000,
-      "sign": -84
+      "value": 329000,
+      "change": 0,
+      "sign": 0
     },
     {
       "time": "Un mes",
-      "value": 2074000,
-      "change": -1745000,
-      "sign": "-1.745.000"
+      "value": 1965000,
+      "change": -1636000,
+      "sign": "-1.636.000"
     },
     {
       "time": "Un año",
-      "value": 473000,
-      "change": -144000,
-      "sign": -144
+      "value": 395000,
+      "change": -66000,
+      "sign": -66
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 473000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 395000,
         "date": "21 dic 2025"
@@ -2244,6 +2249,10 @@
       {
         "value": 329000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2259,27 +2268,27 @@
     "33717": {
       "id": 33717,
       "id_team": 23,
-      "id_match": 39715,
-      "id_gameweek": 4058,
-      "id_home": 48,
+      "id_match": 39726,
+      "id_gameweek": 4059,
+      "id_home": 13,
       "id_away": 23,
       "date": {
-        "ts": 1797787800,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1798997400,
+        "text": "3 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "3 ene",
           "time": "18:30",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Alavés",
+      "home": "Málaga",
       "away": "Elche",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/23.png?version="
     }
   },

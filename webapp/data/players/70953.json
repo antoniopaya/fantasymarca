@@ -3,15 +3,15 @@
     "id": 70953,
     "name": "Miguel Loureiro",
     "position": 2,
-    "points": 57,
-    "avg": 4.8,
+    "points": 61,
+    "avg": 4.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70953.png?version=20260621102344",
     "isFavorite": 0,
-    "value": 7189000,
-    "previousValue": 7193000,
+    "value": 7220000,
+    "previousValue": 7189000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 7189000,
+      "floor": 7220000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 3,
       "shield2WeeksSku": "shield_t3_2w",
       "shield1MonthSku": "shield_t3_1m",
-      "value": 10783500,
+      "value": 10830000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 7189000,
+      "price": 7220000,
       "loanable": null
     },
     "bid": {
@@ -68,13 +68,13 @@
       "height": 180,
       "weight": null
     },
-    "clausesRanking": 89
+    "clausesRanking": 125
   },
   "id": 70953,
   "player_extra": {
-    "matches": 12,
+    "matches": 13,
     "goals": 0,
-    "cards": 1
+    "cards": 2
   },
   "points": [
     {
@@ -352,12 +352,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 4,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "yellow"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -701,30 +703,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 57,
-      "avg": 4.75,
+      "points": 61,
+      "avg": 4.6923,
       "id_team": 6,
-      "last_gameweek": 16
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 7193000,
-      "change": -4000,
-      "sign": -4
+      "value": 7189000,
+      "change": 31000,
+      "sign": 31
     },
     {
       "time": "Una semana",
-      "value": 6320000,
-      "change": 869000,
-      "sign": 869
+      "value": 6502000,
+      "change": 718000,
+      "sign": 718
     },
     {
       "time": "Un mes",
-      "value": 5021000,
-      "change": 2168000,
-      "sign": "+2.168.000"
+      "value": 5162000,
+      "change": 2058000,
+      "sign": "+2.058.000"
     }
   ],
   "values_chart": {
@@ -1456,11 +1458,15 @@
       {
         "value": 7189000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 7220000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
-      "value": 7193000,
-      "date": "19 dic 2026"
+      "value": 7220000,
+      "date": "21 dic 2026"
     },
     "min": {
       "value": 350000,
@@ -1471,36 +1477,36 @@
     "70953": {
       "id": 70953,
       "id_team": 6,
-      "id_match": 39716,
-      "id_gameweek": 4058,
-      "id_home": 6,
-      "id_away": 15,
+      "id_match": 39723,
+      "id_gameweek": 4059,
+      "id_home": 5,
+      "id_away": 6,
       "date": {
-        "ts": 1797796800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "3 ene",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Celta",
+      "away": "Deportivo da Coruña",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,
   "home": {
     "70953": {
       "id": 70953,
-      "points": 29,
-      "avg": 4.8333
+      "points": 33,
+      "avg": 4.7143
     }
   },
   "away": {

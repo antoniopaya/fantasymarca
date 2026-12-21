@@ -3,15 +3,15 @@
     "id": 15338,
     "name": "Robin Le Normand",
     "position": 2,
-    "points": 42,
-    "avg": 3.8,
+    "points": 44,
+    "avg": 3.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/15338.png?version=20251228214158",
     "isFavorite": 0,
-    "value": 3368000,
-    "previousValue": 3484000,
+    "value": 3207000,
+    "previousValue": 3368000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 3368000,
+      "floor": 3207000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 2,
       "shield2WeeksSku": "shield_t2_2w",
       "shield1MonthSku": "shield_t2_1m",
-      "value": 5052000,
+      "value": 4810500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 3368000,
+      "price": 3207000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 187,
       "weight": null
     },
-    "clausesRanking": 332
+    "clausesRanking": 338
   },
   "id": 15338,
   "player_extra": {
-    "matches": 11,
+    "matches": 12,
     "goals": 1,
     "cards": 3
   },
@@ -368,12 +368,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 5,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version="
     },
@@ -717,8 +719,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 42,
-      "avg": 3.8182,
+      "points": 44,
+      "avg": 3.6667,
       "id_team": 2,
       "last_gameweek": 23
     },
@@ -747,35 +749,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 3484000,
-      "change": -116000,
-      "sign": -116
+      "value": 3368000,
+      "change": -161000,
+      "sign": -161
     },
     {
       "time": "Una semana",
-      "value": 4087000,
-      "change": -719000,
-      "sign": -719
+      "value": 3978000,
+      "change": -771000,
+      "sign": -771
     },
     {
       "time": "Un mes",
-      "value": 3047000,
-      "change": 321000,
-      "sign": 321
+      "value": 3168000,
+      "change": 39000,
+      "sign": 39
     },
     {
       "time": "Un año",
-      "value": 23551000,
-      "change": -20183000,
-      "sign": "-20.183.000"
+      "value": 23769000,
+      "change": -20562000,
+      "sign": "-20.562.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 23551000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 23769000,
         "date": "21 dic 2025"
@@ -2235,6 +2233,10 @@
       {
         "value": 3368000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 3207000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2250,27 +2252,27 @@
     "15338": {
       "id": 15338,
       "id_team": 2,
-      "id_match": 39714,
-      "id_gameweek": 4058,
-      "id_home": 5,
+      "id_match": 39727,
+      "id_gameweek": 4059,
+      "id_home": 14,
       "id_away": 2,
       "date": {
-        "ts": 1797779700,
-        "text": "Hoy 16:15",
-        "format": "'Hoy' H:mm",
+        "ts": 1798894800,
+        "text": "2 ene 14:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "16:15",
-          "format": "'Hoy'"
+          "date": "2 ene",
+          "time": "14:00",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Celta",
+      "home": "Rayo Vallecano",
       "away": "Atlético",
       "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
       "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
     }
   },
@@ -2285,8 +2287,8 @@
   "away": {
     "15338": {
       "id": 15338,
-      "points": 13,
-      "avg": 2.6
+      "points": 15,
+      "avg": 2.5
     }
   },
   "owners": [],

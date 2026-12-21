@@ -3,15 +3,15 @@
     "id": 27517,
     "name": "Isi Palazón",
     "position": 3,
-    "points": 40,
-    "avg": 3.3,
+    "points": 49,
+    "avg": 4.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/27517.png?version=20251004225449",
     "isFavorite": 0,
-    "value": 18381000,
-    "previousValue": 18095000,
+    "value": 18826000,
+    "previousValue": 18381000,
     "videoFrame": null,
     "team": {
       "id": 14,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 18381000,
+      "floor": 18826000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 27571500,
+      "value": 28239000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 18381000,
+      "price": 18826000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 169,
       "weight": 71
     },
-    "clausesRanking": 104
+    "clausesRanking": 108
   },
   "id": 27517,
   "player_extra": {
@@ -399,12 +399,15 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 9,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out",
+        "assist"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 13,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/13.png?version="
     },
@@ -748,10 +751,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 40,
-      "avg": 3.6364,
+      "points": 49,
+      "avg": 4.0833,
       "id_team": 14,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -778,35 +781,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 18095000,
-      "change": 286000,
-      "sign": 286
+      "value": 18381000,
+      "change": 445000,
+      "sign": 445
     },
     {
       "time": "Una semana",
-      "value": 15372000,
-      "change": 3009000,
-      "sign": "+3.009.000"
+      "value": 15804000,
+      "change": 3022000,
+      "sign": "+3.022.000"
     },
     {
       "time": "Un mes",
-      "value": 9828000,
-      "change": 8553000,
-      "sign": "+8.553.000"
+      "value": 9619000,
+      "change": 9207000,
+      "sign": "+9.207.000"
     },
     {
       "time": "Un año",
-      "value": 22213000,
-      "change": -3832000,
-      "sign": "-3.832.000"
+      "value": 22485000,
+      "change": -3659000,
+      "sign": "-3.659.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 22213000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 22485000,
         "date": "21 dic 2025"
@@ -2266,6 +2265,10 @@
       {
         "value": 18381000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 18826000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2309,8 +2312,8 @@
   "home": {
     "27517": {
       "id": 27517,
-      "points": 15,
-      "avg": 2.5
+      "points": 24,
+      "avg": 3.4286
     }
   },
   "away": {

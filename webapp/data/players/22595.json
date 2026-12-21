@@ -3,15 +3,15 @@
     "id": 22595,
     "name": "Joaquín Muñoz",
     "position": 3,
-    "points": 45,
-    "avg": 3,
+    "points": 48,
+    "avg": 3.2,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/22595.png?version=20260621200811",
     "isFavorite": 0,
-    "value": 791000,
-    "previousValue": 985000,
+    "value": 763000,
+    "previousValue": 791000,
     "videoFrame": null,
     "team": {
       "id": 13,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 791000,
+      "floor": 763000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 1,
       "shield2WeeksSku": "shield_t1_2w",
       "shield1MonthSku": "shield_t1_1m",
-      "value": 1186500,
+      "value": 1144500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 791000,
+      "price": 763000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +68,7 @@
       "height": 172,
       "weight": null
     },
-    "clausesRanking": 285
+    "clausesRanking": 261
   },
   "id": 22595,
   "player_extra": {
@@ -396,14 +396,15 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": 7,
-        "isLive": true
+        "points": 10,
+        "isLive": false
       },
       "events": [
+        "sub_out",
         "assist"
       ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 14,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version="
     },
@@ -747,30 +748,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 38,
-      "avg": 2.7143,
+      "points": 48,
+      "avg": 3.2,
       "id_team": 13,
-      "last_gameweek": 16
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 985000,
-      "change": -194000,
-      "sign": -194
+      "value": 791000,
+      "change": -28000,
+      "sign": -28
     },
     {
       "time": "Una semana",
-      "value": 1927000,
-      "change": -1136000,
-      "sign": "-1.136.000"
+      "value": 1660000,
+      "change": -897000,
+      "sign": -897
     },
     {
       "time": "Un mes",
-      "value": 3071000,
-      "change": -2280000,
-      "sign": "-2.280.000"
+      "value": 2876000,
+      "change": -2113000,
+      "sign": "-2.113.000"
     }
   ],
   "values_chart": {
@@ -1502,6 +1503,10 @@
       {
         "value": 791000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 763000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1552,8 +1557,8 @@
   "away": {
     "22595": {
       "id": 22595,
-      "points": 16,
-      "avg": 2.6667
+      "points": 26,
+      "avg": 3.7143
     }
   },
   "owners": [],

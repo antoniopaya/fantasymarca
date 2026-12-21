@@ -3,15 +3,15 @@
     "id": 62904,
     "name": "Yan Diomande",
     "position": 4,
-    "points": 103,
-    "avg": 6.4,
+    "points": 112,
+    "avg": 6.6,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/62904.png?version=20260806211455",
     "isFavorite": 0,
-    "value": 64911000,
-    "previousValue": 64921000,
+    "value": 64979000,
+    "previousValue": 64911000,
     "videoFrame": null,
     "team": {
       "id": 15,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 64911000,
+      "floor": 64979000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 97366500,
+      "value": 97468500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 64911000,
+      "price": 64979000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 180,
       "weight": null
     },
-    "clausesRanking": 52
+    "clausesRanking": 41
   },
   "id": 62904,
   "player_extra": {
-    "matches": 16,
+    "matches": 17,
     "goals": 3,
     "cards": 2
   },
@@ -376,12 +376,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 9,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 6,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     },
@@ -728,8 +730,8 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 103,
-      "avg": 6.4375,
+      "points": 112,
+      "avg": 6.5882,
       "id_team": 15,
       "last_gameweek": 23
     },
@@ -744,21 +746,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 64921000,
-      "change": -10000,
-      "sign": -10
+      "value": 64911000,
+      "change": 68000,
+      "sign": 68
     },
     {
       "time": "Una semana",
-      "value": 64810000,
-      "change": 101000,
-      "sign": 101
+      "value": 64800000,
+      "change": 179000,
+      "sign": 179
     },
     {
       "time": "Un mes",
-      "value": 64790000,
-      "change": 121000,
-      "sign": 121
+      "value": 64753000,
+      "change": 226000,
+      "sign": 226
     }
   ],
   "values_chart": {
@@ -1310,6 +1312,10 @@
       {
         "value": 64911000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 64979000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1325,28 +1331,28 @@
     "62904": {
       "id": 62904,
       "id_team": 15,
-      "id_match": 39716,
-      "id_gameweek": 4058,
-      "id_home": 6,
-      "id_away": 15,
+      "id_match": 39729,
+      "id_gameweek": 4059,
+      "id_home": 15,
+      "id_away": 9,
       "date": {
-        "ts": 1797796800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1798989300,
+        "text": "3 ene 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "16:15",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Real Madrid",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     }
   },
   "starter": false,
@@ -1360,8 +1366,8 @@
   "away": {
     "62904": {
       "id": 62904,
-      "points": 58,
-      "avg": 6.4444
+      "points": 67,
+      "avg": 6.7
     }
   },
   "owners": [],

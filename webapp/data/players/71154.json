@@ -3,15 +3,15 @@
     "id": 71154,
     "name": "Lorenzo Amatucci",
     "position": 3,
-    "points": 53,
+    "points": 57,
     "avg": 3.8,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71154.png?version=20260709090853",
     "isFavorite": 0,
-    "value": 8465000,
-    "previousValue": 8330000,
+    "value": 8665000,
+    "previousValue": 8465000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 8465000,
+      "floor": 8665000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 3,
       "shield2WeeksSku": "shield_t3_2w",
       "shield1MonthSku": "shield_t3_1m",
-      "value": 12697500,
+      "value": 12997500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 8465000,
+      "price": 8665000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 172,
       "weight": null
     },
-    "clausesRanking": 135
+    "clausesRanking": 127
   },
   "id": 71154,
   "player_extra": {
-    "matches": 14,
+    "matches": 15,
     "goals": 0,
     "cards": 5
   },
@@ -372,12 +372,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 4,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -721,30 +723,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 53,
-      "avg": 3.7857,
+      "points": 57,
+      "avg": 3.8,
       "id_team": 6,
-      "last_gameweek": 16
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 8330000,
-      "change": 135000,
-      "sign": 135
+      "value": 8465000,
+      "change": 200000,
+      "sign": 200
     },
     {
       "time": "Una semana",
-      "value": 7229000,
-      "change": 1236000,
-      "sign": "+1.236.000"
+      "value": 7376000,
+      "change": 1289000,
+      "sign": "+1.289.000"
     },
     {
       "time": "Un mes",
-      "value": 9318000,
-      "change": -853000,
-      "sign": -853
+      "value": 9112000,
+      "change": -447000,
+      "sign": -447
     }
   ],
   "values_chart": {
@@ -1404,6 +1406,10 @@
       {
         "value": 8465000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 8665000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1419,36 +1425,36 @@
     "71154": {
       "id": 71154,
       "id_team": 6,
-      "id_match": 39716,
-      "id_gameweek": 4058,
-      "id_home": 6,
-      "id_away": 15,
+      "id_match": 39723,
+      "id_gameweek": 4059,
+      "id_home": 5,
+      "id_away": 6,
       "date": {
-        "ts": 1797796800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "3 ene",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Celta",
+      "away": "Deportivo da Coruña",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,
   "home": {
     "71154": {
       "id": 71154,
-      "points": 25,
-      "avg": 4.1667
+      "points": 29,
+      "avg": 4.1429
     }
   },
   "away": {

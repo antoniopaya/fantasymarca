@@ -3,15 +3,15 @@
     "id": 58125,
     "name": "Mario Martín",
     "position": 3,
-    "points": 22,
-    "avg": 1.8,
+    "points": 26,
+    "avg": 2,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/58125.png?version=20250114145209",
     "isFavorite": 0,
-    "value": 698000,
-    "previousValue": 718000,
+    "value": 674000,
+    "previousValue": 698000,
     "videoFrame": null,
     "team": {
       "id": 9,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 698000,
+      "floor": 674000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 1,
       "shield2WeeksSku": "shield_t1_2w",
       "shield1MonthSku": "shield_t1_1m",
-      "value": 1047000,
+      "value": 1011000,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 698000,
+      "price": 674000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 177,
       "weight": null
     },
-    "clausesRanking": 164
+    "clausesRanking": 174
   },
   "id": 58125,
   "player_extra": {
-    "matches": 12,
+    "matches": 13,
     "goals": 0,
     "cards": 7
   },
@@ -380,12 +380,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 4,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 12,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
     },
@@ -729,10 +731,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 22,
-      "avg": 1.8333,
+      "points": 26,
+      "avg": 2,
       "id_team": 9,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -759,35 +761,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 718000,
-      "change": -20000,
-      "sign": -20
+      "value": 698000,
+      "change": -24000,
+      "sign": -24
     },
     {
       "time": "Una semana",
-      "value": 517000,
-      "change": 181000,
-      "sign": 181
+      "value": 583000,
+      "change": 91000,
+      "sign": 91
     },
     {
       "time": "Un mes",
-      "value": 564000,
-      "change": 134000,
-      "sign": 134
+      "value": 522000,
+      "change": 152000,
+      "sign": 152
     },
     {
       "time": "Un año",
-      "value": 6311000,
-      "change": -5613000,
-      "sign": "-5.613.000"
+      "value": 6106000,
+      "change": -5432000,
+      "sign": "-5.432.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 6311000,
-        "date": "20 dic 2025"
-      },
       {
         "value": 6106000,
         "date": "21 dic 2025"
@@ -2247,6 +2245,10 @@
       {
         "value": 698000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 674000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -2262,36 +2264,36 @@
     "58125": {
       "id": 58125,
       "id_team": 9,
-      "id_match": 39718,
-      "id_gameweek": 4058,
-      "id_home": 9,
-      "id_away": 12,
+      "id_match": 39729,
+      "id_gameweek": 4059,
+      "id_home": 15,
+      "id_away": 9,
       "date": {
-        "ts": 1797787800,
-        "text": "Hoy 18:30",
-        "format": "'Hoy' H:mm",
+        "ts": 1798989300,
+        "text": "3 ene 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "18:30",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "16:15",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Getafe",
-      "away": "Levante",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/12.png?version="
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/9.png?version="
     }
   },
   "starter": false,
   "home": {
     "58125": {
       "id": 58125,
-      "points": 11,
-      "avg": 2.2
+      "points": 15,
+      "avg": 2.5
     }
   },
   "away": {

@@ -3,15 +3,15 @@
     "id": 51060,
     "name": "Juan Cruz",
     "position": 3,
-    "points": 20,
-    "avg": 1.8,
+    "points": 23,
+    "avg": 1.9,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/51060.png?version=20260719140022",
     "isFavorite": 0,
-    "value": 465000,
-    "previousValue": 329000,
+    "value": 392000,
+    "previousValue": 465000,
     "videoFrame": null,
     "team": {
       "id": 13,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 465000,
+      "price": 392000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 179,
       "weight": null
     },
-    "clausesRanking": 286
+    "clausesRanking": 277
   },
   "id": 51060,
   "player_extra": {
-    "matches": 11,
+    "matches": 12,
     "goals": 0,
     "cards": 1
   },
@@ -400,12 +400,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": "?",
-        "isLive": true
+        "points": 3,
+        "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 14,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version="
     },
@@ -749,10 +751,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 20,
-      "avg": 1.8182,
+      "points": 23,
+      "avg": 1.9167,
       "id_team": 13,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "24/25",
@@ -772,21 +774,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 329000,
-      "change": 136000,
-      "sign": 136
+      "value": 465000,
+      "change": -73000,
+      "sign": -73
     },
     {
       "time": "Una semana",
-      "value": 473000,
-      "change": -8000,
-      "sign": -8
+      "value": 375000,
+      "change": 17000,
+      "sign": 17
     },
     {
       "time": "Un mes",
-      "value": 340000,
-      "change": 125000,
-      "sign": 125
+      "value": 329000,
+      "change": 63000,
+      "sign": 63
     }
   ],
   "values_chart": {
@@ -1410,6 +1412,10 @@
       {
         "value": 465000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 392000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1460,8 +1466,8 @@
   "away": {
     "51060": {
       "id": 51060,
-      "points": 7,
-      "avg": 1.1667
+      "points": 10,
+      "avg": 1.4286
     }
   },
   "owners": [],

@@ -3,15 +3,15 @@
     "id": 70945,
     "name": "Diego Villares",
     "position": 3,
-    "points": 27,
+    "points": 30,
     "avg": 2.7,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/70945.png?version=20260621102017",
     "isFavorite": 0,
-    "value": 329000,
-    "previousValue": 380000,
+    "value": 405000,
+    "previousValue": 329000,
     "videoFrame": null,
     "team": {
       "id": 6,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 329000,
+      "price": 405000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 186,
       "weight": null
     },
-    "clausesRanking": 329
+    "clausesRanking": 282
   },
   "id": 70945,
   "player_extra": {
-    "matches": 10,
+    "matches": 11,
     "goals": 1,
     "cards": 1
   },
@@ -361,12 +361,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 3,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 15,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
     },
@@ -710,30 +712,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 27,
-      "avg": 2.7,
+      "points": 30,
+      "avg": 2.7273,
       "id_team": 6,
-      "last_gameweek": 16
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 380000,
-      "change": -51000,
-      "sign": -51
+      "value": 329000,
+      "change": 76000,
+      "sign": 76
     },
     {
       "time": "Una semana",
-      "value": 446000,
-      "change": -117000,
-      "sign": -117
+      "value": 397000,
+      "change": 8000,
+      "sign": 8
     },
     {
       "time": "Un mes",
-      "value": 3860000,
-      "change": -3531000,
-      "sign": "-3.531.000"
+      "value": 3675000,
+      "change": -3270000,
+      "sign": "-3.270.000"
     }
   ],
   "values_chart": {
@@ -1465,6 +1467,10 @@
       {
         "value": 329000,
         "date": "20 dic 2026"
+      },
+      {
+        "value": 405000,
+        "date": "21 dic 2026"
       }
     ],
     "max": {
@@ -1480,36 +1486,36 @@
     "70945": {
       "id": 70945,
       "id_team": 6,
-      "id_match": 39716,
-      "id_gameweek": 4058,
-      "id_home": 6,
-      "id_away": 15,
+      "id_match": 39723,
+      "id_gameweek": 4059,
+      "id_home": 5,
+      "id_away": 6,
       "date": {
-        "ts": 1797796800,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1799006400,
+        "text": "3 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "3 ene",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Deportivo da Coruña",
-      "away": "Real Madrid",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/15.png?version="
+      "home": "Celta",
+      "away": "Deportivo da Coruña",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/5.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version="
     }
   },
   "starter": false,
   "home": {
     "70945": {
       "id": 70945,
-      "points": 17,
-      "avg": 3.4
+      "points": 20,
+      "avg": 3.3333
     }
   },
   "away": {
