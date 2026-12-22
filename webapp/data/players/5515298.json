@@ -3,15 +3,15 @@
     "id": 5515298,
     "name": "José Morante",
     "position": 3,
-    "points": 13,
-    "avg": 4.3,
+    "points": 15,
+    "avg": 3.8,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/5515298.png?version=20261011214240",
     "isFavorite": 0,
-    "value": 453000,
-    "previousValue": 329000,
+    "value": 416000,
+    "previousValue": 453000,
     "videoFrame": null,
     "team": {
       "id": 4,
@@ -47,7 +47,7 @@
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 453000,
+      "price": 416000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 173,
       "weight": null
     },
-    "clausesRanking": 364
+    "clausesRanking": 320
   },
   "id": 5515298,
   "player_extra": {
-    "matches": 3,
+    "matches": 4,
     "goals": 1,
     "cards": 0
   },
@@ -356,12 +356,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_in"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 1,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     },
@@ -705,30 +707,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 13,
-      "avg": 4.3333,
+      "points": 15,
+      "avg": 3.75,
       "id_team": 4,
-      "last_gameweek": 14
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 329000,
-      "change": 124000,
-      "sign": 124
+      "value": 453000,
+      "change": -37000,
+      "sign": -37
     },
     {
       "time": "Una semana",
       "value": 329000,
-      "change": 124000,
-      "sign": 124
+      "change": 87000,
+      "sign": 87
     },
     {
       "time": "Un mes",
-      "value": 1415000,
-      "change": -962000,
-      "sign": -962
+      "value": 1293000,
+      "change": -877000,
+      "sign": -877
     }
   ],
   "values_chart": {
@@ -1016,6 +1018,10 @@
       {
         "value": 453000,
         "date": "21 dic 2026"
+      },
+      {
+        "value": 416000,
+        "date": "22 dic 2026"
       }
     ],
     "max": {
@@ -1031,28 +1037,28 @@
     "5515298": {
       "id": 5515298,
       "id_team": 4,
-      "id_match": 39713,
-      "id_gameweek": 4058,
-      "id_home": 1,
-      "id_away": 4,
+      "id_match": 39728,
+      "id_gameweek": 4059,
+      "id_home": 4,
+      "id_away": 48,
       "date": {
-        "ts": 1797883200,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1799092800,
+        "text": "4 ene 21:00",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
+          "date": "4 ene",
           "time": "21:00",
-          "format": "'Hoy'"
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Athletic Club",
-      "away": "Betis",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
+      "home": "Betis",
+      "away": "Alavés",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/48.png?version="
     }
   },
   "starter": false,
@@ -1066,8 +1072,8 @@
   "away": {
     "5515298": {
       "id": 5515298,
-      "points": 3,
-      "avg": 3
+      "points": 5,
+      "avg": 2.5
     }
   },
   "owners": [],

@@ -3,15 +3,15 @@
     "id": 24778,
     "name": "Robert Navarro",
     "position": 3,
-    "points": 66,
-    "avg": 4.7,
+    "points": 79,
+    "avg": 5.3,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/24778.png?version=20251003193526",
     "isFavorite": 0,
-    "value": 12641000,
-    "previousValue": 12862000,
+    "value": 12987000,
+    "previousValue": 12641000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 12641000,
+      "floor": 12987000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 4,
       "shield2WeeksSku": "shield_t4_2w",
       "shield1MonthSku": "shield_t4_1m",
-      "value": 18961500,
+      "value": 19480500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 12641000,
+      "price": 12987000,
       "loanable": null
     },
     "bid": {
@@ -68,12 +68,12 @@
       "height": 178,
       "weight": null
     },
-    "clausesRanking": 349
+    "clausesRanking": 135
   },
   "id": 24778,
   "player_extra": {
-    "matches": 14,
-    "goals": 2,
+    "matches": 15,
+    "goals": 3,
     "cards": 2
   },
   "points": [
@@ -371,12 +371,15 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 13,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out",
+        "goal"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 4,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     },
@@ -720,10 +723,10 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 66,
-      "avg": 4.7143,
+      "points": 79,
+      "avg": 5.2667,
       "id_team": 1,
-      "last_gameweek": 16
+      "last_gameweek": 17
     },
     {
       "season": "25/26",
@@ -750,35 +753,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 12862000,
-      "change": -221000,
-      "sign": -221
+      "value": 12641000,
+      "change": 346000,
+      "sign": 346
     },
     {
       "time": "Una semana",
-      "value": 14380000,
-      "change": -1739000,
-      "sign": "-1.739.000"
+      "value": 13964000,
+      "change": -977000,
+      "sign": -977
     },
     {
       "time": "Un mes",
-      "value": 24228000,
-      "change": -11587000,
-      "sign": "-11.587.000"
+      "value": 23705000,
+      "change": -10718000,
+      "sign": "-10.718.000"
     },
     {
       "time": "Un año",
-      "value": 5226000,
-      "change": 7415000,
-      "sign": "+7.415.000"
+      "value": 5135000,
+      "change": 7852000,
+      "sign": "+7.852.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 5226000,
-        "date": "21 dic 2025"
-      },
       {
         "value": 5135000,
         "date": "22 dic 2025"
@@ -2238,6 +2237,10 @@
       {
         "value": 12641000,
         "date": "21 dic 2026"
+      },
+      {
+        "value": 12987000,
+        "date": "22 dic 2026"
       }
     ],
     "max": {
@@ -2253,36 +2256,36 @@
     "24778": {
       "id": 24778,
       "id_team": 1,
-      "id_match": 39713,
-      "id_gameweek": 4058,
-      "id_home": 1,
-      "id_away": 4,
+      "id_match": 39730,
+      "id_gameweek": 4059,
+      "id_home": 1490,
+      "id_away": 1,
       "date": {
-        "ts": 1797883200,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1798997400,
+        "text": "3 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Athletic Club",
-      "away": "Betis",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
+      "home": "Racing de Santander",
+      "away": "Athletic Club",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     }
   },
   "starter": false,
   "home": {
     "24778": {
       "id": 24778,
-      "points": 32,
-      "avg": 5.3333
+      "points": 45,
+      "avg": 6.4286
     }
   },
   "away": {

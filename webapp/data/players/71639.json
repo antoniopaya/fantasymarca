@@ -3,15 +3,15 @@
     "id": 71639,
     "name": "Beñat Gerenabarrena",
     "position": 3,
-    "points": 56,
-    "avg": 4.3,
+    "points": 58,
+    "avg": 4.1,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71639.png?version=20260803092552",
     "isFavorite": 0,
-    "value": 6938000,
-    "previousValue": 6826000,
+    "value": 7087000,
+    "previousValue": 6938000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -34,20 +34,20 @@
       "price": null
     },
     "clause": {
-      "floor": 6938000,
+      "floor": 7087000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 3,
       "shield2WeeksSku": "shield_t3_2w",
       "shield1MonthSku": "shield_t3_1m",
-      "value": 10407000,
+      "value": 10630500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 6938000,
+      "price": 7087000,
       "loanable": null
     },
     "bid": {
@@ -68,11 +68,11 @@
       "height": 173,
       "weight": null
     },
-    "clausesRanking": 175
+    "clausesRanking": 166
   },
   "id": 71639,
   "player_extra": {
-    "matches": 13,
+    "matches": 14,
     "goals": 1,
     "cards": 6
   },
@@ -376,12 +376,14 @@
       "startDate": "2026-12-19 14:00:00",
       "endDate": "2026-12-21 21:00:00",
       "points": {
-        "points": null,
+        "points": 2,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
-      "teamPlayed": false,
+      "teamPlayed": true,
       "rivalId": 4,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     },
@@ -725,30 +727,30 @@
   "points_history": [
     {
       "season": "26/27",
-      "points": 56,
-      "avg": 4.3077,
+      "points": 58,
+      "avg": 4.1429,
       "id_team": 1,
-      "last_gameweek": 15
+      "last_gameweek": 17
     }
   ],
   "values": [
     {
       "time": "Un día",
-      "value": 6826000,
-      "change": 112000,
-      "sign": 112
+      "value": 6938000,
+      "change": 149000,
+      "sign": 149
     },
     {
       "time": "Una semana",
-      "value": 6747000,
-      "change": 191000,
-      "sign": 191
+      "value": 6612000,
+      "change": 475000,
+      "sign": 475
     },
     {
       "time": "Un mes",
-      "value": 9976000,
-      "change": -3038000,
-      "sign": "-3.038.000"
+      "value": 9653000,
+      "change": -2566000,
+      "sign": "-2.566.000"
     }
   ],
   "values_chart": {
@@ -1312,6 +1314,10 @@
       {
         "value": 6938000,
         "date": "21 dic 2026"
+      },
+      {
+        "value": 7087000,
+        "date": "22 dic 2026"
       }
     ],
     "max": {
@@ -1327,36 +1333,36 @@
     "71639": {
       "id": 71639,
       "id_team": 1,
-      "id_match": 39713,
-      "id_gameweek": 4058,
-      "id_home": 1,
-      "id_away": 4,
+      "id_match": 39730,
+      "id_gameweek": 4059,
+      "id_home": 1490,
+      "id_away": 1,
       "date": {
-        "ts": 1797883200,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1798997400,
+        "text": "3 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Athletic Club",
-      "away": "Betis",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
+      "home": "Racing de Santander",
+      "away": "Athletic Club",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     }
   },
   "starter": false,
   "home": {
     "71639": {
       "id": 71639,
-      "points": 26,
-      "avg": 3.7143
+      "points": 28,
+      "avg": 3.5
     }
   },
   "away": {

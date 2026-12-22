@@ -5,17 +5,17 @@
     "position": 2,
     "points": 29,
     "avg": 3.2,
-    "status": "injury",
+    "status": "doubt",
     "id_competition": 1,
     "injury": {
-      "category": "injury",
+      "category": "doubt",
       "description": "Lesión en el sóleo",
-      "duration": "Baja hasta Enero"
+      "duration": "Duda esta jornada"
     },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/4753.png?version=20231218001027",
     "isFavorite": 0,
     "value": 329000,
-    "previousValue": 356000,
+    "previousValue": 329000,
     "videoFrame": null,
     "team": {
       "id": 1,
@@ -72,7 +72,7 @@
       "height": 183,
       "weight": 78
     },
-    "clausesRanking": 373
+    "clausesRanking": null
   },
   "id": 4753,
   "player_extra": {
@@ -360,8 +360,17 @@
         "isLive": false
       },
       "events": null,
-      "injury": null,
-      "teamPlayed": false,
+      "injury": {
+        "id": 316258,
+        "id_player": 4753,
+        "category": "injury",
+        "description": "Lesión en el sóleo",
+        "duration": "Baja hasta Enero",
+        "since": "2026-12-15 13:23:52",
+        "until": "2026-12-22 17:25:37",
+        "status": "Lesionado"
+      },
+      "teamPlayed": true,
       "rivalId": 4,
       "rivalLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
     },
@@ -735,35 +744,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 356000,
-      "change": -27000,
-      "sign": -27
-    },
-    {
-      "time": "Una semana",
-      "value": 1688000,
-      "change": -1359000,
-      "sign": "-1.359.000"
-    },
-    {
-      "time": "Un mes",
-      "value": 5338000,
-      "change": -5009000,
-      "sign": "-5.009.000"
-    },
-    {
-      "time": "Un año",
       "value": 329000,
       "change": 0,
       "sign": 0
+    },
+    {
+      "time": "Una semana",
+      "value": 1504000,
+      "change": -1175000,
+      "sign": "-1.175.000"
+    },
+    {
+      "time": "Un mes",
+      "value": 5313000,
+      "change": -4984000,
+      "sign": "-4.984.000"
+    },
+    {
+      "time": "Un año",
+      "value": 345000,
+      "change": -16000,
+      "sign": -16
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 329000,
-        "date": "21 dic 2025"
-      },
       {
         "value": 345000,
         "date": "22 dic 2025"
@@ -2223,6 +2228,10 @@
       {
         "value": 329000,
         "date": "21 dic 2026"
+      },
+      {
+        "value": 329000,
+        "date": "22 dic 2026"
       }
     ],
     "max": {
@@ -2238,28 +2247,28 @@
     "4753": {
       "id": 4753,
       "id_team": 1,
-      "id_match": 39713,
-      "id_gameweek": 4058,
-      "id_home": 1,
-      "id_away": 4,
+      "id_match": 39730,
+      "id_gameweek": 4059,
+      "id_home": 1490,
+      "id_away": 1,
       "date": {
-        "ts": 1797883200,
-        "text": "Hoy 21:00",
-        "format": "'Hoy' H:mm",
+        "ts": 1798997400,
+        "text": "3 ene 18:30",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "Hoy",
-          "time": "21:00",
-          "format": "'Hoy'"
+          "date": "3 ene",
+          "time": "18:30",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Athletic Club",
-      "away": "Betis",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/4.png?version="
+      "home": "Racing de Santander",
+      "away": "Athletic Club",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1.png?version="
     }
   },
   "starter": false,
