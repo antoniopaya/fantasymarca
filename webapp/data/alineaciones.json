@@ -1,10 +1,10 @@
 {
  "jornada": 18,
- "scraped_at": "2026-12-22T20:46+00:00",
+ "scraped_at": "2026-12-23T20:32+00:00",
  "sources": {
   "futbolfantasy": 20,
   "analiticafantasy": 20,
-  "analiticafantasy_at": "2026-12-22T20:46+00:00"
+  "analiticafantasy_at": "2026-12-23T20:32+00:00"
  },
  "teams": {
   "1": [
@@ -120,10 +120,10 @@
     "prob_ff": 60,
     "prob_af": 50,
     "starter_ff": true,
-    "starter_af": false,
+    "starter_af": true,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 1762,
@@ -178,19 +178,6 @@
     "discrepancy": true
    },
    {
-    "id": 71639,
-    "name": "Beñat Gerenabarrena",
-    "prob": 50,
-    "status": "titular",
-    "prob_ff": 50,
-    "prob_af": 50,
-    "starter_ff": false,
-    "starter_af": true,
-    "af_info": "Lesión ante el Betis, pendiente de pruebas",
-    "sanctioned": false,
-    "discrepancy": true
-   },
-   {
     "id": 27865,
     "name": "Jesús Areso",
     "prob": 50,
@@ -202,6 +189,19 @@
     "af_info": null,
     "sanctioned": false,
     "discrepancy": false
+   },
+   {
+    "id": 71639,
+    "name": "Beñat Gerenabarrena",
+    "prob": 30,
+    "status": "suplente",
+    "prob_ff": 50,
+    "prob_af": 10,
+    "starter_ff": false,
+    "starter_af": null,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": true
    },
    {
     "id": 4753,
@@ -2789,8 +2789,8 @@
     "prob_af": 70,
     "starter_ff": true,
     "starter_af": true,
-    "af_info": "Ciclo de amonestaciones: quinta amarilla ante el Alavés.",
-    "sanctioned": true,
+    "af_info": null,
+    "sanctioned": false,
     "discrepancy": false
    },
    {
@@ -3206,7 +3206,7 @@
     "prob_ff": 0,
     "prob_af": 50,
     "starter_ff": null,
-    "starter_af": true,
+    "starter_af": false,
     "af_info": null,
     "sanctioned": false,
     "discrepancy": true
@@ -4199,11 +4199,11 @@
     "status": "titular",
     "prob_ff": 50,
     "prob_af": 70,
-    "starter_ff": false,
+    "starter_ff": true,
     "starter_af": true,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": true
+    "discrepancy": false
    },
    {
     "id": 4888,
@@ -4251,11 +4251,11 @@
     "status": "titular",
     "prob_ff": 50,
     "prob_af": 50,
-    "starter_ff": true,
+    "starter_ff": false,
     "starter_af": true,
     "af_info": null,
     "sanctioned": false,
-    "discrepancy": false
+    "discrepancy": true
    },
    {
     "id": 15566,
@@ -4990,6 +4990,19 @@
     "discrepancy": false
    },
    {
+    "id": 217,
+    "name": "Dimitri Foulquier",
+    "prob": 10,
+    "status": "suplente",
+    "prob_ff": 10,
+    "prob_af": 10,
+    "starter_ff": false,
+    "starter_af": null,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": false
+   },
+   {
     "id": 4836189,
     "name": "Harvey Elliott",
     "prob": 10,
@@ -5005,19 +5018,6 @@
    {
     "id": 13420,
     "name": "Mouctar Diakhaby",
-    "prob": 10,
-    "status": "suplente",
-    "prob_ff": 10,
-    "prob_af": 10,
-    "starter_ff": false,
-    "starter_af": null,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
-    "id": 28791,
-    "name": "Jesús Vázquez",
     "prob": 10,
     "status": "suplente",
     "prob_ff": 10,
@@ -5068,19 +5068,6 @@
     "discrepancy": false
    },
    {
-    "id": 217,
-    "name": "Dimitri Foulquier",
-    "prob": 5,
-    "status": "suplente",
-    "prob_ff": 0,
-    "prob_af": 10,
-    "starter_ff": false,
-    "starter_af": null,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
     "id": 71138,
     "name": "Ryunosuke Sato",
     "prob": 5,
@@ -5109,6 +5096,19 @@
    {
     "id": 28787,
     "name": "Diego López",
+    "prob": 5,
+    "status": "suplente",
+    "prob_ff": 0,
+    "prob_af": 10,
+    "starter_ff": false,
+    "starter_af": null,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": false
+   },
+   {
+    "id": 28791,
+    "name": "Jesús Vázquez",
     "prob": 5,
     "status": "suplente",
     "prob_ff": 0,
@@ -5153,6 +5153,19 @@
     "prob": 80,
     "status": "titular",
     "prob_ff": 90,
+    "prob_af": 70,
+    "starter_ff": true,
+    "starter_af": true,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": false
+   },
+   {
+    "id": 68259,
+    "name": "Carlos Macià",
+    "prob": 75,
+    "status": "titular",
+    "prob_ff": 80,
     "prob_af": 70,
     "starter_ff": true,
     "starter_af": true,
@@ -5226,19 +5239,6 @@
     "discrepancy": false
    },
    {
-    "id": 68259,
-    "name": "Carlos Macià",
-    "prob": 65,
-    "status": "titular",
-    "prob_ff": 80,
-    "prob_af": 50,
-    "starter_ff": true,
-    "starter_af": true,
-    "af_info": null,
-    "sanctioned": false,
-    "discrepancy": false
-   },
-   {
     "id": 53107,
     "name": "Sergi Cardona",
     "prob": 55,
@@ -5289,19 +5289,6 @@
     "af_info": null,
     "sanctioned": false,
     "discrepancy": false
-   },
-   {
-    "id": 12946,
-    "name": "Santi Comesaña",
-    "prob": 25,
-    "status": "suplente",
-    "prob_ff": 0,
-    "prob_af": 50,
-    "starter_ff": false,
-    "starter_af": false,
-    "af_info": "Ciclo de amonestaciones: quinta amarilla ante Osasuna.",
-    "sanctioned": true,
-    "discrepancy": true
    },
    {
     "id": 476,
@@ -5387,6 +5374,19 @@
     "prob": 10,
     "status": "suplente",
     "prob_ff": 10,
+    "prob_af": 10,
+    "starter_ff": false,
+    "starter_af": null,
+    "af_info": null,
+    "sanctioned": false,
+    "discrepancy": false
+   },
+   {
+    "id": 12946,
+    "name": "Santi Comesaña",
+    "prob": 5,
+    "status": "suplente",
+    "prob_ff": 0,
     "prob_af": 10,
     "starter_ff": false,
     "starter_af": null,
