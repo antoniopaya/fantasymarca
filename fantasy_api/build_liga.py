@@ -47,6 +47,7 @@ NAME_SCORE_MARGIN = 0.15
 # que ya no está en el catálogo de Marca (salió de LaLiga): se guarda sin id.
 LIGA_ALIASES: dict[str, int | None] = {
     "Affengruber": None,
+    "J. Owono": None,
     "Oso": None,
 }
 
