@@ -7,11 +7,15 @@
     "avg": 0,
     "status": null,
     "id_competition": 1,
-    "injury": [],
+    "injury": {
+      "category": "other",
+      "description": "No convocado",
+      "duration": "Baja esta jornada"
+    },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/12902.png?version=20230608093556",
     "isFavorite": 0,
     "value": 329000,
-    "previousValue": 341000,
+    "previousValue": 329000,
     "videoFrame": null,
     "team": {
       "id": 14,
@@ -714,21 +718,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 341000,
-      "change": -12000,
-      "sign": -12
-    },
-    {
-      "time": "Una semana",
-      "value": 493000,
-      "change": -164000,
-      "sign": -164
-    },
-    {
-      "time": "Un mes",
       "value": 329000,
       "change": 0,
       "sign": 0
+    },
+    {
+      "time": "Una semana",
+      "value": 400000,
+      "change": -71000,
+      "sign": -71
+    },
+    {
+      "time": "Un mes",
+      "value": 413000,
+      "change": -84000,
+      "sign": -84
     }
   ],
   "values_chart": {
@@ -1464,6 +1468,10 @@
       {
         "value": 329000,
         "date": "1 ene 2027"
+      },
+      {
+        "value": 329000,
+        "date": "2 ene 2027"
       }
     ],
     "max": {
@@ -1479,28 +1487,28 @@
     "12902": {
       "id": 12902,
       "id_team": 14,
-      "id_match": 39727,
-      "id_gameweek": 4059,
-      "id_home": 14,
-      "id_away": 2,
+      "id_match": 39736,
+      "id_gameweek": 4060,
+      "id_home": 6,
+      "id_away": 14,
       "date": {
-        "ts": 1798894800,
-        "text": "sáb 14:00",
-        "format": "EEE H:mm",
+        "ts": 1799507700,
+        "text": "9 ene 16:15",
+        "format": "d MMM H:mm",
         "splitted": {
-          "date": "sáb",
-          "time": "14:00",
-          "format": "EEE"
+          "date": "9 ene",
+          "time": "16:15",
+          "format": "d MMM"
         }
       },
       "status": "fixture",
       "confirmed": null,
       "minute": null,
-      "home": "Rayo Vallecano",
-      "away": "Atlético",
-      "place": "En casa",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "home": "Deportivo da Coruña",
+      "away": "Rayo Vallecano",
+      "place": "Fuera",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/6.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version="
     }
   },
   "starter": false,

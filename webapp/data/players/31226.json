@@ -5,13 +5,17 @@
     "position": 4,
     "points": 63,
     "avg": 3.9,
-    "status": null,
+    "status": "injury",
     "id_competition": 1,
-    "injury": [],
+    "injury": {
+      "category": "injury",
+      "description": "Molestias",
+      "duration": "Baja esta jornada"
+    },
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/31226.png?version=20240702124019",
     "isFavorite": 0,
-    "value": 21282000,
-    "previousValue": 21145000,
+    "value": 21245000,
+    "previousValue": 21282000,
     "videoFrame": null,
     "team": {
       "id": 19,
@@ -34,20 +38,20 @@
       "price": null
     },
     "clause": {
-      "floor": 21282000,
+      "floor": 21245000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 31923000,
+      "value": 31867500,
       "percentage": 50
     },
     "market": {
       "id": null,
       "isPublic": null,
-      "price": 21282000,
+      "price": 21245000,
       "loanable": null
     },
     "bid": {
@@ -68,7 +72,7 @@
       "height": 178,
       "weight": null
     },
-    "clausesRanking": 82
+    "clausesRanking": 91
   },
   "id": 31226,
   "player_extra": {
@@ -741,35 +745,31 @@
   "values": [
     {
       "time": "Un día",
-      "value": 21145000,
-      "change": 137000,
-      "sign": 137
+      "value": 21282000,
+      "change": -37000,
+      "sign": -37
     },
     {
       "time": "Una semana",
-      "value": 18755000,
-      "change": 2527000,
-      "sign": "+2.527.000"
+      "value": 19477000,
+      "change": 1768000,
+      "sign": "+1.768.000"
     },
     {
       "time": "Un mes",
-      "value": 10593000,
-      "change": 10689000,
-      "sign": "+10.689.000"
+      "value": 10451000,
+      "change": 10794000,
+      "sign": "+10.794.000"
     },
     {
       "time": "Un año",
-      "value": 10782000,
-      "change": 10500000,
-      "sign": "+10.500.000"
+      "value": 10635000,
+      "change": 10610000,
+      "sign": "+10.610.000"
     }
   ],
   "values_chart": {
     "points": [
-      {
-        "value": 10782000,
-        "date": "1 ene 2026"
-      },
       {
         "value": 10635000,
         "date": "2 ene 2026"
@@ -2229,6 +2229,10 @@
       {
         "value": 21282000,
         "date": "1 ene 2027"
+      },
+      {
+        "value": 21245000,
+        "date": "2 ene 2027"
       }
     ],
     "max": {
@@ -2250,16 +2254,16 @@
       "id_away": 19,
       "date": {
         "ts": 1798902900,
-        "text": "sáb 16:15",
-        "format": "EEE H:mm",
+        "text": "Hoy 16:15",
+        "format": "'Hoy' H:mm",
         "splitted": {
-          "date": "sáb",
+          "date": "Hoy",
           "time": "16:15",
-          "format": "EEE"
+          "format": "'Hoy'"
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
       "home": "Levante",
       "away": "Valencia",

@@ -3,15 +3,15 @@
     "id": 71021,
     "name": "Alejandro Grimaldo",
     "position": 2,
-    "points": 138,
-    "avg": 8.1,
+    "points": 140,
+    "avg": 7.8,
     "status": null,
     "id_competition": 1,
     "injury": [],
     "photoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/players/71021.png?version=20261216114019",
     "isFavorite": 0,
-    "value": 61089000,
-    "previousValue": 61013000,
+    "value": 61153000,
+    "previousValue": 61089000,
     "videoFrame": null,
     "team": {
       "id": 2,
@@ -34,26 +34,26 @@
       "price": null
     },
     "clause": {
-      "floor": 61089000,
+      "floor": 61153000,
       "multiplier": 1.5,
       "default": 0,
       "shield": 0,
       "tier": 5,
       "shield2WeeksSku": "shield_t5_2w",
       "shield1MonthSku": "shield_t5_1m",
-      "value": 91633500,
+      "value": 91729500,
       "percentage": 50
     },
     "market": {
-      "id": 2095042790,
-      "isPublic": 1,
-      "price": 61089000,
-      "loanable": 0
+      "id": null,
+      "isPublic": null,
+      "price": 61153000,
+      "loanable": null
     },
     "bid": {
       "isActive": 0,
       "amount": null,
-      "input": 61089000,
+      "input": null,
       "barter": [],
       "type": null,
       "days": null
@@ -72,7 +72,7 @@
   },
   "id": 71021,
   "player_extra": {
-    "matches": 17,
+    "matches": 18,
     "goals": 8,
     "cards": 1
   },
@@ -384,7 +384,9 @@
         "points": null,
         "isLive": false
       },
-      "events": null,
+      "events": [
+        "sub_out"
+      ],
       "injury": null,
       "teamPlayed": false,
       "rivalId": 14,
@@ -725,21 +727,21 @@
   "values": [
     {
       "time": "Un día",
-      "value": 61013000,
-      "change": 76000,
-      "sign": 76
+      "value": 61089000,
+      "change": 64000,
+      "sign": 64
     },
     {
       "time": "Una semana",
-      "value": 60746000,
-      "change": 343000,
-      "sign": 343
+      "value": 60800000,
+      "change": 353000,
+      "sign": 353
     },
     {
       "time": "Un mes",
-      "value": 54103000,
-      "change": 6986000,
-      "sign": "+6.986.000"
+      "value": 54586000,
+      "change": 6567000,
+      "sign": "+6.567.000"
     }
   ],
   "values_chart": {
@@ -1483,11 +1485,15 @@
       {
         "value": 61089000,
         "date": "1 ene 2027"
+      },
+      {
+        "value": 61153000,
+        "date": "2 ene 2027"
       }
     ],
     "max": {
-      "value": 61089000,
-      "date": "1 ene 2027"
+      "value": 61153000,
+      "date": "2 ene 2027"
     },
     "min": {
       "value": 16133000,
@@ -1498,12 +1504,12 @@
     "71021": {
       "id": 71021,
       "id_team": 2,
-      "id_match": 39727,
-      "id_gameweek": 4059,
-      "id_home": 14,
-      "id_away": 2,
+      "id_match": 39734,
+      "id_gameweek": 4060,
+      "id_home": 2,
+      "id_away": 1490,
       "date": {
-        "ts": 1798894800,
+        "ts": 1799499600,
         "text": "sáb 14:00",
         "format": "EEE H:mm",
         "splitted": {
@@ -1513,13 +1519,13 @@
         }
       },
       "status": "fixture",
-      "confirmed": 0,
+      "confirmed": null,
       "minute": null,
-      "home": "Rayo Vallecano",
-      "away": "Atlético",
-      "place": "Fuera",
-      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/14.png?version=",
-      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version="
+      "home": "Atlético",
+      "away": "Racing de Santander",
+      "place": "En casa",
+      "homeLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/2.png?version=",
+      "awayLogoUrl": "https://cdn-fantasy.marca.com/file/cdn-common/teams/1490.png?version="
     }
   },
   "starter": false,
